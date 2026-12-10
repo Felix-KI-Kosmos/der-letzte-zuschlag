@@ -4,6 +4,10 @@ Ein Kriminalfall in der Hamburger Speicherstadt: ein Escape Game für den Browse
 
 ## Spielen
 
+**Online spielen:** https://felix-ki-kosmos.github.io/der-letzte-zuschlag/
+
+Lokal:
+
 Das Spiel liegt fertig in `spiel/` und braucht keinen Build-Schritt. Es muss über einen Webserver laufen, weil es ES-Module nutzt:
 
 ```bash
