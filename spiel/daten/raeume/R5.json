@@ -1,0 +1,66 @@
+{
+  "id": "R5",
+  "name": "Auktionssaal",
+  "etage": "EG",
+  "icon": "raum-saal",
+  "uhrzeit": "05:30",
+  "bilder": [{"wenn": "geloest:R5_P1", "bild": "R5_MAIN_TAG"}, {"bild": "R5_MAIN_NACHT"}],
+  "uhrzeit_wenn": [{"wenn": "geloest:R5_P1", "uhrzeit": "09:30"}],
+  "ziel": "R5_GOAL",
+  "einstieg": [{"sage": ["R5_INTRO_01", "R5_GOAL"]}],
+  "pflichtspuren": [
+    {"wenn": "geloest:R5_P1", "name": "UI_SPUR_BEWEISWAND"},
+    {"wenn": "geloest:R5_P2", "name": "UI_SPUR_KONFRONTATION"}
+  ],
+  "raetsel": ["R5_P1", "R5_P2"],
+  "hotspots": [
+    {
+      "id": "bild",
+      "name": "Die „Nachtfähre“",
+      "x": 7,
+      "y": 20,
+      "b": 27,
+      "h": 41,
+      "aktionen": [{"dokument": "D_NACHTFAEHRE"}]
+    },
+    {"id": "pult", "name": "Auktionspult", "x": 78, "y": 37, "b": 19, "h": 30, "aktionen": [{"nah": "R5_PODIUM"}]},
+    {
+      "id": "beweiswand",
+      "name": "Beweiswand",
+      "x": 7.5,
+      "y": 58,
+      "b": 32,
+      "h": 38,
+      "aktionen": [{"wenn": "geloest:R5_P1", "dann": [{"raetsel": "R5_P2"}], "sonst": [{"raetsel": "R5_P1"}]}]
+    }
+  ],
+  "ansichten": {
+    "R5_PODIUM": {
+      "bild": "R5_PODIUM",
+      "beim_oeffnen": [{"sage": ["R5_LOOK_PULT"]}],
+      "hotspots": [
+        {
+          "id": "hammer",
+          "name": "Auktionshammer",
+          "x": 18.5,
+          "y": 18,
+          "b": 40,
+          "h": 43,
+          "aktionen": [{"sage": ["R5_LOOK_PULT"]}]
+        }
+      ],
+      "overlays": [
+        {
+          "typ": "text",
+          "x": 62.5,
+          "y": 39.2,
+          "b": 12.5,
+          "h": 14,
+          "stil": "masch-klein",
+          "text": "UI_LOS47_KARTE",
+          "drehung": 4
+        }
+      ]
+    }
+  }
+}

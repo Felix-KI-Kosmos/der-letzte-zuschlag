@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Der letzte Zuschlag">
+  <!-- App-Symbol: Hammer-Scheibe aus assets/icons/logo.svg (unverändert) auf Nachtblau-900 -->
+  <rect width="120" height="120" fill="#0B1324"/>
+  <g transform="translate(60 60) scale(.8) translate(-60 -61)">
+    <circle cx="60" cy="64" r="50" fill="#C98500"/>
+    <circle cx="60" cy="58" r="50" fill="#FFB020"/>
+    <g fill="#14213D" transform="translate(24 24) scale(1.5)">
+      <g transform="rotate(-38 24 24)"><rect x="11" y="7" width="24" height="12" rx="4"/><rect x="20.5" y="17" width="5" height="23" rx="2.5"/></g>
+      <rect x="27" y="38" width="15" height="5" rx="2.5"/>
+    </g>
+  </g>
+</svg>

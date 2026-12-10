@@ -1,0 +1,22 @@
+{
+  "name": "der-letzte-zuschlag",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Der letzte Zuschlag – ein Kriminalfall in der Speicherstadt (Browser-Escape-Room)",
+  "type": "module",
+  "scripts": {
+    "assets": "python3 werkzeuge/assets_bauen.py",
+    "test": "node --test \"werkzeuge/tests/logik/*.test.js\"",
+    "test:e2e": "node werkzeuge/tests/e2e/durchspielen.js",
+    "test:gegenprobe": "node werkzeuge/tests/e2e/ui_gegenprobe.js",
+    "test:mobil": "node werkzeuge/tests/e2e/ui_mobil.js",
+    "test:ui": "node werkzeuge/tests/e2e/ui_fotos.js testausgabe/ui-rev/nachher/1280 1280 720 && node werkzeuge/tests/e2e/ui_fotos.js testausgabe/ui-rev/nachher/1920 1920 1080 && GROSS=1 node werkzeuge/tests/e2e/ui_fotos.js testausgabe/ui-rev/nachher/gross1280 1280 720 && GROSS=1 node werkzeuge/tests/e2e/ui_fotos.js testausgabe/ui-rev/nachher/gross1920 1920 1080"
+  },
+  "devDependencies": {
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/courier-prime": "^5.3.1",
+    "@fontsource/jetbrains-mono": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "playwright-core": "^1.65.2"
+  }
+}

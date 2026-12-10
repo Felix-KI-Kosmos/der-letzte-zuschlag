@@ -1,0 +1,85 @@
+{
+  "PROLOG": {
+    "titel": "Prolog",
+    "uhrzeit": "23:05",
+    "bilder": [
+      {"bild": "KEYART", "zeilen": ["TITLE_01"]},
+      {"bild": "CS_PRO_01", "zeilen": ["PRO_01"]},
+      {"bild": "CS_PRO_02", "ausschnitt": "50% 10%", "zeilen": ["PRO_02", "PRO_03", "PRO_04"]},
+      {
+        "bild": "CS_PRO_03",
+        "zeilen": ["PRO_05", "PRO_06", "PRO_07", "PRO_08", "PRO_09", "PRO_10", "PRO_11", "PRO_12", "PRO_13", "PRO_14"]
+      },
+      {"bild": "CS_PRO_04", "zeilen": ["PRO_15"]}
+    ],
+    "danach": [{"setze": "prolog_gesehen"}]
+  },
+  "ZW1": {
+    "titel": "Vernehmung Viktor Wolff",
+    "uhrzeit": "00:30",
+    "bilder": [{"bild": "CS_ZW1", "ausschnitt": "50% 30%", "zeilen": ["ZW1_01", "ZW1_02", "ZW1_03", "ZW1_04", "ZW1_05", "ZW1_06", "ZW1_07"]}],
+    "danach": [{"setze": "zw1_gesehen"}]
+  },
+  "ELIF": {
+    "titel": "Elifs Sprachnachricht",
+    "uhrzeit": "02:10",
+    "bilder": [
+      {
+        "bild": "CS_R2_ELIF",
+        "ausschnitt": "50% 15%",
+        "zeilen": ["R2_ELIF_INTRO", "R2_ELIF_01", "R2_ELIF_02", "R2_ELIF_03", "R2_KONRAD_MAILBOX", "R2_ELIF_HAN"]
+      }
+    ]
+  },
+  "ZW2": {
+    "titel": "Vernehmung Dr. Miriam Sander",
+    "uhrzeit": "02:20",
+    "bilder": [{"bild": "CS_ZW2", "ausschnitt": "50% 15%", "zeilen": ["ZW2_01", "ZW2_02", "ZW2_03", "ZW2_04", "ZW2_05", "ZW2_06", "ZW2_07"]}],
+    "danach": [{"setze": "zw2_gesehen"}]
+  },
+  "ZW3": {
+    "titel": "Vernehmung Jonas Albers",
+    "uhrzeit": "03:45",
+    "bilder": [
+      {
+        "bild": "CS_ZW3",
+        "ausschnitt": "50% 30%",
+        "zeilen": ["ZW3_01", "ZW3_02", "ZW3_03", "ZW3_04", "ZW3_05", "ZW3_06", "ZW3_07", "ZW3_08", "ZW3_09"]
+      }
+    ],
+    "danach": [{"setze": "zw3_gesehen"}]
+  },
+  "R4_EINSTIEG": {
+    "titel": "Sicherheitszentrale",
+    "uhrzeit": "04:00",
+    "bilder": [
+      {"bild": "R4_MAIN_POWER", "zeilen": ["R4_INTRO_01"]},
+      {"bild": "CS_R4_STROMAUSFALL", "zeilen": ["R4_INTRO_02"]}
+    ]
+  },
+  "VERSAMMLUNG": {
+    "titel": "Versammlung im Auktionssaal",
+    "uhrzeit": "09:30",
+    "bilder": [{"bild": "CS_R5_VERSAMMLUNG", "zeilen": ["R5_C_INTRO", "R5_C_HAN_01", "R5_C_WOL", "R5_C_HAN_02"]}],
+    "danach": [{"setze": "versammlung_gesehen"}]
+  },
+  "GESTAENDNIS": {
+    "titel": "Geständnis",
+    "uhrzeit": "09:50",
+    "bilder": [{"bild": "CS_GEST", "zeilen": ["R5_GEST_01", "R5_GEST_02", "R5_GEST_03", "R5_GEST_04", "R5_GEST_05"]}]
+  },
+  "EPILOG": {
+    "titel": "Epilog",
+    "uhrzeit": "11:00",
+    "bilder": [
+      {"bild": "R5_MAIN_TAG", "zeilen": ["EPI_01", "EPI_02"]},
+      {"bild": "CS_EPI_01", "zeilen": ["EPI_03"]},
+      {"bild": "ART_NACHTFAEHRE", "zeilen": ["EPI_04"]},
+      {"bild": "KEYART", "zeilen": ["EPI_05"]},
+      {"bild": "CS_EPI_02", "ausschnitt": "50% 15%", "zeilen": ["EPI_06"]},
+      {"bild": "CS_EPI_03", "zeilen": ["EPI_07"]},
+      {"bild": "CS_EPI_04", "ausschnitt": "50% 10%", "zeilen": ["EPI_08"]}
+    ],
+    "danach": [{"setze": "epilog_gesehen"}]
+  }
+}

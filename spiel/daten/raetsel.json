@@ -1,0 +1,506 @@
+{
+  "R1_P1": {
+    "raum": "R1",
+    "titel": "Womit wurde Konrad erschlagen?",
+    "typ": "auswahl",
+    "pflicht": true,
+    "aufgabe": "R1_P1_TASK",
+    "unterlagen": ["D_KURZBEFUND"],
+    "optionen": [
+      {
+        "id": "leiter",
+        "name": "Leiterholm",
+        "profil": "rechteck",
+        "beschreibung": "R1_LOOK_LEITER",
+        "falsch": "R1_P1_WRONG_LEITER"
+      },
+      {
+        "id": "kante",
+        "name": "Schreibtischkante",
+        "profil": "rund",
+        "beschreibung": "R1_LOOK_KANTE",
+        "falsch": "R1_P1_WRONG_KANTE"
+      },
+      {
+        "id": "buch",
+        "name": "Buch vom Boden",
+        "profil": "buchruecken",
+        "beschreibung": "R1_LOOK_BUCH",
+        "falsch": "R1_P1_WRONG_BUCH"
+      },
+      {"id": "prisma", "name": "Kristallprisma", "profil": "dreieck", "beschreibung": "R1_LOOK_PRISMA"}
+    ],
+    "loesung": "prisma",
+    "richtig": ["R1_P1_SOLVED_01", "R1_P1_SOLVED_02"],
+    "bei_loesung": [{"nimm": "I_PRISMA"}],
+    "hinweise": ["H_R1P1_1", "H_R1P1_2", "H_R1P1_3"]
+  },
+  "R1_P2": {
+    "raum": "R1",
+    "titel": "Wann starb Konrad Albers?",
+    "typ": "code",
+    "format": "uhrzeit",
+    "pflicht": true,
+    "aufgabe": "R1_P2_TASK",
+    "unterlagen": ["D_SMARTWATCH"],
+    "loesung": "22:12",
+    "falsch": "R1_P2_WRONG",
+    "richtig": ["R1_P2_SOLVED_01", "R1_P2_SOLVED_02"],
+    "hinweise": ["H_R1P2_1", "H_R1P2_2", "H_R1P2_3"]
+  },
+  "R1_P3": {
+    "raum": "R1",
+    "titel": "PIN eingeben",
+    "typ": "code",
+    "format": "ziffern",
+    "laenge": 4,
+    "pflicht": true,
+    "aufgabe": "UI_PIN_HINWEIS",
+    "loesung": "4200",
+    "falsch": "R1_P3_WRONG",
+    "richtig": ["R1_P3_SOLVED"],
+    "bei_loesung": [
+      {"nimm": "I_EMAIL"},
+      {"dokument": "D_EMAIL"},
+      {"dokument": "D_SYSTEMMELDUNGEN"},
+      {"sage": ["R1_P3_HAN"]}
+    ],
+    "hinweise": ["H_R1P3_1", "H_R1P3_2", "H_R1P3_3"]
+  },
+  "R1_P4": {
+    "raum": "R1",
+    "titel": "Die Gästekarte",
+    "typ": "benutzen",
+    "pflicht": true,
+    "richtig": ["R1_FOUND_G07", "R1_G07_BER"],
+    "hinweise": ["H_R1P4_1", "H_R1P4_2", "H_R1P4_3"]
+  },
+  "R1_P5": {
+    "raum": "R1",
+    "titel": "Die Rosette am Sekretär",
+    "typ": "rosette",
+    "pflicht": true,
+    "symbole": ["kirchturm", "leuchtturm", "faehre", "bake", "windmuehle", "moewe"],
+    "start": ["moewe", "moewe", "moewe", "moewe"],
+    "loesung": ["kirchturm", "leuchtturm", "faehre", "bake"],
+    "falsch": "R1_P5_WRONG",
+    "richtig": ["R1_P5_SOLVED"],
+    "bei_loesung": [{"nimm": "I_NOTIZBUCH"}, {"dokument": "D_NOTIZBUCH"}, {"sage": ["R1_NOTIZ_HAN"]}],
+    "hinweise": ["H_R1P5_1", "H_R1P5_2", "H_R1P5_3"]
+  },
+  "R1_P6": {
+    "raum": "R1",
+    "titel": "Das fehlende Handy",
+    "typ": "beobachtung",
+    "pflicht": true,
+    "richtig": ["R1_FOUND_HANDY"],
+    "hinweise": ["H_R1P6_1", "H_R1P6_2", "H_R1P6_3"]
+  },
+  "R1_T": {
+    "raum": "R1",
+    "titel": "Codeschloss Werkstatt",
+    "unterlagen": ["D_NOTIZBUCH"],
+    "typ": "code",
+    "format": "ziffern",
+    "laenge": 4,
+    "tuer": true,
+    "bild": "TUER_CODESCHLOSS",
+    "loesung": "5102",
+    "falsch": "DOOR_WRONG",
+    "richtig": ["R1_DOOR_OPEN"],
+    "voraussetzung": "pflicht:R1",
+    "hinweise": ["H_R1T_1", "H_R1T_2", "H_R1T_3"]
+  },
+  "R2_P1": {
+    "raum": "R2",
+    "titel": "Die herausgerissene Seite",
+    "typ": "benutzen",
+    "pflicht": true,
+    "richtig": ["R2_P1_SOLVED"],
+    "bei_loesung": [{"dokument": "D_LABORBUCH"}, {"sage": ["R2_P1_HAN"]}],
+    "hinweise": ["H_R2P1_1", "H_R2P1_2", "H_R2P1_3"]
+  },
+  "R2_P2": {
+    "raum": "R2",
+    "titel": "Datierungsassistent",
+    "typ": "werte",
+    "pflicht": true,
+    "aufgabe": "R2_P2_TASK",
+    "unterlagen": ["D_LABORBUCH", "D_RFA_LISTE", "D_PIGMENTE"],
+    "felder": [{"id": "0347", "name": "UI_MESSUNG_0347"}, {"id": "0348", "name": "UI_MESSUNG_0348"}],
+    "loesung": {"0347": "1921", "0348": "1802"},
+    "falsch": "R2_P2_WRONG",
+    "richtig": ["R2_P2_SOLVED_01", "R2_P2_SOLVED_02"],
+    "bei_loesung": [{"nimm": "I_RFA"}, {"sequenz": "ELIF"}, {"setze": "elif_nachricht"}],
+    "voraussetzung": "geloest:R2_P1",
+    "hinweise": ["H_R2P2_1", "H_R2P2_2", "H_R2P2_3"]
+  },
+  "R2_P3": {
+    "raum": "R2",
+    "titel": "Echt oder künstlich gealtert?",
+    "unterlagen": ["D_KRITERIEN"],
+    "typ": "klassifizieren",
+    "pflicht": true,
+    "kategorien": [{"id": "echt", "name": "UI_ECHT"}, {"id": "kuenstlich", "name": "UI_KUENSTLICH"}],
+    "elemente": [
+      {"id": "A", "bild": "CRAQUELE_A", "titel": "UI_CRAQ_A", "notiz": "UI_CRAQ_A_NOTIZ"},
+      {"id": "B", "bild": "CRAQUELE_B", "titel": "UI_CRAQ_B", "notiz": "UI_CRAQ_B_NOTIZ"},
+      {"id": "C", "bild": "CRAQUELE_C", "titel": "UI_CRAQ_C", "notiz": "UI_CRAQ_C_NOTIZ"},
+      {"id": "D", "bild": "CRAQUELE_D", "titel": "UI_CRAQ_D", "notiz": "UI_CRAQ_D_NOTIZ"}
+    ],
+    "loesung": {"A": "echt", "B": "kuenstlich", "C": "kuenstlich", "D": "kuenstlich"},
+    "falsch": "R2_P3_WRONG",
+    "richtig": ["R2_P3_SOLVED_01", "R2_P3_SOLVED_02"],
+    "hinweise": ["H_R2P3_1", "H_R2P3_2", "H_R2P3_3"]
+  },
+  "R2_T": {
+    "raum": "R2",
+    "titel": "Codeschloss Archiv",
+    "unterlagen": ["D_NOTIZBUCH"],
+    "typ": "code",
+    "format": "alnum",
+    "laenge": 6,
+    "tuer": true,
+    "bild": "TUER_CODESCHLOSS",
+    "loesung": "TI1921",
+    "falsch": "DOOR_WRONG",
+    "richtig": ["R2_DOOR_OPEN"],
+    "voraussetzung": "pflicht:R2",
+    "hinweise": ["H_R2T_1", "H_R2T_2", "H_R2T_3"]
+  },
+  "R3_P1": {
+    "raum": "R3",
+    "titel": "Der Brief von 1938",
+    "typ": "brief",
+    "pflicht": true,
+    "aufgabe": "R3_P1_TASK",
+    "dokument": "D_PROVENIENZ",
+    "schritte": ["r3_plz", "r3_uv"],
+    "richtig": ["R3_P1_SOLVED"],
+    "bei_loesung": [{"nimm": "I_PROVENIENZ"}],
+    "hinweise": ["H_R3P1_1", ["H_R3P1_2", {"wenn": "!item:I_UVLAMPE", "text": "H_R3P1_2B"}], "H_R3P1_3"]
+  },
+  "R3_P2": {
+    "raum": "R3",
+    "titel": "Einlieferungen Kerber",
+    "typ": "mehrfach",
+    "pflicht": true,
+    "aufgabe": "R3_P2_TASK",
+    "unterlagen": ["D_VERTRAEGE"],
+    "dokument": "D_VERTRAEGE",
+    "anzahl": 3,
+    "loesung": ["3", "5", "7"],
+    "falsch": "R3_P2_WRONG",
+    "richtig": ["R3_P2_SOLVED_01", "R3_P2_SOLVED_02"],
+    "bei_loesung": [{"setze": "gesehen_vertraege"}],
+    "hinweise": ["H_R3P2_1", "H_R3P2_2", "H_R3P2_3"]
+  },
+  "R3_P3": {
+    "raum": "R3",
+    "titel": "Die Verbindungskette",
+    "typ": "kette",
+    "pflicht": true,
+    "aufgabe": "R3_P3_TASK",
+    "unterlagen": ["D_GUTACHTEN"],
+    "personen": [
+      {"id": "henrik", "name": "Henrik Lund"},
+      {"id": "ingrid", "name": "Ingrid Lund"},
+      {"id": "brandes", "name": "Carl Brandes"},
+      {"id": "wolff", "name": "Viktor Wolff"}
+    ],
+    "firmen": [
+      {"id": "lundkunst", "name": "Lund Kunst ApS"},
+      {"id": "lundgren", "name": "Lundgren & Søn"},
+      {"id": "nordlicht", "name": "Galerie Nordlicht"},
+      {"id": "albers", "name": "Albers & Wolff"}
+    ],
+    "beweise": [
+      {"id": "widmung", "name": "UI_BEWEIS_WIDMUNG", "wenn": "flag:gesehen_widmung"},
+      {"id": "gaeste2022", "name": "UI_BEWEIS_GAESTE", "wenn": "flag:gesehen_gaeste"},
+      {"id": "cvr", "name": "UI_BEWEIS_CVR", "wenn": "item:I_CVR"},
+      {"id": "vertraege", "name": "UI_BEWEIS_VERTRAEGE", "wenn": "geloest:R3_P2"},
+      {"id": "provenienz", "name": "UI_BEWEIS_PROVENIENZ", "wenn": "geloest:R3_P1"},
+      {"id": "bankbrief", "name": "UI_BEWEIS_BANKBRIEF", "wenn": "optional:R3_BANK"}
+    ],
+    "loesung": {
+      "person": ["henrik"],
+      "beweis1": ["gaeste2022", "widmung"],
+      "firma": ["lundkunst"],
+      "beweis2": ["cvr"],
+      "beweis3": ["vertraege"]
+    },
+    "falsch": "R3_P3_WRONG",
+    "richtig": ["R3_P3_SOLVED"],
+    "bei_loesung": [{"nimm": "I_DOSSIER"}],
+    "voraussetzung": "geloest:R3_P2",
+    "hinweise": ["H_R3P3_1", "H_R3P3_2", "H_R3P3_3"]
+  },
+  "R3_T": {
+    "raum": "R3",
+    "titel": "Codeschloss Sicherheitszentrale",
+    "unterlagen": ["D_NOTIZBUCH"],
+    "typ": "code",
+    "format": "ziffern",
+    "laenge": 6,
+    "tuer": true,
+    "bild": "TUER_CODESCHLOSS",
+    "loesung": "116243",
+    "falsch": "DOOR_WRONG",
+    "richtig": ["R3_DOOR_OPEN"],
+    "voraussetzung": "pflicht:R3",
+    "hinweise": ["H_R3T_1", "H_R3T_2", "H_R3T_3"]
+  },
+  "R4_P1": {
+    "raum": "R4",
+    "titel": "Notstrom verteilen",
+    "typ": "schalter",
+    "pflicht": true,
+    "max": 10,
+    "kreise": [
+      {"nr": 1, "name": "UI_KREIS_1", "ampere": 1.0},
+      {"nr": 2, "name": "UI_KREIS_2", "ampere": 4.0},
+      {"nr": 3, "name": "UI_KREIS_3", "ampere": 2.0},
+      {"nr": 4, "name": "UI_KREIS_4", "ampere": 1.0},
+      {"nr": 5, "name": "UI_KREIS_5", "ampere": 1.5},
+      {"nr": 6, "name": "UI_KREIS_6", "ampere": 0.5},
+      {"nr": 7, "name": "UI_KREIS_7", "ampere": 5.0},
+      {"nr": 8, "name": "UI_KREIS_8", "ampere": 1.5},
+      {"nr": 9, "name": "UI_KREIS_9", "ampere": 6.0},
+      {"nr": 10, "name": "UI_KREIS_10", "ampere": 2.0}
+    ],
+    "loesung": [1, 2, 3, 4, 5, 6],
+    "regeln": {
+      "ueberlast": "R4_P1_OVERLOAD",
+      "notlicht": 1,
+      "ohne_licht": "R4_P1_NOLIGHT",
+      "server": 2,
+      "lueftung": 3,
+      "ueberhitzt": "R4_P1_HOT",
+      "fehlt": "R4_P1_MISSING"
+    },
+    "richtig": ["R4_P1_SOLVED"],
+    "bei_loesung": [{"setze": "strom"}],
+    "hinweise": ["H_R4P1_1", "H_R4P1_2", "H_R4P1_3"]
+  },
+  "R4_P2": {
+    "raum": "R4",
+    "titel": "Wem gehört G-07?",
+    "typ": "benutzen",
+    "pflicht": true,
+    "richtig": ["R4_P2_SOLVED_01", "R4_P2_SOLVED_02"],
+    "bei_loesung": [{"dokument": "D_KARTENLESER"}],
+    "voraussetzung": "geloest:R4_P1",
+    "hinweise": ["H_R4P2_1", "H_R4P2_2", "H_R4P2_3"]
+  },
+  "R4_P3": {
+    "raum": "R4",
+    "titel": "Wessen Handy ist das?",
+    "typ": "zuordnung",
+    "pflicht": true,
+    "aufgabe": "R4_P3_TASK",
+    "unterlagen": ["D_WLAN", "D_ZUTRITT"],
+    "frage_b": "R4_P3_B_TASK",
+    "dokument": "D_WLAN",
+    "personen": [
+      {"id": "konrad", "name": "Konrad Albers"},
+      {"id": "sander", "name": "Dr. Miriam Sander"},
+      {"id": "jonas", "name": "Jonas Albers"},
+      {"id": "wolff", "name": "Viktor Wolff"},
+      {"id": "elif", "name": "Elif Demir"},
+      {"id": "bernd", "name": "Bernd Kowalski"}
+    ],
+    "geraete": [
+      {"id": "iphone_konrad", "name": "iPhone von Konrad"},
+      {"id": "iphone_miriam", "name": "iPhone von Miriam"},
+      {"id": "galaxy_ja", "name": "Galaxy-JA"},
+      {"id": "vw_iphone", "name": "VW-iPhone"},
+      {"id": "pixel8", "name": "Pixel 8"},
+      {"id": "kb_dienst", "name": "KB-Dienst"}
+    ],
+    "loesung": {
+      "zuordnung": {
+        "konrad": "iphone_konrad",
+        "sander": "iphone_miriam",
+        "jonas": "galaxy_ja",
+        "wolff": "vw_iphone",
+        "elif": "pixel8",
+        "bernd": "kb_dienst"
+      },
+      "frage_b": "iphone_konrad"
+    },
+    "falsch": "R4_P3_WRONG",
+    "richtig": ["R4_P3_SOLVED"],
+    "voraussetzung": "geloest:R4_P1",
+    "hinweise": ["H_R4P3_1", "H_R4P3_2", "H_R4P3_3"]
+  },
+  "R4_P4": {
+    "raum": "R4",
+    "titel": "Die Zeitleiste um 22:12",
+    "typ": "raster",
+    "pflicht": true,
+    "aufgabe": "R4_P4_TASK",
+    "unterlagen": ["D_ZUTRITT", "D_ALARME", "D_WAECHTER", "D_WLAN"],
+    "personen": [
+      {"id": "wolff", "name": "Viktor Wolff"},
+      {"id": "jonas", "name": "Jonas Albers"},
+      {"id": "elif", "name": "Elif Demir"},
+      {"id": "bernd", "name": "Bernd Kowalski"},
+      {"id": "sander", "name": "Dr. Miriam Sander"}
+    ],
+    "status": [
+      {"id": "aussen", "name": "UI_STATUS_AUSSEN"},
+      {"id": "woanders", "name": "UI_STATUS_WOANDERS"},
+      {"id": "ohne_alibi", "name": "UI_STATUS_OHNE_ALIBI"}
+    ],
+    "fragen": [{"id": "werkstatt", "text": "UI_FRAGE_WERKSTATT"}, {"id": "notausgang", "text": "UI_FRAGE_NOTAUSGANG"}],
+    "loesung": {
+      "status": {"wolff": "aussen", "jonas": "aussen", "elif": "aussen", "bernd": "woanders", "sander": "ohne_alibi"},
+      "fragen": {"werkstatt": "sander", "notausgang": "sander"}
+    },
+    "falsch": "R4_P4_WRONG",
+    "richtig": ["R4_P4_SOLVED_01", "R4_P4_SOLVED_02"],
+    "bei_loesung": [{"sage": ["R4_PRINT"]}, {"nimm": "I_ZUTRITT"}, {"nimm": "I_WLAN"}],
+    "voraussetzung": "geloest:R4_P1",
+    "hinweise": ["H_R4P4_1", "H_R4P4_2", "H_R4P4_3"]
+  },
+  "R4_T": {
+    "raum": "R4",
+    "titel": "Tür zum Auktionssaal",
+    "typ": "drehscheiben",
+    "tuer": true,
+    "bild": "TUER_SAAL",
+    "aufgabe": "R4_DOOR_LOOK",
+    "unterlagen": ["D_NOTIZBUCH"],
+    "scheiben": [{"name": "UI_STUNDEN", "max": 23}, {"name": "UI_MINUTEN", "max": 59}],
+    "loesung": [11, 16],
+    "falsch": "DOOR_WRONG",
+    "richtig": ["R4_DOOR_OPEN"],
+    "voraussetzung": "pflicht:R4",
+    "hinweise": ["H_R4T_1", "H_R4T_2", "H_R4T_3"]
+  },
+  "R5_P1": {
+    "raum": "R5",
+    "titel": "Die Beweiswand",
+    "typ": "beweiswand",
+    "pflicht": true,
+    "aufgabe": "R5_WAND_TASK",
+    "felder": [
+      {
+        "id": "taeter",
+        "name": "UI_FELD_TAETER",
+        "optionen": [
+          {"id": "wolff", "name": "Viktor Wolff", "falsch": "R5_W_WOLFF"},
+          {"id": "jonas", "name": "Jonas Albers", "falsch": "R5_W_JONAS"},
+          {"id": "elif", "name": "Elif Demir", "falsch": "R5_W_ELIF"},
+          {"id": "bernd", "name": "Bernd Kowalski", "falsch": "R5_W_BERND"},
+          {"id": "sander", "name": "Dr. Miriam Sander"}
+        ]
+      },
+      {
+        "id": "motiv",
+        "name": "UI_FELD_MOTIV",
+        "falsch": "R5_W_MOTIV",
+        "optionen": [
+          {"id": "erbschaft", "name": "Erbschaft"},
+          {"id": "rettung", "name": "Rettung des Hauses (Provision)"},
+          {"id": "vertuschung", "name": "Vertuschung des Kunstbetrugs"},
+          {"id": "analysefehler", "name": "Fehler bei der eigenen Analyse vertuschen"},
+          {"id": "rache", "name": "Kränkung und Rache"}
+        ]
+      },
+      {
+        "id": "waffe",
+        "name": "UI_FELD_WAFFE",
+        "falsch": "R5_W_WAFFE",
+        "optionen": [
+          {"id": "leiter", "name": "Bibliotheksleiter"},
+          {"id": "prisma", "name": "Kristallprisma"},
+          {"id": "hammer", "name": "Auktionshammer"},
+          {"id": "brieffoeffner", "name": "Brieföffner"}
+        ]
+      },
+      {
+        "id": "zeit",
+        "name": "UI_FELD_ZEIT",
+        "falsch": "R5_W_ZEIT",
+        "optionen": [
+          {"id": "2122", "name": "21:22"},
+          {"id": "2144", "name": "21:44"},
+          {"id": "2204", "name": "22:04"},
+          {"id": "2212", "name": "22:12"},
+          {"id": "2219", "name": "22:19"},
+          {"id": "2241", "name": "22:41"}
+        ]
+      }
+    ],
+    "loesung": {"taeter": "sander", "motiv": "vertuschung", "waffe": "prisma", "zeit": "2212"},
+    "benoetigt": [
+      {"items": ["I_G07"], "fehlt": "R5_W_MISSING_R1"},
+      {"items": ["I_RFA", "I_PROVENIENZ"], "fehlt": "R5_W_MISSING_R2"},
+      {"items": ["I_DOSSIER"], "fehlt": "R5_W_MISSING_R3"},
+      {"items": ["I_ZUTRITT"], "fehlt": "R5_W_MISSING_R4"},
+      {"items": ["I_WLAN"], "fehlt": "R5_W_MISSING_R4"}
+    ],
+    "richtig": ["R5_W_SOLVED"],
+    "bei_loesung": [{"sequenz": "VERSAMMLUNG"}, {"raetsel": "R5_P2"}],
+    "hinweise": ["H_R5P1_1", "H_R5P1_2", "H_R5P1_3"]
+  },
+  "R5_P2": {
+    "raum": "R5",
+    "titel": "Die Konfrontation",
+    "typ": "konfrontation",
+    "pflicht": true,
+    "aufgabe": "R5_C_TASK",
+    "falsch": ["R5_C_WRONG_01", "R5_C_WRONG_02", "R5_C_WRONG_03"],
+    "behauptungen": [
+      {
+        "id": "C1",
+        "text": "R5_C1",
+        "beweise": ["I_RFA", "I_PROVENIENZ"],
+        "ok": ["R5_C1_OK"],
+        "hinweise": ["H_R5C1_1", "H_R5C1_2", "H_R5C1_3"]
+      },
+      {
+        "id": "C2",
+        "text": "R5_C2",
+        "beweise": ["I_DOSSIER"],
+        "ok": ["R5_C2_OK_01", "R5_C2_OK_02"],
+        "hinweise": ["H_R5C2_1", "H_R5C2_2", "H_R5C2_3"]
+      },
+      {
+        "id": "C3",
+        "text": "R5_C3",
+        "beweise": ["I_ZUTRITT"],
+        "ok": ["R5_C3_OK"],
+        "hinweise": ["H_R5C3_1", "H_R5C3_2", "H_R5C3_3"]
+      },
+      {
+        "id": "C4",
+        "text": "R5_C4",
+        "beweise": ["I_WLAN"],
+        "ok": ["R5_C4_OK_01", "R5_C4_OK_02"],
+        "hinweise": ["H_R5C4_1", "H_R5C4_2", "H_R5C4_3"]
+      },
+      {
+        "id": "C5",
+        "text": "R5_C5",
+        "beweise": ["I_G07"],
+        "ok": ["R5_C5_OK_01", "R5_C5_OK_02", "R5_C5_OK_03"],
+        "hinweise": ["H_R5C5_1", "H_R5C5_2", "H_R5C5_3"]
+      },
+      {
+        "id": "C6",
+        "text": "R5_C6",
+        "aufgabe": "R5_C6_TASK",
+        "wort": "Bibliotheksleiter",
+        "falsches_wort": "R5_C6_WRONG_WORD",
+        "erschuettert": true,
+        "ok": ["R5_C6_OK_01", "R5_C6_OK_02", "R5_C6_OK_03", "R5_C6_OK_04"],
+        "hinweise": ["H_R5C6_1", "H_R5C6_2", "H_R5C6_3"]
+      }
+    ],
+    "richtig": [],
+    "bei_loesung": [{"sequenz": "GESTAENDNIS"}, {"sequenz": "EPILOG"}, {"bericht": true}],
+    "voraussetzung": "geloest:R5_P1"
+  }
+}

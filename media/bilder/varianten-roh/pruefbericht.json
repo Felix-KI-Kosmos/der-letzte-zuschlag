@@ -1,0 +1,155 @@
+{
+  "R1_MAIN_OHNE_PRISMA": {
+    "grundbild": "R1_MAIN",
+    "geaenderte_pixel": 12429,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R1_SCHREIBTISCH_OHNE_BRIEFOEFFNER": {
+    "grundbild": "R1_SCHREIBTISCH",
+    "geaenderte_pixel": 55872,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R1_SCHREIBTISCH_OHNE_PRISMA": {
+    "grundbild": "R1_SCHREIBTISCH",
+    "geaenderte_pixel": 85735,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R2_MAIN_OHNE_BLEISTIFT": {
+    "grundbild": "R2_MAIN",
+    "geaenderte_pixel": 1994,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R2_MAIN_OHNE_UVLAMPE": {
+    "grundbild": "R2_MAIN",
+    "geaenderte_pixel": 15615,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R2_PINNWAND_OHNE_VISITENKARTE": {
+    "grundbild": "R2_PINNWAND",
+    "geaenderte_pixel": 34076,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R2_WERKBANK_OHNE_BLEISTIFT": {
+    "grundbild": "R2_WERKBANK",
+    "geaenderte_pixel": 12346,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R2_WERKBANK_OHNE_UVLAMPE": {
+    "grundbild": "R2_WERKBANK",
+    "geaenderte_pixel": 119886,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R3_FAX_OHNE_CVR": {
+    "grundbild": "R3_FAX",
+    "geaenderte_pixel": 99890,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R3_MAIN_OHNE_CVR": {
+    "grundbild": "R3_MAIN",
+    "geaenderte_pixel": 6436,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R1_SCHREIBTISCH_OHNE_BRIEFOEFFNER_PRISMA": {
+    "grundbild": "R1_SCHREIBTISCH",
+    "geaenderte_pixel": 141607,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R2_MAIN_OHNE_UVLAMPE_BLEISTIFT": {
+    "grundbild": "R2_MAIN",
+    "geaenderte_pixel": 17609,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R2_WERKBANK_OHNE_UVLAMPE_BLEISTIFT": {
+    "grundbild": "R2_WERKBANK",
+    "geaenderte_pixel": 132232,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R2_RFA_OHNE_AUSDRUCK": {
+    "grundbild": "R2_RFA",
+    "geaenderte_pixel": 43475,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R3_LEUCHTTISCH_OHNE_PROVENIENZ": {
+    "grundbild": "R3_LEUCHTTISCH",
+    "geaenderte_pixel": 173497,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R4_MAIN_DARK_OHNE_AUSDRUCK": {
+    "grundbild": "R4_MAIN_DARK",
+    "geaenderte_pixel": 5093,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  },
+  "R4_MAIN_POWER_OHNE_AUSDRUCK": {
+    "grundbild": "R4_MAIN_POWER",
+    "geaenderte_pixel": 5200,
+    "pixel_ausserhalb_maske_veraendert": 0,
+    "groesse": [
+      1536,
+      1024
+    ]
+  }
+}

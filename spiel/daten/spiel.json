@@ -1,0 +1,59 @@
+{
+  "titel": "Der letzte Zuschlag",
+  "untertitel": "Ein Kriminalfall in der Speicherstadt",
+  "startinventar": ["I_TASCHENLAMPE"],
+  "raeume": ["R1", "R2", "R3", "R4", "R5"],
+  "punkte": {
+    "raetsel": 100,
+    "tuer": 50,
+    "optional": 50,
+    "behauptung": 50,
+    "hinweis": [10, 25, 50],
+    "beweiswand_falsch": 50,
+    "beweis_falsch": 25
+  },
+  "raenge": [
+    {"sterne": 3, "ab": 1955, "titel": "Legende der Mordkommission", "text": "END_3"},
+    {"sterne": 2, "ab": 1380, "titel": "Scharfer Blick", "text": "END_2"},
+    {"sterne": 1, "ab": 0, "titel": "Spürnase", "text": "END_1"}
+  ],
+  "maximum": 2600,
+  "maximum_ohne_optional": 2300,
+  "fehlversuche_bis_hanne": 3,
+  "optionale": {
+    "R1_FOTO": {"raum": "R1", "aktionen": [{"nimm": "I_FOTO_2011"}, {"dokument": "D_FOTO_2011"}]},
+    "R2_VISITE": {"raum": "R2", "aktionen": [{"nimm": "I_VISITENKARTE"}, {"dokument": "D_VISITENKARTE"}]},
+    "R3_BANK": {"raum": "R3", "aktionen": [{"dokument": "D_BANKBRIEF"}, {"sage": ["R3_OPT_BANK_HAN"]}]},
+    "R3_INVEST": {"raum": "R3", "aktionen": [{"dokument": "D_INVEST"}, {"sage": ["R3_OPT_INVEST_HAN"]}]},
+    "R3_EINBRUCH": {"raum": "R3", "aktionen": [{"dokument": "D_EINBRUCH"}, {"sage": ["R3_OPT_EINBRUCH_HAN"]}]},
+    "R4_WACHBUCH": {"raum": "R4", "aktionen": [{"dokument": "D_WACHBUCH"}, {"sage": ["R4_OPT_WACHBUCH_HAN"]}]}
+  },
+  "allgemeine_hinweise": {
+    "erkunden": "H_GEN_EXPLORE",
+    "fehlversuche": "H_GEN_3FAIL",
+    "erledigt": "H_GEN_ALLDONE",
+    "raum_geloest": "H_GEN_ROOMDONE",
+    "raum_geloest_alles": "H_GEN_ROOMDONE_ALL",
+    "kosten": "H_GEN_COST",
+    "tuer_ohne_buch": "H_R1T_0"
+  },
+  "atmosphaere": {
+    "prolog": "sturm",
+    "R1": "sturm",
+    "R2": "regen",
+    "R3": "neon",
+    "R4": "server",
+    "R5": "morgen",
+    "epilog": "morgen"
+  },
+  "sprecher": {
+    "ERZ": {"name": "Erzähler", "farbe": "#A9B6D3"},
+    "HAN": {"name": "Hanne", "farbe": "#2EC4C9", "bild": "P_HANNE"},
+    "BER": {"name": "Bernd", "farbe": "#FFB020", "bild": "P_BERND"},
+    "WOL": {"name": "Wolff", "farbe": "#7FA7FF", "bild": "P_WOLFF"},
+    "JON": {"name": "Jonas", "farbe": "#3DCC7A", "bild": "P_JONAS"},
+    "ELI": {"name": "Elif", "farbe": "#FF8FB1", "bild": "P_ELIF"},
+    "SAN": {"name": "Sander", "farbe": "#9B7BFF", "bild": "P_SANDER"},
+    "KON": {"name": "Konrad", "farbe": "#E5533D", "bild": "P_KONRAD"}
+  }
+}

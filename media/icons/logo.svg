@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 120" role="img" aria-label="Der letzte Zuschlag">
+  <circle cx="60" cy="64" r="50" fill="#C98500"/>
+  <circle cx="60" cy="58" r="50" fill="#FFB020"/>
+  <g fill="#14213D" transform="translate(24 24) scale(1.5)">
+    <g transform="rotate(-38 24 24)"><rect x="11" y="7" width="24" height="12" rx="4"/><rect x="20.5" y="17" width="5" height="23" rx="2.5"/></g>
+    <rect x="27" y="38" width="15" height="5" rx="2.5"/>
+  </g>
+  <text x="128" y="50" fill="#A9B6D3" font-family="Nunito, ui-rounded, 'SF Pro Rounded', system-ui, sans-serif" font-weight="800" font-size="24" letter-spacing="3">DER LETZTE</text>
+  <text x="125" y="98" fill="#F4F6FB" font-family="Nunito, ui-rounded, 'SF Pro Rounded', system-ui, sans-serif" font-weight="900" font-size="52" letter-spacing="-0.5">ZUSCHLAG</text>
+</svg>

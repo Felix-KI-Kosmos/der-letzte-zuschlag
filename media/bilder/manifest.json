@@ -1,0 +1,1080 @@
+[
+  {
+    "id": "P_HANNE",
+    "gruppe": "1 Figuren",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Hinweis-Panel, Sprechblasen, Zwischensequenzen",
+    "referenz": [],
+    "datei": "bilder/P_HANNE.png"
+  },
+  {
+    "id": "P_HANNE_TELEFON",
+    "gruppe": "1 Figuren",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Anruf-Animation, Prolog",
+    "referenz": [
+      "P_HANNE"
+    ],
+    "datei": "bilder/P_HANNE_TELEFON.png"
+  },
+  {
+    "id": "P_BERND",
+    "gruppe": "1 Figuren",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Prolog, Fallakte",
+    "referenz": [],
+    "datei": "bilder/P_BERND.png"
+  },
+  {
+    "id": "P_WOLFF",
+    "gruppe": "1 Figuren",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Vernehmung, Fallakte, Konfrontation",
+    "referenz": [],
+    "datei": "bilder/P_WOLFF.png"
+  },
+  {
+    "id": "P_JONAS",
+    "gruppe": "1 Figuren",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Vernehmung, Fallakte, Konfrontation",
+    "referenz": [],
+    "datei": "bilder/P_JONAS.png"
+  },
+  {
+    "id": "P_ELIF",
+    "gruppe": "1 Figuren",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Sprachnachricht, Fallakte, Epilog",
+    "referenz": [],
+    "datei": "bilder/P_ELIF.png"
+  },
+  {
+    "id": "P_SANDER",
+    "gruppe": "1 Figuren",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Vernehmung, Fallakte, Konfrontation (Behauptungen 1–5)",
+    "referenz": [],
+    "datei": "bilder/P_SANDER.png"
+  },
+  {
+    "id": "P_SANDER_ERSCHUETTERT",
+    "gruppe": "1 Figuren",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Konfrontation (ab Behauptung 6), Geständnis",
+    "referenz": [
+      "P_SANDER"
+    ],
+    "datei": "bilder/P_SANDER_ERSCHUETTERT.png"
+  },
+  {
+    "id": "P_KONRAD",
+    "gruppe": "1 Figuren",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Fallakte (Opfer), Rückblenden",
+    "referenz": [],
+    "datei": "bilder/P_KONRAD.png"
+  },
+  {
+    "id": "KEYART",
+    "gruppe": "2 Titel und Fallpfad",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Startbildschirm (Logo wird oben links per HTML gesetzt)",
+    "referenz": [],
+    "datei": "bilder/KEYART.png"
+  },
+  {
+    "id": "FALLPFAD",
+    "gruppe": "2 Titel und Fallpfad",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Fallpfad-Hintergrund (Knoten per HTML)",
+    "referenz": [],
+    "datei": "bilder/FALLPFAD.png"
+  },
+  {
+    "id": "CS_PRO_01",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Prolog PRO_01",
+    "referenz": [],
+    "datei": "bilder/CS_PRO_01.png"
+  },
+  {
+    "id": "CS_PRO_02",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Prolog PRO_02–PRO_04 (Hannes Anruf)",
+    "referenz": [
+      "P_HANNE_TELEFON"
+    ],
+    "datei": "bilder/CS_PRO_02.png"
+  },
+  {
+    "id": "CS_PRO_03",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Prolog PRO_05–PRO_14 (Foyer)",
+    "referenz": [
+      "P_BERND"
+    ],
+    "datei": "bilder/CS_PRO_03.png"
+  },
+  {
+    "id": "CS_PRO_04",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Prolog PRO_15 (vor dem Büro)",
+    "referenz": [
+      "P_BERND"
+    ],
+    "datei": "bilder/CS_PRO_04.png"
+  },
+  {
+    "id": "CS_ZW1",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Zwischensequenz 1 (Vernehmung Wolff, 00:30)",
+    "referenz": [
+      "P_WOLFF",
+      "P_HANNE"
+    ],
+    "datei": "bilder/CS_ZW1.png"
+  },
+  {
+    "id": "CS_ZW2",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Zwischensequenz 2 (Telefonat Sander, 02:20)",
+    "referenz": [
+      "P_SANDER"
+    ],
+    "datei": "bilder/CS_ZW2.png"
+  },
+  {
+    "id": "CS_ZW3",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Zwischensequenz 3 (Vernehmung Jonas, 03:45)",
+    "referenz": [
+      "P_JONAS",
+      "P_HANNE"
+    ],
+    "datei": "bilder/CS_ZW3.png"
+  },
+  {
+    "id": "CS_R2_ELIF",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Elifs Sprachnachricht (02:10)",
+    "referenz": [
+      "P_ELIF"
+    ],
+    "datei": "bilder/CS_R2_ELIF.png"
+  },
+  {
+    "id": "CS_R4_STROMAUSFALL",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Einstieg Raum 4 (Stromausfall)",
+    "referenz": [],
+    "datei": "bilder/CS_R4_STROMAUSFALL.png"
+  },
+  {
+    "id": "CS_R5_VERSAMMLUNG",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Einstieg Konfrontation (09:30); falls das Modell nicht alle 6 Referenzen annimmt: ohne Referenzen erzeugen, die Szene ist kurz zu sehen",
+    "referenz": [
+      "P_WOLFF",
+      "P_JONAS",
+      "P_ELIF",
+      "P_BERND",
+      "P_HANNE",
+      "P_SANDER"
+    ],
+    "datei": "bilder/CS_R5_VERSAMMLUNG.png"
+  },
+  {
+    "id": "CS_GEST",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Geständnis",
+    "referenz": [
+      "P_SANDER_ERSCHUETTERT"
+    ],
+    "datei": "bilder/CS_GEST.png"
+  },
+  {
+    "id": "CS_EPI_01",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Epilog EPI_03 (Atelier Kopenhagen)",
+    "referenz": [],
+    "datei": "bilder/CS_EPI_01.png"
+  },
+  {
+    "id": "CS_EPI_02",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Epilog EPI_06 (Elif ein Jahr später)",
+    "referenz": [
+      "P_ELIF"
+    ],
+    "datei": "bilder/CS_EPI_02.png"
+  },
+  {
+    "id": "CS_EPI_03",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Epilog EPI_07 (Der Auktionshammer)",
+    "referenz": [],
+    "datei": "bilder/CS_EPI_03.png"
+  },
+  {
+    "id": "CS_EPI_04",
+    "gruppe": "3 Zwischensequenzen",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Epilog EPI_08 (Franzbrötchen)",
+    "referenz": [
+      "P_HANNE"
+    ],
+    "datei": "bilder/CS_EPI_04.png"
+  },
+  {
+    "id": "R1_MAIN",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Raumansicht R1 (Hotspots per HTML)",
+    "referenz": [],
+    "datei": "bilder/R1_MAIN.png"
+  },
+  {
+    "id": "R1_MAIN_OHNE_PRISMA",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R1_MAIN: gleiches Bild ohne das Kristallprisma",
+    "referenz": [
+      "R1_MAIN"
+    ],
+    "datei": "bilder/R1_MAIN_OHNE_PRISMA.png",
+    "variante_von": "R1_MAIN",
+    "ohne": [
+      "Kristallprisma auf dem Schreibtisch rechts neben dem Monitor – x 57.9–64.5 %, y 51.3–63.6 % des Bildes (Pixel x 890–990, y 525–651, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "item:I_PRISMA"
+  },
+  {
+    "id": "R1_SCHREIBTISCH",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Schreibtisch",
+    "referenz": [],
+    "datei": "bilder/R1_SCHREIBTISCH.png"
+  },
+  {
+    "id": "R1_SCHREIBTISCH_OHNE_BRIEFOEFFNER",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R1_SCHREIBTISCH: gleiches Bild ohne den Brieföffner",
+    "referenz": [
+      "R1_SCHREIBTISCH"
+    ],
+    "datei": "bilder/R1_SCHREIBTISCH_OHNE_BRIEFOEFFNER.png",
+    "variante_von": "R1_SCHREIBTISCH",
+    "ohne": [
+      "goldener Brieföffner rechts neben dem Kurzbefund – x 58–78 %, y 41.4–60.5 % des Bildes (Pixel x 891–1198, y 424–620, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "flag:brieffoeffner_genommen"
+  },
+  {
+    "id": "R1_SCHREIBTISCH_OHNE_PRISMA",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R1_SCHREIBTISCH: gleiches Bild ohne das Kristallprisma",
+    "referenz": [
+      "R1_SCHREIBTISCH"
+    ],
+    "datei": "bilder/R1_SCHREIBTISCH_OHNE_PRISMA.png",
+    "variante_von": "R1_SCHREIBTISCH",
+    "ohne": [
+      "Kristallprisma links hinter dem Kurzbefund – x 30.9–53.7 %, y 18.4–44.1 % des Bildes (Pixel x 475–825, y 188–452, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "item:I_PRISMA"
+  },
+  {
+    "id": "R1_SCHREIBTISCH_OHNE_BRIEFOEFFNER_PRISMA",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R1_SCHREIBTISCH: gleiches Bild ohne den Brieföffner und ohne das Kristallprisma",
+    "referenz": [
+      "R1_SCHREIBTISCH"
+    ],
+    "datei": "bilder/R1_SCHREIBTISCH_OHNE_BRIEFOEFFNER_PRISMA.png",
+    "variante_von": "R1_SCHREIBTISCH",
+    "ohne": [
+      "goldener Brieföffner rechts neben dem Kurzbefund – x 58–78 %, y 41.4–60.5 % des Bildes (Pixel x 891–1198, y 424–620, Maskenkontur inkl. Schatten)",
+      "Kristallprisma links hinter dem Kurzbefund – x 30.9–53.7 %, y 18.4–44.1 % des Bildes (Pixel x 475–825, y 188–452, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": [
+      "flag:brieffoeffner_genommen",
+      "item:I_PRISMA"
+    ]
+  },
+  {
+    "id": "R1_BIBLIOTHEK",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Bibliothekswand",
+    "referenz": [],
+    "datei": "bilder/R1_BIBLIOTHEK.png"
+  },
+  {
+    "id": "R1_SEKRETAER",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Sekretär (Rosette per SVG)",
+    "referenz": [],
+    "datei": "bilder/R1_SEKRETAER.png"
+  },
+  {
+    "id": "R1_WAND",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Bilderwand (Inhalte per HTML)",
+    "referenz": [],
+    "datei": "bilder/R1_WAND.png"
+  },
+  {
+    "id": "R1_ELBKARTE",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Antike Elbkarte (Symbole und Beschriftung per SVG/HTML)",
+    "referenz": [],
+    "datei": "bilder/R1_ELBKARTE.png"
+  },
+  {
+    "id": "R1_HEIZKOERPER_DUNKEL",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Heizkörper (ohne Licht)",
+    "referenz": [],
+    "datei": "bilder/R1_HEIZKOERPER_DUNKEL.png"
+  },
+  {
+    "id": "R1_HEIZKOERPER_LICHT",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Heizkörper (Taschenlampe)",
+    "referenz": [
+      "R1_HEIZKOERPER_DUNKEL"
+    ],
+    "datei": "bilder/R1_HEIZKOERPER_LICHT.png"
+  },
+  {
+    "id": "FOTO_2015",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Pressefoto 2015 (Prisma, Gravur nach vorn)",
+    "referenz": [
+      "P_KONRAD"
+    ],
+    "datei": "bilder/FOTO_2015.png"
+  },
+  {
+    "id": "FOTO_2011",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Optionaler Fund: Foto Konrad und Miriam 2011",
+    "referenz": [
+      "P_KONRAD",
+      "P_SANDER"
+    ],
+    "datei": "bilder/FOTO_2011.png"
+  },
+  {
+    "id": "ART_MOEWEN",
+    "gruppe": "4 Raum 1 – Büro",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Katalogseite: Holzschnitt „Möwen über dem Fleet“ (1911)",
+    "referenz": [],
+    "datei": "bilder/ART_MOEWEN.png"
+  },
+  {
+    "id": "R2_MAIN",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Raumansicht R2",
+    "referenz": [],
+    "datei": "bilder/R2_MAIN.png"
+  },
+  {
+    "id": "R2_MAIN_OHNE_UVLAMPE",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R2_MAIN: gleiches Bild ohne die UV-Lampe",
+    "referenz": [
+      "R2_MAIN"
+    ],
+    "datei": "bilder/R2_MAIN_OHNE_UVLAMPE.png",
+    "variante_von": "R2_MAIN",
+    "ohne": [
+      "UV-Lampe auf der Werkbank rechts neben dem Stiftebecher – x 39.3–51.4 %, y 60.7–69 % des Bildes (Pixel x 604–790, y 622–707, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "flag:uv_eingesteckt"
+  },
+  {
+    "id": "R2_MAIN_OHNE_BLEISTIFT",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R2_MAIN: gleiches Bild ohne den linken gelben Bleistift im Stiftebecher",
+    "referenz": [
+      "R2_MAIN"
+    ],
+    "datei": "bilder/R2_MAIN_OHNE_BLEISTIFT.png",
+    "variante_von": "R2_MAIN",
+    "ohne": [
+      "linker gelber Bleistift im Stiftebecher auf der Werkbank; Becher und übrige Stifte bleiben – x 35–37 %, y 56.3–62.7 % des Bildes (Pixel x 537–568, y 577–642, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "flag:bleistift_genommen"
+  },
+  {
+    "id": "R2_MAIN_OHNE_UVLAMPE_BLEISTIFT",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R2_MAIN: gleiches Bild ohne die UV-Lampe und ohne den linken gelben Bleistift im Stiftebecher",
+    "referenz": [
+      "R2_MAIN"
+    ],
+    "datei": "bilder/R2_MAIN_OHNE_UVLAMPE_BLEISTIFT.png",
+    "variante_von": "R2_MAIN",
+    "ohne": [
+      "UV-Lampe auf der Werkbank rechts neben dem Stiftebecher – x 39.3–51.4 %, y 60.7–69 % des Bildes (Pixel x 604–790, y 622–707, Maskenkontur inkl. Schatten)",
+      "linker gelber Bleistift im Stiftebecher auf der Werkbank; Becher und übrige Stifte bleiben – x 35–37 %, y 56.3–62.7 % des Bildes (Pixel x 537–568, y 577–642, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": [
+      "flag:uv_eingesteckt",
+      "flag:bleistift_genommen"
+    ]
+  },
+  {
+    "id": "R2_WERKBANK",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Werkbank",
+    "referenz": [],
+    "datei": "bilder/R2_WERKBANK.png"
+  },
+  {
+    "id": "R2_WERKBANK_OHNE_UVLAMPE",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R2_WERKBANK: gleiches Bild ohne die UV-Lampe",
+    "referenz": [
+      "R2_WERKBANK"
+    ],
+    "datei": "bilder/R2_WERKBANK_OHNE_UVLAMPE.png",
+    "variante_von": "R2_WERKBANK",
+    "ohne": [
+      "UV-Lampe (Taschenlampe mit violettem Glas) links unten – x 0–26.1 %, y 54.5–85.4 % des Bildes (Pixel x 0–401, y 558–875, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "flag:uv_eingesteckt"
+  },
+  {
+    "id": "R2_WERKBANK_OHNE_BLEISTIFT",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R2_WERKBANK: gleiches Bild ohne den gelben Bleistift links im Stiftebecher",
+    "referenz": [
+      "R2_WERKBANK"
+    ],
+    "datei": "bilder/R2_WERKBANK_OHNE_BLEISTIFT.png",
+    "variante_von": "R2_WERKBANK",
+    "ohne": [
+      "gelber Bleistift mit rosa Radiergummi, links im Stiftebecher; Becher und übrige Stifte bleiben – x 18.3–23.9 %, y 24–39.1 % des Bildes (Pixel x 281–367, y 246–400, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "flag:bleistift_genommen"
+  },
+  {
+    "id": "R2_WERKBANK_OHNE_UVLAMPE_BLEISTIFT",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R2_WERKBANK: gleiches Bild ohne die UV-Lampe und ohne den gelben Bleistift links im Stiftebecher",
+    "referenz": [
+      "R2_WERKBANK"
+    ],
+    "datei": "bilder/R2_WERKBANK_OHNE_UVLAMPE_BLEISTIFT.png",
+    "variante_von": "R2_WERKBANK",
+    "ohne": [
+      "UV-Lampe (Taschenlampe mit violettem Glas) links unten – x 0–26.1 %, y 54.5–85.4 % des Bildes (Pixel x 0–401, y 558–875, Maskenkontur inkl. Schatten)",
+      "gelber Bleistift mit rosa Radiergummi, links im Stiftebecher; Becher und übrige Stifte bleiben – x 18.3–23.9 %, y 24–39.1 % des Bildes (Pixel x 281–367, y 246–400, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": [
+      "flag:uv_eingesteckt",
+      "flag:bleistift_genommen"
+    ]
+  },
+  {
+    "id": "R2_RFA",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht RFA-Gerät (Display per HTML)",
+    "referenz": [],
+    "datei": "bilder/R2_RFA.png"
+  },
+  {
+    "id": "R2_RFA_OHNE_AUSDRUCK",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R2_RFA: gleiches Bild ohne den Papierstreifen im Befund-Drucker",
+    "referenz": [
+      "R2_RFA"
+    ],
+    "datei": "bilder/R2_RFA_OHNE_AUSDRUCK.png",
+    "variante_von": "R2_RFA",
+    "ohne": [
+      "Papierstreifen, der oben aus dem Befund-Drucker ragt; Druckschlitz bleibt leer – x 65.5–79 %, y 52–67.5 % des Bildes (Pixel x 1006–1213, y 532–691, gemessen)"
+    ],
+    "wenn": "!geloest:R2_P2|item:I_RFA"
+  },
+  {
+    "id": "R2_PIGMENTSCHRANK",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Pigmentschrank (Etiketten per HTML)",
+    "referenz": [],
+    "datei": "bilder/R2_PIGMENTSCHRANK.png"
+  },
+  {
+    "id": "R2_PINNWAND",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Pinnwand (Fotos per HTML)",
+    "referenz": [],
+    "datei": "bilder/R2_PINNWAND.png"
+  },
+  {
+    "id": "R2_PINNWAND_OHNE_VISITENKARTE",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R2_PINNWAND: gleiches Bild ohne die Visitenkarte (die Pinnnadel bleibt)",
+    "referenz": [
+      "R2_PINNWAND"
+    ],
+    "datei": "bilder/R2_PINNWAND_OHNE_VISITENKARTE.png",
+    "variante_von": "R2_PINNWAND",
+    "ohne": [
+      "Visitenkarte rechts unten; die violette Pinnnadel bleibt – x 70–85.8 %, y 75.8–91.3 % des Bildes (Pixel x 1075–1318, y 776–935, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "optional:R2_VISITE"
+  },
+  {
+    "id": "CRAQUELE_A",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1024x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Mikroskop-Foto A: Elbstrand-Studie, 2017 – echt",
+    "referenz": [],
+    "datei": "bilder/CRAQUELE_A.png"
+  },
+  {
+    "id": "CRAQUELE_B",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1024x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Mikroskop-Foto B: Hafenkräne, 2019 – künstlich",
+    "referenz": [],
+    "datei": "bilder/CRAQUELE_B.png"
+  },
+  {
+    "id": "CRAQUELE_C",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1024x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Mikroskop-Foto C: Bildnis M., 2022 – künstlich",
+    "referenz": [],
+    "datei": "bilder/CRAQUELE_C.png"
+  },
+  {
+    "id": "CRAQUELE_D",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1024x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Mikroskop-Foto D: Nachtfähre, 2026 – künstlich",
+    "referenz": [],
+    "datei": "bilder/CRAQUELE_D.png"
+  },
+  {
+    "id": "ART_NACHTFAEHRE",
+    "gruppe": "5 Raum 2 – Werkstatt",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Das Gemälde „Nachtfähre“ (R2, R5, Epilog)",
+    "referenz": [],
+    "datei": "bilder/ART_NACHTFAEHRE.png"
+  },
+  {
+    "id": "R3_MAIN",
+    "gruppe": "6 Raum 3 – Archiv",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Raumansicht R3",
+    "referenz": [],
+    "datei": "bilder/R3_MAIN.png"
+  },
+  {
+    "id": "R3_MAIN_OHNE_CVR",
+    "gruppe": "6 Raum 3 – Archiv",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R3_MAIN: gleiches Bild ohne das Faxblatt",
+    "referenz": [
+      "R3_MAIN"
+    ],
+    "datei": "bilder/R3_MAIN_OHNE_CVR.png",
+    "variante_von": "R3_MAIN",
+    "ohne": [
+      "Faxblatt, das oben aus dem Faxgerät ragt; Faxgerät bleibt – x 71.8–78 %, y 52.7–59.4 % des Bildes (Pixel x 1103–1198, y 540–608, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "item:I_CVR"
+  },
+  {
+    "id": "R3_LEUCHTTISCH",
+    "gruppe": "6 Raum 3 – Archiv",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Leuchttisch (Dokumente per HTML)",
+    "referenz": [],
+    "datei": "bilder/R3_LEUCHTTISCH.png"
+  },
+  {
+    "id": "R3_LEUCHTTISCH_OHNE_PROVENIENZ",
+    "gruppe": "6 Raum 3 – Archiv",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R3_LEUCHTTISCH: gleiches Bild ohne den Brief von 1938",
+    "referenz": [
+      "R3_LEUCHTTISCH"
+    ],
+    "datei": "bilder/R3_LEUCHTTISCH_OHNE_PROVENIENZ.png",
+    "variante_von": "R3_LEUCHTTISCH",
+    "ohne": [
+      "vergilbter Brief von 1938 in der linken Mappenhälfte; Mappe mit Tasche bleibt leer – x 15.5–51.5 %, y 33.5–78.5 % des Bildes (Pixel x 238–791, y 343–804, gemessen)"
+    ],
+    "wenn": "item:I_PROVENIENZ"
+  },
+  {
+    "id": "R3_HAENGEREGISTER",
+    "gruppe": "6 Raum 3 – Archiv",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Hängeregister",
+    "referenz": [],
+    "datei": "bilder/R3_HAENGEREGISTER.png"
+  },
+  {
+    "id": "R3_BUECHERREGAL",
+    "gruppe": "6 Raum 3 – Archiv",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Bücherregal",
+    "referenz": [],
+    "datei": "bilder/R3_BUECHERREGAL.png"
+  },
+  {
+    "id": "R3_FAX",
+    "gruppe": "6 Raum 3 – Archiv",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Fax / Ablage Konrad",
+    "referenz": [],
+    "datei": "bilder/R3_FAX.png"
+  },
+  {
+    "id": "R3_FAX_OHNE_CVR",
+    "gruppe": "6 Raum 3 – Archiv",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R3_FAX: gleiches Bild ohne das Faxblatt",
+    "referenz": [
+      "R3_FAX"
+    ],
+    "datei": "bilder/R3_FAX_OHNE_CVR.png",
+    "variante_von": "R3_FAX",
+    "ohne": [
+      "Faxblatt (CVR-Auszug), das aus dem Faxgerät ragt; Faxgerät und Ablagen bleiben – x 20.1–51.4 %, y 28.7–54.9 % des Bildes (Pixel x 309–790, y 294–562, Maskenkontur inkl. Schatten)"
+    ],
+    "wenn": "item:I_CVR"
+  },
+  {
+    "id": "R3_WAND",
+    "gruppe": "6 Raum 3 – Archiv",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Wand mit Spickzettel (Text per HTML)",
+    "referenz": [],
+    "datei": "bilder/R3_WAND.png"
+  },
+  {
+    "id": "R4_MAIN_DARK",
+    "gruppe": "7 Raum 4 – Sicherheitszentrale",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Raumansicht R4 im Stromausfall",
+    "referenz": [],
+    "datei": "bilder/R4_MAIN_DARK.png"
+  },
+  {
+    "id": "R4_MAIN_DARK_OHNE_AUSDRUCK",
+    "gruppe": "7 Raum 4 – Sicherheitszentrale",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R4_MAIN_DARK: gleiches Bild ohne den Ausdruck im Drucker",
+    "referenz": [
+      "R4_MAIN_DARK"
+    ],
+    "datei": "bilder/R4_MAIN_DARK_OHNE_AUSDRUCK.png",
+    "variante_von": "R4_MAIN_DARK",
+    "ohne": [
+      "cremefarbener Ausdruck im Ausgabeschacht des Druckers auf dem Tisch; das graue Blatt oben im Einzug bleibt – x 64.7–70.7 %, y 66–69.2 % des Bildes (Pixel x 994–1086, y 676–709, gemessen)"
+    ],
+    "wenn": "!geloest:R4_P4|item:I_ZUTRITT"
+  },
+  {
+    "id": "R4_MAIN_POWER",
+    "gruppe": "7 Raum 4 – Sicherheitszentrale",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Raumansicht R4 mit Notstrom",
+    "referenz": [
+      "R4_MAIN_DARK"
+    ],
+    "datei": "bilder/R4_MAIN_POWER.png"
+  },
+  {
+    "id": "R4_MAIN_POWER_OHNE_AUSDRUCK",
+    "gruppe": "7 Raum 4 – Sicherheitszentrale",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Bildvariante von R4_MAIN_POWER: gleiches Bild ohne den Ausdruck im Drucker",
+    "referenz": [
+      "R4_MAIN_POWER"
+    ],
+    "datei": "bilder/R4_MAIN_POWER_OHNE_AUSDRUCK.png",
+    "variante_von": "R4_MAIN_POWER",
+    "ohne": [
+      "cremefarbener Ausdruck im Ausgabeschacht des Druckers auf dem Tisch; das graue Blatt oben im Einzug bleibt – x 64.7–70.7 %, y 66–69.2 % des Bildes (Pixel x 994–1086, y 676–709, gemessen)"
+    ],
+    "wenn": [
+      "flag:strom",
+      "!geloest:R4_P4|item:I_ZUTRITT"
+    ]
+  },
+  {
+    "id": "R4_SICHERUNGSFELD",
+    "gruppe": "7 Raum 4 – Sicherheitszentrale",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Sicherungsfeld (Schalter per HTML)",
+    "referenz": [],
+    "datei": "bilder/R4_SICHERUNGSFELD.png"
+  },
+  {
+    "id": "R4_SERVER",
+    "gruppe": "7 Raum 4 – Sicherheitszentrale",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Serverschrank",
+    "referenz": [],
+    "datei": "bilder/R4_SERVER.png"
+  },
+  {
+    "id": "R4_ADMINPC",
+    "gruppe": "7 Raum 4 – Sicherheitszentrale",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Admin-Arbeitsplatz (Bildschirm per HTML)",
+    "referenz": [],
+    "datei": "bilder/R4_ADMINPC.png"
+  },
+  {
+    "id": "R5_MAIN_NACHT",
+    "gruppe": "8 Raum 5 – Auktionssaal",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Raumansicht R5 um 05:30 (Beweiswand)",
+    "referenz": [],
+    "datei": "bilder/R5_MAIN_NACHT.png"
+  },
+  {
+    "id": "R5_MAIN_TAG",
+    "gruppe": "8 Raum 5 – Auktionssaal",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Raumansicht R5 um 09:30 (Konfrontation)",
+    "referenz": [
+      "R5_MAIN_NACHT"
+    ],
+    "datei": "bilder/R5_MAIN_TAG.png"
+  },
+  {
+    "id": "R5_BEWEISWAND",
+    "gruppe": "8 Raum 5 – Auktionssaal",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Hintergrund Beweiswand (Karten per HTML)",
+    "referenz": [],
+    "datei": "bilder/R5_BEWEISWAND.png"
+  },
+  {
+    "id": "R5_PODIUM",
+    "gruppe": "8 Raum 5 – Auktionssaal",
+    "groesse": "1536x1024",
+    "hintergrund": "deckend",
+    "verwendung": "Nahansicht Podium",
+    "referenz": [],
+    "datei": "bilder/R5_PODIUM.png"
+  },
+  {
+    "id": "TUER_CODESCHLOSS",
+    "gruppe": "9 Türen",
+    "groesse": "1024x1536",
+    "hintergrund": "deckend",
+    "verwendung": "Tür-Rätsel Werkstatt, Archiv, Zentrale (Tastenfeld per HTML)",
+    "referenz": [],
+    "datei": "bilder/TUER_CODESCHLOSS.png"
+  },
+  {
+    "id": "TUER_SAAL",
+    "gruppe": "9 Türen",
+    "groesse": "1024x1536",
+    "hintergrund": "deckend",
+    "verwendung": "Tür-Rätsel Auktionssaal (Drehscheiben per HTML)",
+    "referenz": [],
+    "datei": "bilder/TUER_SAAL.png"
+  },
+  {
+    "id": "I_TASCHENLAMPE",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_TASCHENLAMPE.png"
+  },
+  {
+    "id": "I_BRIEFOEFFNER",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_BRIEFOEFFNER.png"
+  },
+  {
+    "id": "I_PRISMA",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_PRISMA.png"
+  },
+  {
+    "id": "I_NOTIZBUCH",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_NOTIZBUCH.png"
+  },
+  {
+    "id": "I_G07",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_G07.png"
+  },
+  {
+    "id": "I_EMAIL",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_EMAIL.png"
+  },
+  {
+    "id": "I_BLEISTIFT",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_BLEISTIFT.png"
+  },
+  {
+    "id": "I_UVLAMPE",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_UVLAMPE.png"
+  },
+  {
+    "id": "I_RFA",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_RFA.png"
+  },
+  {
+    "id": "I_VISITENKARTE",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_VISITENKARTE.png"
+  },
+  {
+    "id": "I_PROVENIENZ",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_PROVENIENZ.png"
+  },
+  {
+    "id": "I_CVR",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_CVR.png"
+  },
+  {
+    "id": "I_DOSSIER",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_DOSSIER.png"
+  },
+  {
+    "id": "I_ZUTRITT",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_ZUTRITT.png"
+  },
+  {
+    "id": "I_WLAN",
+    "gruppe": "10 Gegenstände",
+    "groesse": "1024x1024",
+    "hintergrund": "transparent",
+    "verwendung": "Inventar und Großansicht",
+    "referenz": [],
+    "datei": "bilder/I_WLAN.png"
+  },
+  {
+    "id": "TEX_PAPIER_ALT",
+    "gruppe": "11 Papier-Texturen",
+    "groesse": "1024x1536",
+    "hintergrund": "deckend",
+    "verwendung": "Briefe von 1937/1938",
+    "referenz": [],
+    "datei": "bilder/TEX_PAPIER_ALT.png"
+  },
+  {
+    "id": "TEX_PAPIER_NEU",
+    "gruppe": "11 Papier-Texturen",
+    "groesse": "1024x1536",
+    "hintergrund": "deckend",
+    "verwendung": "Moderne Dokumente, Ausdrucke, Gutachten",
+    "referenz": [],
+    "datei": "bilder/TEX_PAPIER_NEU.png"
+  },
+  {
+    "id": "TEX_NOTIZBUCH",
+    "gruppe": "11 Papier-Texturen",
+    "groesse": "1024x1536",
+    "hintergrund": "deckend",
+    "verwendung": "Konrads Notizbuch, Laborbuch",
+    "referenz": [],
+    "datei": "bilder/TEX_NOTIZBUCH.png"
+  },
+  {
+    "id": "TEX_FAX",
+    "gruppe": "11 Papier-Texturen",
+    "groesse": "1024x1536",
+    "hintergrund": "deckend",
+    "verwendung": "CVR-Auszug (Fax)",
+    "referenz": [],
+    "datei": "bilder/TEX_FAX.png"
+  }
+]

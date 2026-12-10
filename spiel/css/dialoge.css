@@ -1,0 +1,218 @@
+/* Dialoge: genau eine Fläche (Container-Ebene), darin stehen die Inhalte frei und werden über Abstand und Schrift gegliedert. */
+/* Unten bleibt ein Streifen für Untertitel und Meldungen frei, damit sie nie über dem Dialoginhalt liegen. */
+.dialog-huelle { position: absolute; inset: 0; display: grid; place-items: center; background: rgba(7, 13, 26, .66); padding: 16px 24px 80px; }
+.dialog {
+  position: relative; max-width: 100%; max-height: 624px; display: flex; flex-direction: column; background: var(--flaeche);
+  border-radius: var(--r-aussen); box-shadow: 0 var(--kante-gross) 0 var(--flaeche-kante); animation: von-unten var(--mittel) var(--feder); outline: none;
+}
+.dialog-kopf { display: flex; align-items: center; gap: var(--a3); padding: 20px 20px 0 28px; }
+.dialog-titel { flex: 1; font-size: var(--t-1); font-weight: 900; line-height: 1.15; }
+.schliessen { width: 44px; height: 44px; border-radius: 50%; border: 0; background: var(--nacht-600); color: var(--text-hell); display: grid; place-items: center; cursor: pointer; padding: 0; flex: none;
+  box-shadow: 0 3px 0 var(--nacht-900); transition: transform var(--kurz), box-shadow var(--kurz); }
+.schliessen:active { transform: translateY(3px); box-shadow: none; }
+.schliessen svg.i { width: 20px; height: 20px; }
+.dialog-inhalt { padding: 16px 28px 28px; overflow: auto; min-height: 0; }
+.dialog .reihe { margin-top: var(--a2); }
+.dialog .aktionen { display: flex; flex-wrap: wrap; gap: var(--a3); align-items: center; justify-content: flex-end; margin-top: var(--a5); }
+.dialog .aktionen .knopf { margin-bottom: 0; }
+.zwischentitel { font-size: var(--t-2); font-weight: 900; color: var(--gelb); margin: var(--a2) 0 var(--a2); }
+/*
+ * Hinweis auf Inhalt unterhalb (ui/dialog.js): Marke mit Pfeil aus dem Sprite. In einer .aktionszeile steht sie auf Höhe
+ * der Knöpfe; sonst direkt unter dem Scrollbereich in einem frei gehaltenen Streifen (.hat-mehr), nie über Text.
+ */
+.mehr-marke { position: absolute; left: 50%; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px 3px 8px; border-radius: var(--r-mini);
+  background: var(--nacht-900); color: var(--gelb); font-size: var(--t-mini); font-weight: 900; pointer-events: none; white-space: nowrap; }
+.mehr-marke .pfeil { width: 16px; height: 16px; transform: rotate(-90deg); }
+.mehr-marke.in-zeile { position: static; transform: none; margin: 0 auto; order: 1; }
+.hat-mehr { margin-bottom: 42px; }
+/* Lesbarer Scrollbereich (tabindex 0, ui/dialog.js): Platz für den Fokusring zu Reitern und Marke */
+.fallakte-dialog .reiter { margin-bottom: var(--a2); }
+.fallakte-dialog .mehr-marke { background: var(--tinte); color: var(--gelb-hell); }
+/* Dialoge mit eigenem Scrollbereich: nur dieser scrollt, Kopf, Reiter und Knopfzeile stehen fest */
+.dialog-inhalt:has(> .scrollbereich) { display: flex; flex-direction: column; overflow: hidden; }
+.scrollbereich { overflow: auto; min-height: 0; flex: 0 1 auto; }
+
+/* ---------- Rückmeldungsband: von unten, grün bei richtig, rot bei falsch, Hanne meldet sich ---------- */
+.feedback { position: absolute; left: 0; right: 0; bottom: 0; padding: 20px 32px 24px; transform: translateY(105%); transition: transform 260ms var(--feder); }
+.feedback.offen { transform: none; }
+.feedback.gut { background: var(--gruen-tief); }
+.feedback.schlecht { background: var(--rot-tief); }
+.feedback-innen { display: flex; align-items: center; gap: 20px; }
+.feedback .figur { position: relative; flex: none; }
+.feedback .portraet { width: 72px; height: 72px; border-radius: 50%; background: var(--tuerkis); object-fit: cover; box-shadow: 0 var(--kante) 0 var(--tuerkis-kante); }
+.feedback .kreis { position: absolute; right: -8px; bottom: -6px; width: 34px; height: 34px; }
+.feedback .kreis.gruen { --f: var(--gruen); --k: var(--gruen-kante); }
+.feedback .kreis.rot { --f: var(--rot); --k: var(--rot-kante); }
+.feedback .txt { flex: 1; font-size: var(--t-text); line-height: 1.45; }
+.feedback .txt b { display: block; font-size: var(--t-1); font-weight: 900; line-height: 1.2; margin-bottom: 2px; }
+.feedback.gut .txt b { color: var(--gruen-text); }
+.feedback.schlecht .txt b { color: var(--rot-text); }
+.feedback .knopf { min-width: 200px; padding: 17px 32px; margin-bottom: 0; }
+.buehne:has(.feedback-ebene.aktiv) .untertitel { display: none; }
+
+/* ---------- Dokumente: Papier behält seine Optik (Fiktion), die Rahmung folgt den Regeln ----------
+   Farben in .papier-* sind Teil der Spielwelt (Papier, Monitor, Fax, UV-Licht) und deshalb keine UI-Tokens. */
+.dokument-dialog { width: 820px; }
+.aufgabe { display: flex; gap: var(--a3); align-items: baseline; font-size: var(--t-text); line-height: 1.45; color: var(--text-hell); margin: 0 0 var(--a4); }
+.aufgabe span { flex: 1; }
+.aufgabe .funde { color: var(--gelb); white-space: nowrap; font-weight: 900; }
+.dokument-rolle { border-radius: var(--r-feld); }
+.papier { background: var(--papier); color: var(--tinte); border-radius: var(--r-mini); padding: 28px 34px; position: relative; background-size: cover; font-size: var(--t-klein); }
+.papier-neu { background-image: url("../assets/bilder/TEX_PAPIER_NEU.webp"); }
+.papier-alt { background-color: var(--papier-alt); background-image: url("../assets/bilder/TEX_PAPIER_ALT.webp"); }
+.papier-notizbuch { background-image: url("../assets/bilder/TEX_NOTIZBUCH.webp"); }
+.papier-fax { background-image: url("../assets/bilder/TEX_FAX.webp"); }
+.papier-bildschirm { background: #0A1A2B; color: #CFF6F8; font-family: var(--daten); }
+.papier-foto, .papier-karte { background: #ECE7DA; }
+.papier-schraffur { background: #E9E3D4; }
+.papier .kopf { font-family: var(--schreibmaschine); font-weight: 700; letter-spacing: .1em; font-size: var(--t-mini); color: var(--papier-tinte-2); margin-bottom: 12px; }
+.papier-bildschirm .kopf { color: #7FD7DB; font-family: var(--daten); }
+.papier p { font-family: var(--schreibmaschine); margin: 0 0 10px; }
+.papier-bildschirm p { font-family: var(--daten); }
+.papier .hand { font-family: var(--hand); color: var(--tinte-blau); font-size: calc(26px * var(--text-faktor)); line-height: 1.15; font-weight: 600; margin: 6px 0; }
+.papier .daten { font: 500 var(--t-mini)/1.6 var(--daten); margin: 10px 0; white-space: pre-wrap; }
+.papier hr { border: 0; border-top: 2px dashed rgba(34, 37, 43, .25); margin: 14px 0; }
+.papier table { width: 100%; border-collapse: collapse; font: 500 var(--t-mini)/1.4 var(--daten); }
+.papier th, .papier td { text-align: left; padding: 5px 8px; border-bottom: 1px solid rgba(34, 37, 43, .18); vertical-align: top; }
+.papier-bildschirm th, .papier-bildschirm td { border-color: rgba(127, 215, 219, .25); }
+.papier th { font-weight: 500; color: var(--papier-tinte-2); }
+.papier-bildschirm th { color: #8FC9CC; }
+.dokument-bild { max-width: 100%; max-height: 320px; margin: 6px auto 12px; border-radius: 4px; box-shadow: 0 4px 0 rgba(34, 37, 43, .25); }
+.pulskurve { margin: 8px 0; color: #4FE3E9; }
+.pulskurve svg { width: 100%; height: auto; font: 500 12px var(--daten); fill: #CFF6F8; }
+.pulskurve circle { fill: #4FE3E9; }
+.pulskurve .wert { fill: var(--gelb); }
+/* Feste Knopfzeile unter dem Papier: Anhören und UV links, die Dokument-Aktion als Primäraktion rechts */
+.dokument-leiste { display: flex; flex-wrap: wrap; gap: var(--a3); margin-top: var(--a4); align-items: center; flex: none; }
+.dokument-leiste:empty { display: none; }
+.dokument-leiste .knopf { margin-bottom: 0; }
+.dokument-leiste .primaer, .dokument-leiste .knopf:not(.zweit):not(.violett):first-of-type { margin-left: auto; order: 2; }
+.dokument-leiste .primaer ~ .knopf.zweit { order: 3; }
+.wort { font: inherit; color: inherit; background: none; border: 0; padding: 0 1px; border-bottom: 2px dotted rgba(43, 76, 155, .5); cursor: pointer; border-radius: 3px; }
+@media (hover: hover) { .wort:hover { background: rgba(255, 176, 32, .3); } }
+.wort.markiert { background: rgba(255, 176, 32, .45); border-bottom-color: var(--gelb-kante); }
+.papier.uv-an { background: #2A1659; color: #4A3A7A; transition: background 300ms; }
+.papier.uv-an .hand, .papier.uv-an .kopf { color: #5B4A8C; }
+.papier.uv-an.uv-leuchtet { background: #CFC8FF; color: #2A1E58; box-shadow: 0 0 0 8px rgba(180, 160, 255, .55); }
+.papier.uv-an.uv-leuchtet .hand, .papier.uv-an.uv-leuchtet .kopf { color: #2A1E58; }
+
+/* ---------- Admin-PC (Mappe) und Fallakte ---------- */
+.mappe-dialog, .fallakte-dialog { width: 1000px; }
+.mappe-dialog { height: 620px; }
+.mappe-dialog .reiter, .fallakte-dialog .reiter { flex: none; }
+.mappe-dialog .reiter { margin-bottom: var(--a3); }
+/* Fallakte: Höhe nach Inhalt (mindestens 560 px), oben angeschlagen, damit die Reiter beim Wechsel nicht springen */
+.dialog-huelle:has(.fallakte-dialog) { align-items: start; }
+.fallakte-dialog { min-height: 560px; }
+.fallakte-dialog { background: var(--papier); color: var(--tinte); box-shadow: 0 var(--kante-gross) 0 var(--papier-kante); }
+.fallakte-dialog .schliessen { background: var(--papier-alt); color: var(--tinte); box-shadow: 0 3px 0 var(--papier-kante); }
+.fallakte-dialog .reiter button { color: var(--papier-tinte-2); }
+@media (hover: hover) { .fallakte-dialog .reiter button:hover { background: rgba(34, 37, 43, .06); color: var(--tinte); } }
+.fallakte-dialog .reiter button.an { background: var(--violett); color: var(--nacht-900); box-shadow: 0 3px 0 var(--violett-kante); }
+.fallakte-seite { padding: var(--a5) 12px 12px; margin-inline: -12px; } /* Platz für den Fokusring der Knöpfe am Rand */
+/* Personen: frei auf dem Papier, gegliedert durch Abstand; Widersprüche rot mit Kreuz, Alibis grün mit Häkchen */
+.personen { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--a6) var(--a6); }
+.person { font-size: var(--t-klein); line-height: 1.4; }
+.person .kopfzeile { display: flex; gap: var(--a3); align-items: center; margin-bottom: var(--a2); }
+.person .kopfzeile b { font-size: var(--t-text); }
+.person .bild { width: 56px; height: 56px; border-radius: 50%; background: var(--papier-alt); object-fit: cover; flex: none; box-shadow: 0 3px 0 var(--papier-kante); }
+.person .rolle { color: var(--papier-tinte-2); font-size: var(--t-mini); }
+.person ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.person li { position: relative; padding-left: 22px; }
+.person li::before { content: ""; position: absolute; left: 6px; top: 8px; width: 6px; height: 6px; border-radius: 50%; background: var(--papier-kante); }
+.person li.rot, .person li.gruen { font-weight: 800; }
+.person li.rot { color: var(--rot-tinte); }
+.person li.gruen { color: var(--gruen-tinte); }
+.person li.rot::before, .person li.gruen::before { display: none; }
+.person li .markierung { position: absolute; left: 0; top: 2px; width: 17px; height: 17px; }
+.aussagen { display: flex; flex-direction: column; gap: var(--a5); }
+.aussage-kopf { display: flex; justify-content: space-between; align-items: center; gap: var(--a3); margin-bottom: var(--a2); }
+.aussage-kopf b { font-size: var(--t-2); }
+.aussage-kopf .knopf { margin-bottom: 0; }
+.aussage p { margin: 4px 0; font-size: var(--t-klein); }
+.spuren h3, .fallakte-seite h3 { margin: var(--a5) 0 var(--a3); font-size: var(--t-2); font-weight: 900; color: var(--tinte); }
+.spuren h3:first-child { margin-top: 0; }
+/* Fallakte, Reiter „Spuren“: Dokumente zum Lesen als Liste ohne Kästen */
+.fallakte-dialog .spurliste { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; column-gap: var(--a6); }
+.fallakte-dialog .spurliste li { display: flex; align-items: center; justify-content: space-between; gap: var(--a3); color: var(--tinte); padding: 6px 0; border-bottom: 2px dashed rgba(34, 37, 43, .14); font-size: var(--t-klein); }
+.fallakte-dialog .spurliste .knopf { margin-bottom: 0; padding: 7px 14px; }
+.spuren-knoepfe { display: flex; gap: var(--a3); flex-wrap: wrap; margin-bottom: var(--a2); }
+.spuren-knoepfe .knopf { margin-bottom: 0; }
+.beweisleiste { display: flex; flex-wrap: wrap; gap: var(--a3); }
+.beweisleiste figure { margin: 0; min-width: 96px; text-align: center; font-size: var(--t-mini); }
+.beweisleiste figcaption { white-space: nowrap; }
+.beweisleiste img { width: 72px; height: 72px; object-fit: contain; margin: 0 auto; }
+/* Zeitleiste: Uhrzeit als kleines Zifferblatt-Feld, keine Seitenlinie */
+.zeitleiste ol { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.zeitleiste li { display: flex; gap: var(--a4); align-items: baseline; font-size: var(--t-klein); }
+.zeitleiste time { font: 500 var(--t-klein) var(--daten); color: var(--tinte); background: var(--papier-alt); border-radius: var(--r-mini); padding: 2px 8px; min-width: 64px; text-align: center; box-shadow: 0 2px 0 var(--papier-kante); }
+.zeitleiste li.rot { color: var(--rot-tinte); font-weight: 900; }
+.zeitleiste li.aussage { color: var(--papier-tinte-2); font-style: italic; }
+.zeitleiste .quelle { font-style: normal; font-size: var(--t-mini); color: var(--papier-tinte-2); }
+.zeitfrage { display: flex; align-items: center; gap: var(--a4); margin-bottom: var(--a5); }
+.zeitfrage b { flex: 1; font-size: var(--t-2); font-weight: 900; }
+.zeitfrage .knopf { margin-bottom: 0; }
+.leer { color: var(--papier-tinte-2); font-style: italic; }
+
+/* ---------- Hanne: Figur mit Sprechblasen statt Kasten mit Überschrift ---------- */
+/* Abdunklung links mindestens 0,6, damit Menü und Raumname darunter nicht bedienbar wirken */
+.dialog-huelle:has(.hanne-dialog) { justify-items: end; padding-right: 40px; background: linear-gradient(90deg, rgba(7, 13, 26, .62), rgba(7, 13, 26, .9) 46%); }
+.hanne-dialog { width: 600px; background: none; box-shadow: none; }
+/* Kopf nur für Screenreader (Titel „Hanne Voss“); das Gespräch beendet „Auflegen“ oder Esc */
+.hanne-dialog .dialog-kopf { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; padding: 0; }
+.hanne-dialog .dialog-inhalt { display: grid; grid-template-columns: 148px 1fr; gap: var(--a5); padding: 0; overflow: visible; align-items: start; }
+.hanne-figur { display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--a2); padding-top: var(--a2); }
+.hanne-figur .portraet { width: 136px; height: 136px; border-radius: 50%; background: var(--tuerkis); object-fit: cover; box-shadow: 0 var(--kante-gross) 0 var(--tuerkis-kante); }
+.hanne-figur .name { font-size: var(--t-text); margin-top: var(--a1); }
+.hanne-figur .rolle { font-size: var(--t-mini); color: var(--text-gedimmt); line-height: 1.3; text-wrap: balance; }
+.hanne-spalte { display: flex; flex-direction: column; gap: var(--a3); padding: var(--a6) 0 0; }
+.hanne-spalte .blase { --spitze-oben: 20px; }
+.hanne-spalte .blase + .blase::before { display: none; }
+.hanne-spalte .blase.hinweis-ziel { font-weight: 900; }
+.hanne-spalte .blase.benutzt b { color: var(--tuerkis-tinte); font-weight: 900; }
+.hanne-spalte p.hinweis-ziel { color: var(--gelb); font-size: var(--t-klein); }
+.stufen { display: flex; flex-direction: column; gap: var(--a2); margin-top: var(--a2); }
+/* Hinweisstufen (nur Knöpfe; gekaufte Hinweise sind Blasen mit .hinweis-gekauft) */
+.knopf.stufe { width: 100%; justify-content: flex-start; padding-top: 17px; padding-bottom: 17px; }
+.knopf.stufe span { flex: 1; text-align: left; }
+.knopf.stufe small { font-size: var(--t-klein); font-weight: 900; }
+.knopf.stufe svg.i { width: 20px; height: 20px; }
+.auflegen { align-self: flex-start; margin-left: -10px; }
+
+/* ---------- Gegenstand, Menü, Einstellungen, Frage, Zusammenfassung ---------- */
+.gegenstand-dialog { width: 540px; }
+.gegenstand-bild { position: relative; height: 260px; display: grid; place-items: center; }
+.gegenstand-bild img { max-height: 250px; max-width: 90%; object-fit: contain; }
+.gegenstand-bild.rueckseite img { filter: brightness(.45) saturate(.6); }
+.gravur { position: absolute; inset: 0; margin: 0; display: grid; place-content: center; gap: 4px; text-align: center; font: 700 var(--t-klein)/1.3 var(--schreibmaschine); color: #F3E4BD; text-shadow: 0 2px 0 black; padding: 24px; }
+.beschreibung { color: var(--text-hell); font-size: var(--t-text); line-height: 1.5; margin-top: var(--a3); }
+.gegenstand-dialog .aktionen { justify-content: flex-start; }
+.menue-dialog, .einstellungen-dialog, .frage-dialog, .zusammenfassung-dialog, .mitwirkende-dialog { width: 520px; }
+.frage-dialog .dialog-titel { font-size: var(--t-2); line-height: 1.35; }
+.menue-liste { display: flex; flex-direction: column; gap: var(--a3); }
+.menue-liste .knopf { width: 100%; margin-bottom: 0; }
+.tastenhilfe { color: var(--text-gedimmt); font-size: var(--t-mini); margin: var(--a5) 0 0; }
+/* Einstellungen: Beschriftung links, Bedienelement rechts (Regler, Umschalter, Segmente aus basis.css) */
+.einstellung { display: flex; align-items: center; justify-content: space-between; gap: var(--a4); margin: 14px 0; border: 0; padding: 0; font-size: var(--t-klein); min-width: 0; }
+.einstellung .regler { width: 220px; flex: none; }
+.einstellung legend { float: left; padding: 0; }
+.einstellungen-dialog .aktionen { justify-content: flex-start; margin-top: var(--a3); }
+.mitwirkende p { color: var(--text-hell); margin: 0 0 12px; font-size: var(--t-klein); line-height: 1.5; }
+.sterne-zeile { display: flex; gap: 6px; color: var(--gelb); }
+.sterne-zeile svg.i { width: 36px; height: 36px; }
+.sterne-zeile svg.i.leer { color: var(--nacht-500); }
+.zusammenfassung-dialog p { font-size: var(--t-text); line-height: 1.5; }
+
+/* Pflichtspuren des Raums (Spielleiste „Spuren“): Fortschritt oben, dann eine Liste ohne Kästen */
+.spuren-dialog { width: 480px; }
+.spuren-stand { display: flex; align-items: center; gap: var(--a3); margin-bottom: var(--a4); }
+.spuren-stand .balken { flex: 1; }
+.spuren-stand b { font-size: var(--t-2); }
+.spuren-dialog .spurliste { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--a3); }
+.spuren-dialog .spurliste li { display: flex; align-items: center; gap: var(--a3); }
+.spuren-dialog .spurliste .name { flex: 1; font-size: var(--t-text); font-weight: 800; }
+.spuren-dialog .spurliste small { font-size: var(--t-mini); color: var(--text-gedimmt); }
+.spuren-dialog .scheibchen { width: 34px; height: 34px; }
+.spuren-dialog .gefunden .scheibchen { --f: var(--gruen); --k: var(--gruen-kante); }
+.spuren-dialog .offen .scheibchen { --f: var(--nacht-600); --k: var(--nacht-900); color: var(--gelb); }
+.spuren-dialog .offen small { color: var(--gelb); font-weight: 900; }

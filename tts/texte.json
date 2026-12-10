@@ -1,0 +1,2534 @@
+[
+  {
+    "id": "TITLE_01",
+    "sprecher": "ERZ",
+    "untertitel": "Der letzte Zuschlag. Ein Kriminalfall in der Speicherstadt.",
+    "sprechtext": "Der letzte Zuschlag. Ein Kriminalfall in der Speicherstadt.",
+    "regie": []
+  },
+  {
+    "id": "PRO_01",
+    "sprecher": "ERZ",
+    "untertitel": "Hamburg, eine Freitagnacht im Dezember. Der Sturm drückt das Wasser in die Fleete der Speicherstadt, und der Regen trommelt auf die alten Backsteindächer. Es ist 23:05 Uhr, als dein Diensthandy klingelt.",
+    "sprechtext": "Hamburg, eine Freitagnacht im Dezember. Der Sturm drückt das Wasser in die Fleete der Speicherstadt, und der Regen trommelt auf die alten Backsteindächer. Es ist dreiundzwanzig Uhr fünf, als dein Diensthandy klingelt.",
+    "regie": []
+  },
+  {
+    "id": "PRO_02",
+    "sprecher": "HAN",
+    "untertitel": "Moin. Tut mir leid, dass ich dich aus der Rufbereitschaft hole. Wir haben einen Toten in der Speicherstadt. Konrad Albers, siebenundsechzig, Chef vom Auktionshaus Albers & Wolff.",
+    "sprechtext": "Moin. Tut mir leid, dass ich dich aus der Rufbereitschaft hole. Wir haben einen Toten in der Speicherstadt. Konrad Albers, siebenundsechzig, Chef vom Auktionshaus Albers und Wolff.",
+    "regie": []
+  },
+  {
+    "id": "PRO_03",
+    "sprecher": "HAN",
+    "untertitel": "Der Nachtwächter hat ihn um 22:41 in seinem Büro gefunden. Sieht aus wie ein Sturz von der Bücherleiter. Sieht aus. Mir gefällt die Sache trotzdem nicht.",
+    "sprechtext": "Der Nachtwächter hat ihn um zweiundzwanzig Uhr einundvierzig in seinem Büro gefunden. Sieht aus wie ein Sturz von der Bücherleiter. Sieht aus. Mir gefällt die Sache trotzdem nicht.",
+    "regie": [
+      "betont"
+    ]
+  },
+  {
+    "id": "PRO_04",
+    "sprecher": "HAN",
+    "untertitel": "Morgen um elf wollte Albers ein Gemälde für vier Millionen versteigern. Und ausgerechnet heute Nacht stirbt er. Fahr bitte hin und schau dir das an. Ich halte dir vom Präsidium aus den Rücken.",
+    "sprechtext": "Morgen um elf wollte Albers ein Gemälde für vier Millionen versteigern. Und ausgerechnet heute Nacht stirbt er. Fahr bitte hin und schau dir das an. Ich halte dir vom Präsidium aus den Rücken.",
+    "regie": []
+  },
+  {
+    "id": "PRO_05",
+    "sprecher": "ERZ",
+    "untertitel": "Eine halbe Stunde später. Der Backsteinspeicher ragt dunkel über das Fleet. Im Foyer wartet ein Mann in Wachdienstjacke, die Mütze in den Händen.",
+    "sprechtext": "Eine halbe Stunde später. Der Backsteinspeicher ragt dunkel über das Fleet. Im Foyer wartet ein Mann in Wachdienstjacke, die Mütze in den Händen.",
+    "regie": []
+  },
+  {
+    "id": "PRO_06",
+    "sprecher": "BER",
+    "untertitel": "Kowalski, Bernd. Ich bin hier der Nachtwächter. Neunzehn Jahre schon. Ich hab ihn gefunden, den Herrn Albers. Auf meiner Runde, kurz nach halb elf.",
+    "sprechtext": "Kowalski, Bernd. Ich bin hier der Nachtwächter. Neunzehn Jahre schon. Ich hab ihn gefunden, den Herrn Albers. Auf meiner Runde, kurz nach halb elf.",
+    "regie": [
+      "Pause"
+    ]
+  },
+  {
+    "id": "PRO_07",
+    "sprecher": "BER",
+    "untertitel": "Er lag vor dem Bücherregal, die Leiter daneben. Ich hab sofort den Notruf gewählt. Ihre Kollegen von der Spurensicherung haben schon Fotos gemacht. Die Ärztin hat ihn mitgenommen und Ihnen einen Zettel dagelassen.",
+    "sprechtext": "Er lag vor dem Bücherregal, die Leiter daneben. Ich hab sofort den Notruf gewählt. Ihre Kollegen von der Spurensicherung haben schon Fotos gemacht. Die Ärztin hat ihn mitgenommen und Ihnen einen Zettel dagelassen.",
+    "regie": []
+  },
+  {
+    "id": "PRO_08",
+    "sprecher": "BER",
+    "untertitel": "Und dann ist da noch was. Der Chef hat heute Abend den Tresormodus angemacht. Werkstatt, Archiv, Sicherheitszentrale, Auktionssaal: alles zu. Neue Codes. Die kannte nur er.",
+    "sprechtext": "Und dann ist da noch was. Der Chef hat heute Abend den Tresormodus angemacht. Werkstatt, Archiv, Sicherheitszentrale, Auktionssaal: alles zu. Neue Codes. Die kannte nur er.",
+    "regie": []
+  },
+  {
+    "id": "PRO_09",
+    "sprecher": "BER",
+    "untertitel": "Aufmachen kann den Modus nur, wer ihn eingeschaltet hat. Oder man hat die Codes. Von allein gehen die Türen erst morgen früh um neun wieder auf.",
+    "sprechtext": "Aufmachen kann den Modus nur, wer ihn eingeschaltet hat. Oder man hat die Codes. Von allein gehen die Türen erst morgen früh um neun wieder auf.",
+    "regie": []
+  },
+  {
+    "id": "PRO_10",
+    "sprecher": "BER",
+    "untertitel": "Aufgeschrieben hat der Chef seine Codes nie. Seit dem Einbruch 2011 nicht mehr. Der hat sich immer nur so Eselsbrücken notiert, die keiner verstanden hat. Wir haben uns oft drüber lustig gemacht. Jetzt ist das nicht mehr lustig.",
+    "sprechtext": "Aufgeschrieben hat der Chef seine Codes nie. Seit dem Einbruch zweitausendelf nicht mehr. Der hat sich immer nur so Eselsbrücken notiert, die keiner verstanden hat. Wir haben uns oft drüber lustig gemacht. Jetzt ist das nicht mehr lustig.",
+    "regie": [
+      "leise"
+    ]
+  },
+  {
+    "id": "PRO_11",
+    "sprecher": "BER",
+    "untertitel": "Ach, und das sollten Sie wissen: Um Viertel nach neun hab ich gehört, wie er sich mit seinem Sohn gestritten hat. Laut. „Du ruinierst alles!“, hat Jonas gerufen.",
+    "sprechtext": "Ach, und das sollten Sie wissen: Um Viertel nach neun hab ich gehört, wie er sich mit seinem Sohn gestritten hat. Laut. Du ruinierst alles!, hat Jonas gerufen.",
+    "regie": []
+  },
+  {
+    "id": "PRO_12",
+    "sprecher": "BER",
+    "untertitel": "Um 22:19 ging der Alarm am Notausgang Ost. Ich hab nachgesehen: Tür zu, niemand da. Die Tür spinnt bei Sturm, das war diese Woche schon zweimal so. Und um 22:35 war Jonas noch mal kurz da und hat seinen Laptop geholt.",
+    "sprechtext": "Um zweiundzwanzig Uhr neunzehn ging der Alarm am Notausgang Ost. Ich hab nachgesehen: Tür zu, niemand da. Die Tür spinnt bei Sturm, das war diese Woche schon zweimal so. Und um zweiundzwanzig Uhr fünfunddreißig war Jonas noch mal kurz da und hat seinen Laptop geholt.",
+    "regie": []
+  },
+  {
+    "id": "PRO_13",
+    "sprecher": "HAN",
+    "untertitel": "Ich hab mit der Staatsanwältin telefoniert. Wenn das kein Unfall war, brauchen wir Beweise, bevor um neun die Türen aufgehen und um elf der Hammer fällt. Die Stahltüren aufbrechen? Das dauert Stunden und macht jede Spur kaputt.",
+    "sprechtext": "Ich hab mit der Staatsanwältin telefoniert. Wenn das kein Unfall war, brauchen wir Beweise, bevor um neun die Türen aufgehen und um elf der Hammer fällt. Die Stahltüren aufbrechen? Das dauert Stunden und macht jede Spur kaputt.",
+    "regie": []
+  },
+  {
+    "id": "PRO_14",
+    "sprecher": "HAN",
+    "untertitel": "Albers hat seine Codes also als Rätsel notiert. Na, dann woll'n wir mal. Wenn du nicht weiterkommst, ruf mich an. Ich hab hier Kaffee und viel Geduld.",
+    "sprechtext": "Albers hat seine Codes also als Rätsel notiert. Na, dann woll'n wir mal. Wenn du nicht weiterkommst, ruf mich an. Ich hab hier Kaffee und viel Geduld.",
+    "regie": []
+  },
+  {
+    "id": "PRO_15",
+    "sprecher": "ERZ",
+    "untertitel": "Bernd führt dich in den zweiten Stock. Vor der Bürotür bleibt er stehen. „Da geh ich nicht noch mal rein“, sagt er leise.",
+    "sprechtext": "Bernd führt dich in den zweiten Stock. Vor der Bürotür bleibt er stehen. Da geh ich nicht noch mal rein, sagt er leise.",
+    "regie": []
+  },
+  {
+    "id": "R1_INTRO_01",
+    "sprecher": "ERZ",
+    "untertitel": "23:40 Uhr. Konrad Albers' Büro. Dunkles Holz, Bücher bis unter die Decke, und hinter den Sprossenfenstern heult der Sturm. Nummerierte Marker der Spurensicherung stehen vor dem Regal auf dem Teppich.",
+    "sprechtext": "dreiundzwanzig Uhr vierzig. Konrad Albers' Büro. Dunkles Holz, Bücher bis unter die Decke, und hinter den Sprossenfenstern heult der Sturm. Nummerierte Marker der Spurensicherung stehen vor dem Regal auf dem Teppich.",
+    "regie": []
+  },
+  {
+    "id": "R1_GOAL",
+    "sprecher": "ERZ",
+    "untertitel": "Finde heraus, ob Konrad Albers verunglückt ist oder ermordet wurde.",
+    "sprechtext": "Finde heraus, ob Konrad Albers verunglückt ist oder ermordet wurde.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_SCHREIBTISCH",
+    "sprecher": "ERZ",
+    "untertitel": "Ein schwerer Eichenschreibtisch. Die Schubladen stehen offen, Papiere liegen durcheinander. Hat hier jemand etwas gesucht?",
+    "sprechtext": "Ein schwerer Eichenschreibtisch. Die Schubladen stehen offen, Papiere liegen durcheinander. Hat hier jemand etwas gesucht?",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_KURZBEFUND",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Zettel der Rechtsmedizin, Dr. Lena Okafor: „Einzelne Verletzung am Hinterkopf. Abdruck einer geraden, scharfen Kante, Eckwinkel etwa sechzig Grad, Kantenlänge etwa sechs Zentimeter. Hände und Knie unverletzt. Keine typischen Verletzungen, wie man sie sich beim Abstützen nach einem Sturz zuzieht.“",
+    "sprechtext": "Ein Zettel der Rechtsmedizin, Doktor Lena Okafor: Einzelne Verletzung am Hinterkopf. Abdruck einer geraden, scharfen Kante, Eckwinkel etwa sechzig Grad, Kantenlänge etwa sechs Zentimeter. Hände und Knie unverletzt. Keine typischen Verletzungen, wie man sie sich beim Abstützen nach einem Sturz zuzieht.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_PRISMA",
+    "sprecher": "ERZ",
+    "untertitel": "Ein schweres Glasprisma, dreieckig, mit etwa sechs Zentimetern Kantenlänge. Eine Auszeichnung. Die Gravur zeigt zur Wand. Merkwürdig, auf dem Foto an der Wand steht sie nach vorn.",
+    "sprechtext": "Ein schweres Glasprisma, dreieckig, mit etwa sechs Zentimetern Kantenlänge. Eine Auszeichnung. Die Gravur zeigt zur Wand. Merkwürdig, auf dem Foto an der Wand steht sie nach vorn.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_PRISMA_GRAVUR",
+    "sprecher": "ERZ",
+    "untertitel": "Die Gravur: „Hamburger Kunsthandelspreis 2015. Konrad Albers. Für Verdienste um den Hamburger Kunsthandel.“",
+    "sprechtext": "Die Gravur: Hamburger Kunsthandelspreis zweitausendfünfzehn. Konrad Albers. Für Verdienste um den Hamburger Kunsthandel.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_LEITER",
+    "sprecher": "ERZ",
+    "untertitel": "Eine Rollleiter aus Eiche. Die Holme sind rechteckig, die Kanten gerade und rechtwinklig.",
+    "sprechtext": "Eine Rollleiter aus Eiche. Die Holme sind rechteckig, die Kanten gerade und rechtwinklig.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_KANTE",
+    "sprecher": "ERZ",
+    "untertitel": "Die Kante des Schreibtischs ist sauber abgerundet. Daran schneidet man sich nicht einmal.",
+    "sprechtext": "Die Kante des Schreibtischs ist sauber abgerundet. Daran schneidet man sich nicht einmal.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_BUCH",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Bildband über Hamburger Kaufmannshäuser. Er liegt aufgeschlagen auf dem Boden, als wäre er Konrad aus der Hand gefallen. Der Buchrücken ist weich gerundet.",
+    "sprechtext": "Ein Bildband über Hamburger Kaufmannshäuser. Er liegt aufgeschlagen auf dem Boden, als wäre er Konrad aus der Hand gefallen. Der Buchrücken ist weich gerundet.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_UHR",
+    "sprecher": "ERZ",
+    "untertitel": "Konrads Smartwatch, verpackt in einem Asservatenbeutel der Spurensicherung. Das Display zeigt noch die Herzfrequenz der letzten halben Stunde.",
+    "sprechtext": "Konrads Smartwatch, verpackt in einem Asservatenbeutel der Spurensicherung. Das Display zeigt noch die Herzfrequenz der letzten halben Stunde.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_KABEL",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Ladekabel, das zum Schreibtisch führt. Am Ende hängt nichts.",
+    "sprechtext": "Ein Ladekabel, das zum Schreibtisch führt. Am Ende hängt nichts.",
+    "regie": []
+  },
+  {
+    "id": "R1_FOUND_HANDY",
+    "sprecher": "BER",
+    "untertitel": "Sein Handy? Das hatte er immer dabei. Immer. Das müsste hier liegen.",
+    "sprechtext": "Sein Handy? Das hatte er immer dabei. Immer. Das müsste hier liegen.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_BRIEFOEFFNER",
+    "sprecher": "ERZ",
+    "untertitel": "Ein flacher Brieföffner aus Messing. Schmal und lang.",
+    "sprechtext": "Ein flacher Brieföffner aus Messing. Schmal und lang.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_PC",
+    "sprecher": "ERZ",
+    "untertitel": "Der Bildschirm ist gesperrt. „PIN eingeben. Hinweis: Mein erster Zuschlag.“",
+    "sprechtext": "Der Bildschirm ist gesperrt. Pin eingeben. Hinweis: Mein erster Zuschlag.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_KATALOG",
+    "sprecher": "ERZ",
+    "untertitel": "Eine gerahmte Katalogseite: Auktionshaus Albers, erste Auktion, 14. Oktober 1989. Los 1: Johannes Kerber, „Möwen über dem Fleet“, Holzschnitt von 1911. Schätzung dreitausend bis viertausend Mark. Zuschlag: viertausendzweihundert Mark. Darunter in blauer Tinte: „Mein erster Hammerschlag! K.“",
+    "sprechtext": "Eine gerahmte Katalogseite: Auktionshaus Albers, erste Auktion, vierzehnten Oktober neunzehnhundertneunundachtzig. Los eins: Johannes Kerber, Möwen über dem Fleet, Holzschnitt von neunzehnhundertelf. Schätzung dreitausend bis viertausend Mark. Zuschlag: viertausendzweihundert Mark. Darunter in blauer Tinte: Mein erster Hammerschlag! Ka.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_FOTO2015",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Pressefoto von 2015. Konrad Albers strahlt in die Kamera und hält ein gläsernes Prisma hoch. Die Gravur zeigt nach vorn.",
+    "sprechtext": "Ein Pressefoto von zweitausendfünfzehn. Konrad Albers strahlt in die Kamera und hält ein gläsernes Prisma hoch. Die Gravur zeigt nach vorn.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_KARTE",
+    "sprecher": "ERZ",
+    "untertitel": "Eine alte, kunstvoll gezeichnete Elbkarte. Kleine Bilder markieren die Orte am Fluss: eine Windmühle bei Lauenburg, der Kirchturm des Michel in Hamburg, ein Leuchtturm in Blankenese, eine Fähre bei Glückstadt und die Kugelbake in Cuxhaven, kurz bevor die Elbe in die Nordsee mündet.",
+    "sprechtext": "Eine alte, kunstvoll gezeichnete Elbkarte. Kleine Bilder markieren die Orte am Fluss: eine Windmühle bei Lauenburg, der Kirchturm des Michel in Hamburg, ein Leuchtturm in Blankenese, eine Fähre bei Glückstadt und die Kugelbake in Cuxhaven, kurz bevor die Elbe in die Nordsee mündet.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_SEKRETAER",
+    "sprecher": "ERZ",
+    "untertitel": "Ein antiker Sekretär mit Einlegearbeiten. In der Mitte sitzt eine Messingrosette mit vier drehbaren Feldern. Darunter eine kleine Plakette: „Wie die Elbe fließt, von der Stadt zum Meer.“",
+    "sprechtext": "Ein antiker Sekretär mit Einlegearbeiten. In der Mitte sitzt eine Messingrosette mit vier drehbaren Feldern. Darunter eine kleine Plakette: Wie die Elbe fließt, von der Stadt zum Meer.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_HEIZUNG_DUNKEL",
+    "sprecher": "ERZ",
+    "untertitel": "Unter der Heizkörperverkleidung ist ein schmaler, dunkler Spalt. Man sieht nichts.",
+    "sprechtext": "Unter der Heizkörperverkleidung ist ein schmaler, dunkler Spalt. Man sieht nichts.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_HEIZUNG_LICHT",
+    "sprecher": "ERZ",
+    "untertitel": "Im Licht der Taschenlampe glänzt etwas: eine Plastikkarte, tief im Spalt. Mit den Fingern kommst du da nicht ran.",
+    "sprechtext": "Im Licht der Taschenlampe glänzt etwas: eine Plastikkarte, tief im Spalt. Mit den Fingern kommst du da nicht ran.",
+    "regie": []
+  },
+  {
+    "id": "R1_FOUND_G07",
+    "sprecher": "ERZ",
+    "untertitel": "Eine Gästekarte mit der Nummer G-07. Am Clip hängt ein abgerissenes Stück Schlüsselband. Jemand muss sie bei einer heftigen Bewegung verloren haben.",
+    "sprechtext": "Eine Gästekarte mit der Nummer Geh null sieben. Am Clip hängt ein abgerissenes Stück Schlüsselband. Jemand muss sie bei einer heftigen Bewegung verloren haben.",
+    "regie": []
+  },
+  {
+    "id": "R1_G07_BER",
+    "sprecher": "BER",
+    "untertitel": "Gästekarten kriegen die Besucher am Empfang. Wer welche Nummer hatte, steht nur im System, unten in der Sicherheitszentrale. Und die ist ja jetzt zu.",
+    "sprechtext": "Gästekarten kriegen die Besucher am Empfang. Wer welche Nummer hatte, steht nur im System, unten in der Sicherheitszentrale. Und die ist ja jetzt zu.",
+    "regie": [
+      "seufzt"
+    ]
+  },
+  {
+    "id": "R1_LOOK_FENSTER",
+    "sprecher": "ERZ",
+    "untertitel": "Regen peitscht gegen die Scheiben. Unten auf dem Fleet schaukeln die Barkassen an ihren Leinen.",
+    "sprechtext": "Regen peitscht gegen die Scheiben. Unten auf dem Fleet schaukeln die Barkassen an ihren Leinen.",
+    "regie": []
+  },
+  {
+    "id": "R1_LOOK_MARKER",
+    "sprecher": "ERZ",
+    "untertitel": "Vier gelbe Marker der Spurensicherung. Hier lag Konrad Albers.",
+    "sprechtext": "Vier gelbe Marker der Spurensicherung. Hier lag Konrad Albers.",
+    "regie": []
+  },
+  {
+    "id": "R1_OPT_FOTO",
+    "sprecher": "ERZ",
+    "untertitel": "Ganz hinten in einer Schublade liegt ein Foto: Konrad, jünger, neben einer jungen Frau mit Notizblock. Auf der Rückseite steht: „Für Konrad, der mir das Sehen beigebracht hat. Miriam, Praktikum 2011.“",
+    "sprechtext": "Ganz hinten in einer Schublade liegt ein Foto: Konrad, jünger, neben einer jungen Frau mit Notizblock. Auf der Rückseite steht: Für Konrad, der mir das Sehen beigebracht hat. Miriam, Praktikum zweitausendelf.",
+    "regie": []
+  },
+  {
+    "id": "R1_P1_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Womit wurde diese Wunde verursacht? Vergleiche den Befund mit den Gegenständen im Raum.",
+    "sprechtext": "Womit wurde diese Wunde verursacht? Vergleiche den Befund mit den Gegenständen im Raum.",
+    "regie": []
+  },
+  {
+    "id": "R1_P1_WRONG_LEITER",
+    "sprecher": "ERZ",
+    "untertitel": "Die Holme der Leiter sind rechtwinklig. Im Befund steht sechzig Grad.",
+    "sprechtext": "Die Holme der Leiter sind rechtwinklig. Im Befund steht sechzig Grad.",
+    "regie": []
+  },
+  {
+    "id": "R1_P1_WRONG_KANTE",
+    "sprecher": "ERZ",
+    "untertitel": "Die Schreibtischkante ist abgerundet. Sie hinterlässt keinen scharfen Abdruck.",
+    "sprechtext": "Die Schreibtischkante ist abgerundet. Sie hinterlässt keinen scharfen Abdruck.",
+    "regie": []
+  },
+  {
+    "id": "R1_P1_WRONG_BUCH",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Buchrücken ist weich gerundet. Das passt nicht.",
+    "sprechtext": "Ein Buchrücken ist weich gerundet. Das passt nicht.",
+    "regie": []
+  },
+  {
+    "id": "R1_P1_SOLVED_01",
+    "sprecher": "ERZ",
+    "untertitel": "Ein gleichseitiges Dreieck. Sechzig Grad, sechs Zentimeter. Das Prisma passt genau.",
+    "sprechtext": "Ein gleichseitiges Dreieck. Sechzig Grad, sechs Zentimeter. Das Prisma passt genau.",
+    "regie": []
+  },
+  {
+    "id": "R1_P1_SOLVED_02",
+    "sprecher": "HAN",
+    "untertitel": "Dann war das kein Sturz. Jemand hat ihn mit seinem eigenen Preis erschlagen und das Ding danach zurückgestellt. Verkehrt herum.",
+    "sprechtext": "Dann war das kein Sturz. Jemand hat ihn mit seinem eigenen Preis erschlagen und das Ding danach zurückgestellt. Verkehrt herum.",
+    "regie": []
+  },
+  {
+    "id": "R1_P2_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Die Fallakte fragt: Wann starb Konrad Albers?",
+    "sprechtext": "Die Fallakte fragt: Wann starb Konrad Albers?",
+    "regie": []
+  },
+  {
+    "id": "R1_P2_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Sieh dir die Kurve noch einmal genau an. Wann bricht sie ab?",
+    "sprechtext": "Sieh dir die Kurve noch einmal genau an. Wann bricht sie ab?",
+    "regie": []
+  },
+  {
+    "id": "R1_P2_SOLVED_01",
+    "sprecher": "ERZ",
+    "untertitel": "22:12 Uhr. Ab dann misst die Uhr nichts mehr.",
+    "sprechtext": "zweiundzwanzig Uhr zwölf. Ab dann misst die Uhr nichts mehr.",
+    "regie": []
+  },
+  {
+    "id": "R1_P2_SOLVED_02",
+    "sprecher": "HAN",
+    "untertitel": "Und davor sieben Minuten lang steigender Puls, von zweiundsiebzig auf hundertachtundzwanzig. Wer von der Leiter fällt, regt sich nicht sieben Minuten vorher auf. Der hat mit jemandem gestritten.",
+    "sprechtext": "Und davor sieben Minuten lang steigender Puls, von zweiundsiebzig auf hundertachtundzwanzig. Wer von der Leiter fällt, regt sich nicht sieben Minuten vorher auf. Der hat mit jemandem gestritten.",
+    "regie": []
+  },
+  {
+    "id": "R1_P3_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Falsche PIN.",
+    "sprechtext": "Falsche Pin.",
+    "regie": []
+  },
+  {
+    "id": "R1_P3_SOLVED",
+    "sprecher": "ERZ",
+    "untertitel": "Der Bildschirm entsperrt sich. Ein E-Mail-Programm ist geöffnet, darin ein Entwurf. Dazu zwei Meldungen der Sicherheitsanlage.",
+    "sprechtext": "Der Bildschirm entsperrt sich. Ein E-Mail-Programm ist geöffnet, darin ein Entwurf. Dazu zwei Meldungen der Sicherheitsanlage.",
+    "regie": []
+  },
+  {
+    "id": "R1_EMAIL",
+    "sprecher": "KON",
+    "untertitel": "An das LKA Hamburg, Dezernat Kunstdelikte. Betreff: Verdacht auf Kunstfälschung, Los 47. Sehr geehrte Damen und Herren, ich muss Ihnen einen schwerwiegenden Verdacht melden. Das Gemälde „Nachtfähre“ von Johannes Kerber, das wir morgen versteigern wollen, ist nach einer Analyse meiner Restauratorin mit großer Wahrscheinlichkeit eine Fälschung. Ich habe Grund zu der Annahme, dass es nicht die erste ist. Ich bitte um einen Termin morgen früh. Bitte behandeln Sie die Sache vertraulich. Ich weiß noch nicht, wem in meinem Haus ich trauen kann, und",
+    "sprechtext": "An das El-Ka-A Hamburg, Dezernat Kunstdelikte. Betreff: Verdacht auf Kunstfälschung, Los siebenundvierzig. Sehr geehrte Damen und Herren, ich muss Ihnen einen schwerwiegenden Verdacht melden. Das Gemälde Nachtfähre von Johannes Kerber, das wir morgen versteigern wollen, ist nach einer Analyse meiner Restauratorin mit großer Wahrscheinlichkeit eine Fälschung. Ich habe Grund zu der Annahme, dass es nicht die erste ist. Ich bitte um einen Termin morgen früh. Bitte behandeln Sie die Sache vertraulich. Ich weiß noch nicht, wem in meinem Haus ich trauen kann, und",
+    "regie": [
+      "bricht ab"
+    ]
+  },
+  {
+    "id": "R1_EMAIL_META",
+    "sprecher": "ERZ",
+    "untertitel": "Der Entwurf bricht mitten im Satz ab. Zuletzt gespeichert um 22:04 Uhr. Abgeschickt wurde er nie.",
+    "sprechtext": "Der Entwurf bricht mitten im Satz ab. Zuletzt gespeichert um zweiundzwanzig Uhr vier. Abgeschickt wurde er nie.",
+    "regie": []
+  },
+  {
+    "id": "R1_ALERTS",
+    "sprecher": "ERZ",
+    "untertitel": "Zwei Systemmeldungen. Erstens: „21:22 Uhr, Codeschloss Werkstatt, drei Fehlversuche.“ Zweitens: „Tresormodus aktiv. Ende: Samstag, 9 Uhr.“",
+    "sprechtext": "Zwei Systemmeldungen. Erstens: einundzwanzig Uhr zweiundzwanzig, Codeschloss Werkstatt, drei Fehlversuche. Zweitens: Tresormodus aktiv. Ende: Samstag, neun Uhr.",
+    "regie": []
+  },
+  {
+    "id": "R1_P3_HAN",
+    "sprecher": "HAN",
+    "untertitel": "Eine Fälschung. Da steckt irgendwo dein Motiv. Und um 21:22 wollte jemand in die Werkstatt, der den Code nicht kannte. Interessant.",
+    "sprechtext": "Eine Fälschung. Da steckt irgendwo dein Motiv. Und um einundzwanzig Uhr zweiundzwanzig wollte jemand in die Werkstatt, der den Code nicht kannte. Interessant.",
+    "regie": []
+  },
+  {
+    "id": "R1_P4_NEEDLIGHT",
+    "sprecher": "ERZ",
+    "untertitel": "Zu dunkel. Da müsste man hineinleuchten.",
+    "sprechtext": "Zu dunkel. Da müsste man hineinleuchten.",
+    "regie": []
+  },
+  {
+    "id": "R1_P4_NEEDTOOL",
+    "sprecher": "ERZ",
+    "untertitel": "Die Karte steckt zu tief. Du brauchst etwas Flaches und Langes.",
+    "sprechtext": "Die Karte steckt zu tief. Du brauchst etwas Flaches und Langes.",
+    "regie": []
+  },
+  {
+    "id": "R1_P5_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Die Rosette rührt sich nicht. Die Reihenfolge stimmt noch nicht.",
+    "sprechtext": "Die Rosette rührt sich nicht. Die Reihenfolge stimmt noch nicht.",
+    "regie": []
+  },
+  {
+    "id": "R1_P5_SOLVED",
+    "sprecher": "ERZ",
+    "untertitel": "Mit einem leisen Klicken springt eine verborgene Lade auf. Darin liegt ein abgegriffenes Notizbuch aus Leder.",
+    "sprechtext": "Mit einem leisen Klicken springt eine verborgene Lade auf. Darin liegt ein abgegriffenes Notizbuch aus Leder.",
+    "regie": []
+  },
+  {
+    "id": "R1_NOTIZ_01",
+    "sprecher": "KON",
+    "untertitel": "Neue Codes. Freitag, 21 Uhr 48. Nur für mich.",
+    "sprechtext": "Neue Codes. Freitag, einundzwanzig Uhr achtundvierzig. Nur für mich.",
+    "regie": []
+  },
+  {
+    "id": "R1_NOTIZ_02",
+    "sprecher": "KON",
+    "untertitel": "Werkstatt: Das Jahr, in dem man mich ehrte, von hinten gelesen.",
+    "sprechtext": "Werkstatt: Das Jahr, in dem man mich ehrte, von hinten gelesen.",
+    "regie": []
+  },
+  {
+    "id": "R1_NOTIZ_03",
+    "sprecher": "KON",
+    "untertitel": "Archiv: Elifs Weiß. Erst sein Zeichen, dann sein Jahrgang.",
+    "sprechtext": "Archiv: Elifs Weiß. Erst sein Zeichen, dann sein Jahrgang.",
+    "regie": []
+  },
+  {
+    "id": "R1_NOTIZ_04",
+    "sprecher": "KON",
+    "untertitel": "Zentrale: Lunds Konto. Die letzten sechs.",
+    "sprechtext": "Zentrale: Lunds Konto. Die letzten sechs.",
+    "regie": []
+  },
+  {
+    "id": "R1_NOTIZ_05",
+    "sprecher": "KON",
+    "untertitel": "Saal: Wie lange mein Haus schläft. Erst die Stunden, dann die Minuten.",
+    "sprechtext": "Saal: Wie lange mein Haus schläft. Erst die Stunden, dann die Minuten.",
+    "regie": []
+  },
+  {
+    "id": "R1_NOTIZ_06",
+    "sprecher": "KON",
+    "untertitel": "Werkstatt, 21 Uhr 22. Drei Fehlversuche. Wer? V.? J.?",
+    "sprechtext": "Werkstatt, einundzwanzig Uhr zweiundzwanzig. Drei Fehlversuche. Wer? Vau? Jot?",
+    "regie": []
+  },
+  {
+    "id": "R1_NOTIZ_07",
+    "sprecher": "KON",
+    "untertitel": "Falls mir etwas zustößt: Folgen Sie den Brücken.",
+    "sprechtext": "Falls mir etwas zustößt: Folgen Sie den Brücken.",
+    "regie": [
+      "ruhig, ernst"
+    ]
+  },
+  {
+    "id": "R1_NOTIZ_HAN",
+    "sprecher": "HAN",
+    "untertitel": "„Folgen Sie den Brücken.“ Er hat geahnt, dass ihm etwas passieren könnte. V. und J. sind wohl Viktor Wolff und Jonas. Der Partner und der Sohn. Behalten wir im Kopf.",
+    "sprechtext": "Folgen Sie den Brücken. Er hat geahnt, dass ihm etwas passieren könnte. V. und J. sind wohl Viktor Wolff und Jonas. Der Partner und der Sohn. Behalten wir im Kopf.",
+    "regie": []
+  },
+  {
+    "id": "DOOR_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Das Display blinkt rot. Falscher Code.",
+    "sprechtext": "Das Display blinkt rot. Falscher Code.",
+    "regie": []
+  },
+  {
+    "id": "DOOR_NOT_YET",
+    "sprecher": "HAN",
+    "untertitel": "Moment noch. Bevor du weitergehst, sollten wir hier alle Spuren sichern. Schau mal auf den Zähler.",
+    "sprechtext": "Moment noch. Bevor du weitergehst, sollten wir hier alle Spuren sichern. Schau mal auf den Zähler.",
+    "regie": []
+  },
+  {
+    "id": "R1_DOOR_OPEN",
+    "sprecher": "ERZ",
+    "untertitel": "Ein grünes Licht, ein schweres Klacken. Die Tür zur Werkstatt ist offen.",
+    "sprechtext": "Ein grünes Licht, ein schweres Klacken. Die Tür zur Werkstatt ist offen.",
+    "regie": []
+  },
+  {
+    "id": "R1_DOOR_NOBOOK",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Codeschloss. Ohne Konrads Eselsbrücke wäre das reines Raten.",
+    "sprechtext": "Ein Codeschloss. Ohne Konrads Eselsbrücke wäre das reines Raten.",
+    "regie": []
+  },
+  {
+    "id": "R1_OUTRO",
+    "sprecher": "HAN",
+    "untertitel": "Gute Arbeit. Kein Unfall, sondern Mord, um 22:12. Konrad wollte eine Fälschung melden, sein Handy ist weg, und irgendwer hat eine Gästekarte verloren. Ich hab inzwischen mit Viktor Wolff gesprochen, dem Partner. Hör dir das mal an.",
+    "sprechtext": "Gute Arbeit. Kein Unfall, sondern Mord, um zweiundzwanzig Uhr zwölf. Konrad wollte eine Fälschung melden, sein Handy ist weg, und irgendwer hat eine Gästekarte verloren. Ich hab inzwischen mit Viktor Wolff gesprochen, dem Partner. Hör dir das mal an.",
+    "regie": []
+  },
+  {
+    "id": "ZW1_01",
+    "sprecher": "HAN",
+    "untertitel": "Herr Wolff, wann haben Sie das Haus gestern Abend verlassen?",
+    "sprechtext": "Herr Wolff, wann haben Sie das Haus gestern Abend verlassen?",
+    "regie": []
+  },
+  {
+    "id": "ZW1_02",
+    "sprecher": "WOL",
+    "untertitel": "Gegen Viertel vor neun. Direkt nach der Vorbesichtigung. Ich war erschöpft.",
+    "sprechtext": "Gegen Viertel vor neun. Direkt nach der Vorbesichtigung. Ich war erschöpft.",
+    "regie": [
+      "zögert"
+    ]
+  },
+  {
+    "id": "ZW1_03",
+    "sprecher": "HAN",
+    "untertitel": "Wussten Sie, dass Ihr Partner Zweifel an der „Nachtfähre“ hatte?",
+    "sprechtext": "Wussten Sie, dass Ihr Partner Zweifel an der Nachtfähre hatte?",
+    "regie": []
+  },
+  {
+    "id": "ZW1_04",
+    "sprecher": "WOL",
+    "untertitel": "Zweifel? Konrad hatte immer Zweifel. Das Bild hat ein Gutachten von Dr. Sander, der besten Kerber-Kennerin, die es gibt. Die Auktion findet statt. Konrad hätte gewollt, dass das Haus weiterlebt.",
+    "sprechtext": "Zweifel? Konrad hatte immer Zweifel. Das Bild hat ein Gutachten von Doktor Sander, der besten Kerber-Kennerin, die es gibt. Die Auktion findet statt. Konrad hätte gewollt, dass das Haus weiterlebt.",
+    "regie": []
+  },
+  {
+    "id": "ZW1_05",
+    "sprecher": "HAN",
+    "untertitel": "Und wie steht es um das Haus? Finanziell, meine ich.",
+    "sprechtext": "Und wie steht es um das Haus? Finanziell, meine ich.",
+    "regie": []
+  },
+  {
+    "id": "ZW1_06",
+    "sprecher": "WOL",
+    "untertitel": "Das tut hier nichts zur Sache. Sind wir fertig?",
+    "sprechtext": "Das tut hier nichts zur Sache. Sind wir fertig?",
+    "regie": [
+      "gereizt"
+    ]
+  },
+  {
+    "id": "ZW1_07",
+    "sprecher": "HAN",
+    "untertitel": "Der Mann schwitzt, und das liegt nicht an der Heizung. Merk dir: Er sagt, er sei um Viertel vor neun gegangen.",
+    "sprechtext": "Der Mann schwitzt, und das liegt nicht an der Heizung. Merk dir: Er sagt, er sei um Viertel vor neun gegangen.",
+    "regie": []
+  },
+  {
+    "id": "R2_INTRO_01",
+    "sprecher": "ERZ",
+    "untertitel": "01:00 Uhr. Die Werkstatt unter dem Dach. Regen läuft über die Oberlichter, es riecht nach Terpentin und Firnis. Pinsel in Gläsern, eine abgedeckte Leinwand auf der Staffelei, an der Wand ein Schrank voller Farbpigmente. Hier arbeitet Elif Demir.",
+    "sprechtext": "ein Uhr. Die Werkstatt unter dem Dach. Regen läuft über die Oberlichter, es riecht nach Terpentin und Firnis. Pinsel in Gläsern, eine abgedeckte Leinwand auf der Staffelei, an der Wand ein Schrank voller Farbpigmente. Hier arbeitet Elif Demir.",
+    "regie": []
+  },
+  {
+    "id": "R2_GOAL",
+    "sprecher": "ERZ",
+    "untertitel": "Finde heraus, was Konrad über die „Nachtfähre“ wusste.",
+    "sprechtext": "Finde heraus, was Konrad über die Nachtfähre wusste.",
+    "regie": []
+  },
+  {
+    "id": "R2_LOOK_WERKBANK",
+    "sprecher": "ERZ",
+    "untertitel": "Elifs Werkbank. Alles ordentlich, bis auf das Laborbuch, aus dem eine Seite herausgerissen wurde.",
+    "sprechtext": "Elifs Werkbank. Alles ordentlich, bis auf das Laborbuch, aus dem eine Seite herausgerissen wurde.",
+    "regie": []
+  },
+  {
+    "id": "R2_LOOK_LABORBUCH",
+    "sprecher": "ERZ",
+    "untertitel": "Die letzte beschriebene Seite fehlt. Aber auf der nächsten kann man die Eindrücke des Kugelschreibers noch erahnen.",
+    "sprechtext": "Die letzte beschriebene Seite fehlt. Aber auf der nächsten kann man die Eindrücke des Kugelschreibers noch erahnen.",
+    "regie": []
+  },
+  {
+    "id": "R2_LOOK_BLEISTIFT",
+    "sprecher": "ERZ",
+    "untertitel": "Ein weicher Bleistift, 6B. Ideal zum Schraffieren.",
+    "sprechtext": "Ein weicher Bleistift, sechs Beh. Ideal zum Schraffieren.",
+    "regie": []
+  },
+  {
+    "id": "R2_LOOK_UV",
+    "sprecher": "ERZ",
+    "untertitel": "Eine UV-Lampe. Damit sieht man, was dem bloßen Auge verborgen bleibt: Retuschen, Firnis, besondere Papiere.",
+    "sprechtext": "Eine Uh-Vau-Lampe. Damit sieht man, was dem bloßen Auge verborgen bleibt: Retuschen, Firnis, besondere Papiere.",
+    "regie": []
+  },
+  {
+    "id": "R2_TAKE_UV",
+    "sprecher": "HAN",
+    "untertitel": "Die nimm mal mit. Sowas kann man immer brauchen.",
+    "sprechtext": "Die nimm mal mit. Sowas kann man immer brauchen.",
+    "regie": []
+  },
+  {
+    "id": "R2_LOOK_STAFFELEI",
+    "sprecher": "ERZ",
+    "untertitel": "Unter dem Tuch: ein kleines Stillleben mit Äpfeln, halb gereinigt. Elifs aktuelle Arbeit. Mit dem Fall hat es nichts zu tun.",
+    "sprechtext": "Unter dem Tuch: ein kleines Stillleben mit Äpfeln, halb gereinigt. Elifs aktuelle Arbeit. Mit dem Fall hat es nichts zu tun.",
+    "regie": []
+  },
+  {
+    "id": "R2_LOOK_RFA",
+    "sprecher": "ERZ",
+    "untertitel": "Ein RFA-Handgerät, ein Röntgenfluoreszenz-Analysator. Es zeigt an, welche chemischen Elemente in einer Farbschicht stecken. Auf dem Display steht eine Liste mit Messnummern, ohne Namen.",
+    "sprechtext": "Ein Er-Eff-A-Handgerät, ein Röntgenfluoreszenz-Analysator. Es zeigt an, welche chemischen Elemente in einer Farbschicht stecken. Auf dem Display steht eine Liste mit Messnummern, ohne Namen.",
+    "regie": []
+  },
+  {
+    "id": "R2_LOOK_SCHRANK",
+    "sprecher": "ERZ",
+    "untertitel": "Der Pigmentschrank. Jedes Glas hat ein Etikett mit Namen, chemischen Elementen und dem Jahr, seit dem es das Pigment zu kaufen gibt. An der Tür klebt ein Zettel in Elifs Handschrift.",
+    "sprechtext": "Der Pigmentschrank. Jedes Glas hat ein Etikett mit Namen, chemischen Elementen und dem Jahr, seit dem es das Pigment zu kaufen gibt. An der Tür klebt ein Zettel in Elifs Handschrift.",
+    "regie": []
+  },
+  {
+    "id": "R2_REGEL",
+    "sprecher": "ELI",
+    "untertitel": "Regel: Eine Farbschicht ist nie älter als ihr jüngstes Pigment.",
+    "sprechtext": "Regel: Eine Farbschicht ist nie älter als ihr jüngstes Pigment.",
+    "regie": []
+  },
+  {
+    "id": "R2_LOOK_PINNWAND",
+    "sprecher": "ERZ",
+    "untertitel": "Vier Mikroskop-Aufnahmen von Rissbildern. Darunter eine Karteikarte: „Craquelé, echt oder künstlich?“",
+    "sprechtext": "Vier Mikroskop-Aufnahmen von Rissbildern. Darunter eine Karteikarte: Craquelé, echt oder künstlich?",
+    "regie": []
+  },
+  {
+    "id": "R2_KRITERIEN",
+    "sprecher": "ELI",
+    "untertitel": "Echtes Alterscraquelé: ein unregelmäßiges Netz, die Schollen verschieden groß. Die Risse reichen bis in die Grundierung, die Kanten wölben sich leicht auf. Künstliches Craquelé, aus Ofen und Rollen: auffallend gleichmäßig. Risse nur im Firnis. Und meistens mit dunkler Tusche eingefärbt, damit sie alt aussehen.",
+    "sprechtext": "Echtes Alterscraquelé: ein unregelmäßiges Netz, die Schollen verschieden groß. Die Risse reichen bis in die Grundierung, die Kanten wölben sich leicht auf. Künstliches Craquelé, aus Ofen und Rollen: auffallend gleichmäßig. Risse nur im Firnis. Und meistens mit dunkler Tusche eingefärbt, damit sie alt aussehen.",
+    "regie": []
+  },
+  {
+    "id": "R2_LOOK_OBERLICHT",
+    "sprecher": "ERZ",
+    "untertitel": "Über dir trommelt der Regen auf das Glas. Irgendwo da draußen ist die Elbe.",
+    "sprechtext": "Über dir trommelt der Regen auf das Glas. Irgendwo da draußen ist die Elbe.",
+    "regie": []
+  },
+  {
+    "id": "R2_OPT_VISITENKARTE",
+    "sprecher": "ERZ",
+    "untertitel": "Eine Visitenkarte, halb verdeckt: „Henrik Lund, Maler und Konservator, København.“ Auf der Rückseite hat Elif notiert: „Hat 2022 ‚Bildnis M.‘ persönlich angeliefert.“",
+    "sprechtext": "Eine Visitenkarte, halb verdeckt: Henrik Lund, Maler und Konservator, Kopenhagen. Auf der Rückseite hat Elif notiert: Hat zweitausendzweiundzwanzig ‚Bildnis Emm‘ persönlich angeliefert.",
+    "regie": []
+  },
+  {
+    "id": "R2_P1_SOLVED",
+    "sprecher": "ERZ",
+    "untertitel": "Du schraffierst vorsichtig über das Papier. Weiße Linien tauchen aus dem Grau auf.",
+    "sprechtext": "Du schraffierst vorsichtig über das Papier. Weiße Linien tauchen aus dem Grau auf.",
+    "regie": []
+  },
+  {
+    "id": "R2_LABOR",
+    "sprecher": "ELI",
+    "untertitel": "Freitag, 17 Uhr 05. Los 47, „Nachtfähre“. Probe 47-A, Grundierung, Rand unten links: Messung 0347. Probe 47-B, Malschicht, Himmel: Messung 0348. Ergebnis 0347: Titan! Das kann nicht sein. 17 Uhr 30: K. informiert. Er sagt: zu niemandem ein Wort. Nachtrag: Dr. Sander hat am 18. November meine Laboruntersuchung abgelehnt. „Nicht nötig, die Fotos genügen.“",
+    "sprechtext": "Freitag, siebzehn Uhr fünf. Los siebenundvierzig, Nachtfähre. Probe siebenundvierzig A, Grundierung, Rand unten links: Messung null, drei, vier, sieben. Probe siebenundvierzig Beh, Malschicht, Himmel: Messung null, drei, vier, acht. Ergebnis null, drei, vier, sieben: Titan! Das kann nicht sein. siebzehn Uhr dreißig: Ka informiert. Er sagt: zu niemandem ein Wort. Nachtrag: Doktor Sander hat am achtzehnten November meine Laboruntersuchung abgelehnt. Nicht nötig, die Fotos genügen.",
+    "regie": []
+  },
+  {
+    "id": "R2_P1_HAN",
+    "sprecher": "HAN",
+    "untertitel": "Die Gutachterin wollte das Bild nicht im Labor sehen? Bei vier Millionen? Das ist entweder sehr selbstbewusst. Oder sehr dumm. Oder etwas ganz anderes.",
+    "sprechtext": "Die Gutachterin wollte das Bild nicht im Labor sehen? Bei vier Millionen? Das ist entweder sehr selbstbewusst. Oder sehr dumm. Oder etwas ganz anderes.",
+    "regie": []
+  },
+  {
+    "id": "R2_P2_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Der Datierungsassistent fragt: Was ist das frühestmögliche Entstehungsjahr für Messung 0347 und für Messung 0348?",
+    "sprechtext": "Der Datierungsassistent fragt: Was ist das frühestmögliche Entstehungsjahr für Messung null, drei, vier, sieben und für Messung null, drei, vier, acht?",
+    "regie": []
+  },
+  {
+    "id": "R2_P2_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Der Assistent widerspricht: Das passt nicht zu allen gemessenen Elementen.",
+    "sprechtext": "Der Assistent widerspricht: Das passt nicht zu allen gemessenen Elementen.",
+    "regie": []
+  },
+  {
+    "id": "R2_P2_NOID",
+    "sprecher": "ERZ",
+    "untertitel": "Welche Messungen gehören zur „Nachtfähre“? Ohne Elifs Notizen ist das nur eine Liste von Nummern.",
+    "sprechtext": "Welche Messungen gehören zur Nachtfähre? Ohne Elifs Notizen ist das nur eine Liste von Nummern.",
+    "regie": []
+  },
+  {
+    "id": "R2_P2_SOLVED_01",
+    "sprecher": "ERZ",
+    "untertitel": "Der kleine Drucker surrt: „Befund Los 47. Grundierung frühestens 1921. Eine Entstehung im Jahr 1913 ist ausgeschlossen.“",
+    "sprechtext": "Der kleine Drucker surrt: Befund Los siebenundvierzig. Grundierung frühestens neunzehnhunderteinundzwanzig. Eine Entstehung im Jahr neunzehnhundertdreizehn ist ausgeschlossen.",
+    "regie": []
+  },
+  {
+    "id": "R2_P2_SOLVED_02",
+    "sprecher": "HAN",
+    "untertitel": "Die Farben obendrauf hätte es 1913 schon gegeben. Aber darunter steckt Titanweiß, und das gibt's erst seit 1921. Der Fälscher hat sauber gemalt, aber auf einem modernen Untergrund. Die „Nachtfähre“ ist falsch.",
+    "sprechtext": "Die Farben obendrauf hätte es neunzehnhundertdreizehn schon gegeben. Aber darunter steckt Titanweiß, und das gibt's erst seit neunzehnhunderteinundzwanzig. Der Fälscher hat sauber gemalt, aber auf einem modernen Untergrund. Die Nachtfähre ist falsch.",
+    "regie": []
+  },
+  {
+    "id": "R2_P3_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Noch nicht ganz. Prüfe jedes Foto an allen drei Kriterien.",
+    "sprechtext": "Noch nicht ganz. Prüfe jedes Foto an allen drei Kriterien.",
+    "regie": []
+  },
+  {
+    "id": "R2_P3_SOLVED_01",
+    "sprecher": "ERZ",
+    "untertitel": "Drei der vier Bilder zeigen dasselbe künstliche Rissmuster: „Hafenkräne“ von 2019, „Bildnis M.“ von 2022 und die „Nachtfähre“.",
+    "sprechtext": "Drei der vier Bilder zeigen dasselbe künstliche Rissmuster: Hafenkräne von zweitausendneunzehn, Bildnis Emm von zweitausendzweiundzwanzig und die Nachtfähre.",
+    "regie": []
+  },
+  {
+    "id": "R2_P3_SOLVED_02",
+    "sprecher": "HAN",
+    "untertitel": "Drei Kerbers, ein Fälscher? Dann hat das Haus schon zweimal Fälschungen verkauft. „Nicht die erste“, hat Konrad in seiner Mail geschrieben. Er hat es geahnt.",
+    "sprechtext": "Drei Kerbers, ein Fälscher? Dann hat das Haus schon zweimal Fälschungen verkauft. Nicht die erste, hat Konrad in seiner Mail geschrieben. Er hat es geahnt.",
+    "regie": []
+  },
+  {
+    "id": "R2_ELIF_INTRO",
+    "sprecher": "ERZ",
+    "untertitel": "Dein Handy vibriert. 02:10 Uhr. Eine Sprachnachricht, von Hanne weitergeleitet.",
+    "sprechtext": "Dein Handy vibriert. zwei Uhr zehn. Eine Sprachnachricht, von Hanne weitergeleitet.",
+    "regie": []
+  },
+  {
+    "id": "R2_ELIF_01",
+    "sprecher": "ELI",
+    "untertitel": "Hallo, hier ist Elif Demir. Ich hab gerade mein Handy angemacht und die Nachrichten von der Polizei gesehen. Ist das wahr? Herr Albers ist … Oh Gott.",
+    "sprechtext": "Hallo, hier ist Elif Demir. Ich hab gerade mein Handy angemacht und die Nachrichten von der Polizei gesehen. Ist das wahr? Herr Albers ist … Oh Gott.",
+    "regie": [
+      "aufgelöst"
+    ]
+  },
+  {
+    "id": "R2_ELIF_02",
+    "sprecher": "ELI",
+    "untertitel": "Ich hatte das Handy aus, weil ich Angst hatte. Ich hab die „Nachtfähre“ untersucht. In der Grundierung ist Titanweiß, das Bild ist gefälscht. Herr Albers hat mich um halb acht nach Hause geschickt und gesagt, ich soll mit niemandem reden.",
+    "sprechtext": "Ich hatte das Handy aus, weil ich Angst hatte. Ich hab die Nachtfähre untersucht. In der Grundierung ist Titanweiß, das Bild ist gefälscht. Herr Albers hat mich um halb acht nach Hause geschickt und gesagt, ich soll mit niemandem reden.",
+    "regie": []
+  },
+  {
+    "id": "R2_ELIF_03",
+    "sprecher": "ELI",
+    "untertitel": "Die alten Zustandsfotos von „Hafenkräne“ und „Bildnis M.“ hab ich am Dienstag rausgesucht. Dasselbe Rissmuster. Damals ist mir das nicht aufgefallen, ich hab ja nur Schäden dokumentiert. Die Seite aus dem Laborbuch hab ich mitgenommen. Ich wollte, dass es einen Beweis gibt, falls … Ich weiß auch nicht. Und dann ist da noch eine Nachricht von ihm auf meiner Mailbox, von 21:47. Ich schick sie Ihnen.",
+    "sprechtext": "Die alten Zustandsfotos von Hafenkräne und Bildnis Emm hab ich am Dienstag rausgesucht. Dasselbe Rissmuster. Damals ist mir das nicht aufgefallen, ich hab ja nur Schäden dokumentiert. Die Seite aus dem Laborbuch hab ich mitgenommen. Ich wollte, dass es einen Beweis gibt, falls … Ich weiß auch nicht. Und dann ist da noch eine Nachricht von ihm auf meiner Mailbox, von einundzwanzig Uhr siebenundvierzig. Ich schick sie Ihnen.",
+    "regie": []
+  },
+  {
+    "id": "R2_KONRAD_MAILBOX",
+    "sprecher": "KON",
+    "untertitel": "Elif, hier ist Albers. Jemand wollte vorhin in die Werkstatt, ohne den Code. Ich habe alles verschlossen. Sagen Sie niemandem etwas, auch Viktor nicht. Morgen früh klären wir das. Gute Nacht, Elif.",
+    "sprechtext": "Elif, hier ist Albers. Jemand wollte vorhin in die Werkstatt, ohne den Code. Ich habe alles verschlossen. Sagen Sie niemandem etwas, auch Viktor nicht. Morgen früh klären wir das. Gute Nacht, Elif.",
+    "regie": [
+      "gedämpft, angespannt",
+      "Pause"
+    ]
+  },
+  {
+    "id": "R2_ELIF_HAN",
+    "sprecher": "HAN",
+    "untertitel": "Um 21:47 lebt er noch und hat Angst um seine Beweise. Und er traut seinem eigenen Partner nicht.",
+    "sprechtext": "Um einundzwanzig Uhr siebenundvierzig lebt er noch und hat Angst um seine Beweise. Und er traut seinem eigenen Partner nicht.",
+    "regie": []
+  },
+  {
+    "id": "R2_DOOR_OPEN",
+    "sprecher": "ERZ",
+    "untertitel": "Das Schloss gibt nach. Der Weg ins Archiv ist frei.",
+    "sprechtext": "Das Schloss gibt nach. Der Weg ins Archiv ist frei.",
+    "regie": []
+  },
+  {
+    "id": "R2_OUTRO",
+    "sprecher": "HAN",
+    "untertitel": "Das Bild ist gefälscht, und vermutlich zwei weitere auch. Ich hab inzwischen Dr. Sander erreicht, die Gutachterin. Im Hotel. Ich hab sie aus dem Bett geklingelt.",
+    "sprechtext": "Das Bild ist gefälscht, und vermutlich zwei weitere auch. Ich hab inzwischen Doktor Sander erreicht, die Gutachterin. Im Hotel. Ich hab sie aus dem Bett geklingelt.",
+    "regie": []
+  },
+  {
+    "id": "ZW2_01",
+    "sprecher": "HAN",
+    "untertitel": "Frau Dr. Sander, Sie waren gestern Abend bei der Vorbesichtigung. Wann sind Sie gegangen?",
+    "sprechtext": "Frau Doktor Sander, Sie waren gestern Abend bei der Vorbesichtigung. Wann sind Sie gegangen?",
+    "regie": []
+  },
+  {
+    "id": "ZW2_02",
+    "sprecher": "SAN",
+    "untertitel": "Gegen fünf vor neun. Ich habe mich ganz ordentlich auf der Gästeliste ausgetragen. Dann bin ich zu Fuß ins Hotel. Um Viertel nach neun war ich auf meinem Zimmer.",
+    "sprechtext": "Gegen fünf vor neun. Ich habe mich ganz ordentlich auf der Gästeliste ausgetragen. Dann bin ich zu Fuß ins Hotel. Um Viertel nach neun war ich auf meinem Zimmer.",
+    "regie": [
+      "ruhig, kontrolliert"
+    ]
+  },
+  {
+    "id": "ZW2_03",
+    "sprecher": "HAN",
+    "untertitel": "Herr Albers hatte Zweifel an der Echtheit der „Nachtfähre“.",
+    "sprechtext": "Herr Albers hatte Zweifel an der Echtheit der Nachtfähre.",
+    "regie": []
+  },
+  {
+    "id": "ZW2_04",
+    "sprecher": "SAN",
+    "untertitel": "Konrad hatte bei jedem großen Bild Lampenfieber. Mein Gutachten ist unangreifbar. Ich kenne Kerbers Werk wie kein anderer Mensch.",
+    "sprechtext": "Konrad hatte bei jedem großen Bild Lampenfieber. Mein Gutachten ist unangreifbar. Ich kenne Kerbers Werk wie kein anderer Mensch.",
+    "regie": []
+  },
+  {
+    "id": "ZW2_05",
+    "sprecher": "HAN",
+    "untertitel": "Sie standen sich nahe, Sie und Herr Albers?",
+    "sprechtext": "Sie standen sich nahe, Sie und Herr Albers?",
+    "regie": []
+  },
+  {
+    "id": "ZW2_06",
+    "sprecher": "SAN",
+    "untertitel": "Er war mein Mentor. Mein erster Lehrer. Es ist furchtbar. Wirklich furchtbar. Brauchen Sie noch etwas? Ich bin sehr müde.",
+    "sprechtext": "Er war mein Mentor. Mein erster Lehrer. Es ist furchtbar. Wirklich furchtbar. Brauchen Sie noch etwas? Ich bin sehr müde.",
+    "regie": [
+      "Pause"
+    ]
+  },
+  {
+    "id": "ZW2_07",
+    "sprecher": "HAN",
+    "untertitel": "Abgang 20:55, ab 21:15 im Hotel. Notier dir das.",
+    "sprechtext": "Abgang zwanzig Uhr fünfundfünfzig, ab einundzwanzig Uhr fünfzehn im Hotel. Notier dir das.",
+    "regie": []
+  },
+  {
+    "id": "R3_INTRO_01",
+    "sprecher": "ERZ",
+    "untertitel": "02:30 Uhr. Das Archiv. Neonröhren flackern über endlosen Rollregalen. Auf dem Leuchttisch liegt eine aufgeschlagene Akte: „Los 47, Provenienz“. Konrad hat hier angefangen zu suchen. Du machst weiter.",
+    "sprechtext": "zwei Uhr dreißig. Das Archiv. Neonröhren flackern über endlosen Rollregalen. Auf dem Leuchttisch liegt eine aufgeschlagene Akte: Los siebenundvierzig, Provenienz. Konrad hat hier angefangen zu suchen. Du machst weiter.",
+    "regie": []
+  },
+  {
+    "id": "R3_GOAL",
+    "sprecher": "ERZ",
+    "untertitel": "Finde heraus, woher die „Nachtfähre“ angeblich stammt und wer daran verdient.",
+    "sprechtext": "Finde heraus, woher die Nachtfähre angeblich stammt und wer daran verdient.",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_LEUCHTTISCH",
+    "sprecher": "ERZ",
+    "untertitel": "Die Provenienzakte von Los 47: ein Brief von 1938, Dr. Sanders Gutachten und der Einlieferungsvertrag. Auf dem Brief klebt Konrads Haftnotiz: „Mit Brandes-Originalen vergleichen! Register B.“",
+    "sprechtext": "Die Provenienzakte von Los siebenundvierzig: ein Brief von neunzehnhundertachtunddreißig, Doktor Sanders Gutachten und der Einlieferungsvertrag. Auf dem Brief klebt Konrads Haftnotiz: Mit Brandes-Originalen vergleichen! Register Beh.",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_BRIEF",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Brief der Kunsthandlung Carl Brandes vom 3. Mai 1938. Er soll belegen, dass die „Nachtfähre“ damals an eine dänische Sammlerin verkauft wurde: Ingrid Lund aus Kopenhagen.",
+    "sprechtext": "Ein Brief der Kunsthandlung Carl Brandes vom dritten Mai neunzehnhundertachtunddreißig. Er soll belegen, dass die Nachtfähre damals an eine dänische Sammlerin verkauft wurde: Ingrid Lund aus Kopenhagen.",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_GUTACHTEN",
+    "sprecher": "ERZ",
+    "untertitel": "Dr. Sanders Gutachten, vier Seiten voller Begeisterung. Der letzte Satz: „Ein Hauptwerk, dessen Echtheit außer Zweifel steht.“",
+    "sprechtext": "Doktor Sanders Gutachten, vier Seiten voller Begeisterung. Der letzte Satz: Ein Hauptwerk, dessen Echtheit außer Zweifel steht.",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_REGISTER_B",
+    "sprecher": "ERZ",
+    "untertitel": "Im Hängeregister B liegt ein echter Brief der Kunsthandlung Brandes von 1937, vergilbt und brüchig.",
+    "sprechtext": "Im Hängeregister B liegt ein echter Brief der Kunsthandlung Brandes von neunzehnhundertsiebenunddreißig, vergilbt und brüchig.",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_SPICKZETTEL",
+    "sprecher": "ERZ",
+    "untertitel": "An der Wand hängt Konrads Spickzettel: „Datierungshilfen Provenienzforschung“.",
+    "sprechtext": "An der Wand hängt Konrads Spickzettel: Datierungshilfen Provenienzforschung.",
+    "regie": []
+  },
+  {
+    "id": "R3_SPICK",
+    "sprecher": "KON",
+    "untertitel": "Postleitzahlen: vor 1941 keine. 1941 zweistellige Leitgebiete. 1962 vierstellig, zum Beispiel 2000 Hamburg. Seit dem 1. Juli 1993 fünfstellig. Papier: optische Aufheller ab etwa 1950. Unter UV-Licht leuchtet modernes Papier hell bläulich-weiß, altes Papier bleibt matt. Reichsmark: 1924 bis 1948. „Fernruf“ heißt Telefon und war bis in die Fünfzigerjahre gebräuchlich.",
+    "sprechtext": "Postleitzahlen: vor neunzehnhunderteinundvierzig keine. neunzehnhunderteinundvierzig zweistellige Leitgebiete. neunzehnhundertzweiundsechzig vierstellig, zum Beispiel zweitausend Hamburg. Seit dem ersten Juli neunzehnhundertdreiundneunzig fünfstellig. Papier: optische Aufheller ab etwa neunzehnhundertfünfzig. Unter Uh-Vau-Licht leuchtet modernes Papier hell bläulich-weiß, altes Papier bleibt matt. Reichsmark: neunzehnhundertvierundzwanzig bis neunzehnhundertachtundvierzig. Fernruf heißt Telefon und war bis in die Fünfzigerjahre gebräuchlich.",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_REGISTER_E",
+    "sprecher": "ERZ",
+    "untertitel": "Hängeregister „Einlieferungen Kerber“: acht Verträge aus den letzten zehn Jahren.",
+    "sprechtext": "Hängeregister Einlieferungen Kerber: acht Verträge aus den letzten zehn Jahren.",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_VERTRAG7",
+    "sprecher": "ERZ",
+    "untertitel": "Auf dem Vertrag der „Nachtfähre“ klebt eine Haftnotiz von Konrad: „Konto prüfen! Wo noch?“",
+    "sprechtext": "Auf dem Vertrag der Nachtfähre klebt eine Haftnotiz von Konrad: Konto prüfen! Wo noch?",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_CVR",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Fax aus Dänemark, gestern um 16:40 eingegangen: ein Auszug aus dem dänischen Unternehmensregister. Konrad hat am Rand übersetzt: „tidligere navn heißt früherer Name“.",
+    "sprechtext": "Ein Fax aus Dänemark, gestern um sechzehn Uhr vierzig eingegangen: ein Auszug aus dem dänischen Unternehmensregister. Konrad hat am Rand übersetzt: tidligere navn heißt früherer Name.",
+    "regie": []
+  },
+  {
+    "id": "R3_CVR",
+    "sprecher": "ERZ",
+    "untertitel": "Lund Kunst ApS. Früherer Name: Nordisk Kunstforvaltning ApS, umbenannt im Juni 2021. Direktor: Henrik Lund. Zweck: Handel mit Kunst und Antiquitäten.",
+    "sprechtext": "Lund Kunst Ah-Peh-Ess. Früherer Name: Nordisk Kunstforvaltning Ah-Peh-Ess, umbenannt im Juni zweitausendeinundzwanzig. Direktor: Henrik Lund. Zweck: Handel mit Kunst und Antiquitäten.",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_WERKVERZEICHNIS",
+    "sprecher": "ERZ",
+    "untertitel": "„Johannes Kerber, Werkverzeichnis“, von Dr. Miriam Sander, 2016. Auf der ersten Seite eine Widmung: „Für Henrik. Ohne dich gäbe es dieses Buch nicht.“",
+    "sprechtext": "Johannes Kerber, Werkverzeichnis, von Doktor Miriam Sander, zweitausendsechzehn. Auf der ersten Seite eine Widmung: Für Henrik. Ohne dich gäbe es dieses Buch nicht.",
+    "regie": []
+  },
+  {
+    "id": "R3_LOOK_GAESTE2022",
+    "sprecher": "ERZ",
+    "untertitel": "Die Gästeliste der Vorbesichtigung von 2022, als „Bildnis M.“ versteigert wurde. Eine Zeile fällt auf: „Dr. Miriam Sander, Begleitung: Henrik Lund.“",
+    "sprechtext": "Die Gästeliste der Vorbesichtigung von zweitausendzweiundzwanzig, als Bildnis Emm versteigert wurde. Eine Zeile fällt auf: Doktor Miriam Sander, Begleitung: Henrik Lund.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Finde zwei Beweise dafür, dass dieser Brief nicht aus dem Jahr 1938 stammen kann.",
+    "sprechtext": "Finde zwei Beweise dafür, dass dieser Brief nicht aus dem Jahr neunzehnhundertachtunddreißig stammen kann.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_DATUM",
+    "sprecher": "ERZ",
+    "untertitel": "Das Datum allein verrät nichts.",
+    "sprechtext": "Das Datum allein verrät nichts.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_RM",
+    "sprecher": "ERZ",
+    "untertitel": "Reichsmark. 1938 völlig korrekt.",
+    "sprechtext": "Reichsmark. neunzehnhundertachtunddreißig völlig korrekt.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_FERNRUF",
+    "sprecher": "ERZ",
+    "untertitel": "„Fernruf“ sagte man 1938 tatsächlich. Das passt.",
+    "sprechtext": "Fernruf sagte man neunzehnhundertachtunddreißig tatsächlich. Das passt.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_FRU",
+    "sprecher": "ERZ",
+    "untertitel": "„Fru“ ist die dänische Anrede für eine Frau. Passt.",
+    "sprechtext": "Fru ist die dänische Anrede für eine Frau. Passt.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_UNTERSCHRIFT",
+    "sprecher": "ERZ",
+    "untertitel": "Die Unterschrift sieht der auf dem echten Brief zum Verwechseln ähnlich. Damit lässt sich nichts beweisen.",
+    "sprechtext": "Die Unterschrift sieht der auf dem echten Brief zum Verwechseln ähnlich. Damit lässt sich nichts beweisen.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_PLZ",
+    "sprecher": "ERZ",
+    "untertitel": "„20457 Hamburg“. Fünfstellige Postleitzahlen gibt es erst seit 1993. Auf dem echten Brief von 1937 steht „Hamburg 11“.",
+    "sprechtext": "zwei, null, vier, fünf, sieben Hamburg. Fünfstellige Postleitzahlen gibt es erst seit neunzehnhundertdreiundneunzig. Auf dem echten Brief von neunzehnhundertsiebenunddreißig steht Hamburg elf.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_UV_FAKE",
+    "sprecher": "ERZ",
+    "untertitel": "Unter dem UV-Licht leuchtet der angebliche Brief von 1938 hell bläulich-weiß. Optische Aufheller. Dieses Papier wurde nach 1950 hergestellt.",
+    "sprechtext": "Unter dem Uh-Vau-Licht leuchtet der angebliche Brief von neunzehnhundertachtunddreißig hell bläulich-weiß. Optische Aufheller. Dieses Papier wurde nach neunzehnhundertfünfzig hergestellt.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_UV_REAL",
+    "sprecher": "ERZ",
+    "untertitel": "Der echte Brief von 1937 bleibt unter UV-Licht matt und gelblich. So sieht altes Papier aus.",
+    "sprechtext": "Der echte Brief von neunzehnhundertsiebenunddreißig bleibt unter Uh-Vau-Licht matt und gelblich. So sieht altes Papier aus.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_NOUV",
+    "sprecher": "ERZ",
+    "untertitel": "Mit bloßem Auge sieht das Papier alt aus. Aber das muss nichts heißen.",
+    "sprechtext": "Mit bloßem Auge sieht das Papier alt aus. Aber das muss nichts heißen.",
+    "regie": []
+  },
+  {
+    "id": "R3_P1_SOLVED",
+    "sprecher": "HAN",
+    "untertitel": "Eine Postleitzahl von 1993 und Papier aus der Nachkriegszeit auf einem Brief von 1938. Die ganze Herkunftsgeschichte ist erfunden. Wer erfindet so etwas? Und für wen?",
+    "sprechtext": "Eine Postleitzahl von neunzehnhundertdreiundneunzig und Papier aus der Nachkriegszeit auf einem Brief von neunzehnhundertachtunddreißig. Die ganze Herkunftsgeschichte ist erfunden. Wer erfindet so etwas? Und für wen?",
+    "regie": []
+  },
+  {
+    "id": "R3_P2_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Welche drei Einlieferungen stammen aus derselben Quelle wie die „Nachtfähre“?",
+    "sprechtext": "Welche drei Einlieferungen stammen aus derselben Quelle wie die Nachtfähre?",
+    "regie": []
+  },
+  {
+    "id": "R3_P2_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Das passt noch nicht. Namen kann man ändern. Was ändert sich nicht so leicht?",
+    "sprechtext": "Das passt noch nicht. Namen kann man ändern. Was ändert sich nicht so leicht?",
+    "regie": []
+  },
+  {
+    "id": "R3_P2_SOLVED_01",
+    "sprecher": "ERZ",
+    "untertitel": "Drei Verträge, ein Konto. „Hafenkräne“ 2019, damals noch über eine Firma namens Nordisk Kunstforvaltning. „Bildnis M.“ 2022 und die „Nachtfähre“, beide über Lund Kunst ApS.",
+    "sprechtext": "Drei Verträge, ein Konto. Hafenkräne zweitausendneunzehn, damals noch über eine Firma namens Nordisk Kunstforvaltning. Bildnis Emm zweitausendzweiundzwanzig und die Nachtfähre, beide über Lund Kunst Ah-Peh-Ess.",
+    "regie": []
+  },
+  {
+    "id": "R3_P2_SOLVED_02",
+    "sprecher": "HAN",
+    "untertitel": "Genau die drei mit dem künstlichen Craquelé. Jetzt brauchen wir nur noch das Gesicht hinter dem Konto.",
+    "sprechtext": "Genau die drei mit dem künstlichen Craquelé. Jetzt brauchen wir nur noch das Gesicht hinter dem Konto.",
+    "regie": []
+  },
+  {
+    "id": "R3_P3_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Verbinde Dr. Miriam Sander mit den drei gefälschten Bildern. Wähle für jede Verbindung einen Beweis.",
+    "sprechtext": "Verbinde Doktor Miriam Sander mit den drei gefälschten Bildern. Wähle für jede Verbindung einen Beweis.",
+    "regie": []
+  },
+  {
+    "id": "R3_P3_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Diese Verbindung lässt sich so nicht belegen.",
+    "sprechtext": "Diese Verbindung lässt sich so nicht belegen.",
+    "regie": []
+  },
+  {
+    "id": "R3_P3_SOLVED",
+    "sprecher": "HAN",
+    "untertitel": "Sander bestätigt die Bilder als echt, ihr Lebensgefährte liefert sie ein, und das Geld landet auf seinem Konto. 1,2 Millionen, 2,4 Millionen, und morgen sollten noch mal vier dazukommen. Wenn die „Nachtfähre“ auffliegt, fliegt alles auf. Das ist ein Motiv. Ein verdammt gutes.",
+    "sprechtext": "Sander bestätigt die Bilder als echt, ihr Lebensgefährte liefert sie ein, und das Geld landet auf seinem Konto. eins Komma zwei Millionen, zwei Komma vier Millionen, und morgen sollten noch mal vier dazukommen. Wenn die Nachtfähre auffliegt, fliegt alles auf. Das ist ein Motiv. Ein verdammt gutes.",
+    "regie": []
+  },
+  {
+    "id": "R3_OPT_BANK",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Schreiben der Elbe-Kreditbank an Viktor Wolff: Ein Darlehen über 2,1 Millionen Euro ist am 31. Dezember fällig. Mit Bleistift darauf: „Rückruf Frau Krüger, Freitag 20:45. Verlängerung?!“",
+    "sprechtext": "Ein Schreiben der Elbe-Kreditbank an Viktor Wolff: Ein Darlehen über zwei Komma eins Millionen Euro ist am einunddreißigsten Dezember fällig. Mit Bleistift darauf: Rückruf Frau Krüger, Freitag zwanzig Uhr fünfundvierzig. Verlängerung?!",
+    "regie": []
+  },
+  {
+    "id": "R3_OPT_BANK_HAN",
+    "sprecher": "HAN",
+    "untertitel": "Darum hat Wolff gelogen. Um Viertel vor neun saß er nicht im Auto, sondern am Telefon mit seiner Bank. Peinlich, aber kein Mord.",
+    "sprechtext": "Darum hat Wolff gelogen. Um Viertel vor neun saß er nicht im Auto, sondern am Telefon mit seiner Bank. Peinlich, aber kein Mord.",
+    "regie": []
+  },
+  {
+    "id": "R3_OPT_INVEST",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Angebot der NordInvest Kunst GmbH an Jonas Albers: sechs Millionen Euro für einundfünfzig Prozent des Auktionshauses. Quer darüber in Konrads Handschrift: „NIEMALS.“",
+    "sprechtext": "Ein Angebot der Nord-Invest Kunst GmbH an Jonas Albers: sechs Millionen Euro für einundfünfzig Prozent des Auktionshauses. Quer darüber in Konrads Handschrift: NIEMALS.",
+    "regie": []
+  },
+  {
+    "id": "R3_OPT_INVEST_HAN",
+    "sprecher": "HAN",
+    "untertitel": "Daher der Streit. Der Sohn wollte verkaufen, der Vater nicht.",
+    "sprechtext": "Daher der Streit. Der Sohn wollte verkaufen, der Vater nicht.",
+    "regie": []
+  },
+  {
+    "id": "R3_OPT_EINBRUCH",
+    "sprecher": "ERZ",
+    "untertitel": "Eine Anzeige von 2011: Einbruch ins Auktionshaus, die Täter kannten den Tresorcode. Daneben Konrads Notiz: „Nie wieder Codes auf Papier.“",
+    "sprechtext": "Eine Anzeige von zweitausendelf: Einbruch ins Auktionshaus, die Täter kannten den Tresorcode. Daneben Konrads Notiz: Nie wieder Codes auf Papier.",
+    "regie": []
+  },
+  {
+    "id": "R3_OPT_EINBRUCH_HAN",
+    "sprecher": "HAN",
+    "untertitel": "Daher also die Eselsbrücken.",
+    "sprechtext": "Daher also die Eselsbrücken.",
+    "regie": []
+  },
+  {
+    "id": "R3_DOOR_OPEN",
+    "sprecher": "ERZ",
+    "untertitel": "Sechs Ziffern, ein Summen. Die Sicherheitszentrale im Untergeschoss ist offen.",
+    "sprechtext": "Sechs Ziffern, ein Summen. Die Sicherheitszentrale im Untergeschoss ist offen.",
+    "regie": []
+  },
+  {
+    "id": "R3_OUTRO",
+    "sprecher": "HAN",
+    "untertitel": "Wir haben ein Motiv. Jetzt brauchen wir die Gelegenheit. Ich hab noch mal mit Jonas Albers gesprochen.",
+    "sprechtext": "Wir haben ein Motiv. Jetzt brauchen wir die Gelegenheit. Ich hab noch mal mit Jonas Albers gesprochen.",
+    "regie": []
+  },
+  {
+    "id": "ZW3_01",
+    "sprecher": "HAN",
+    "untertitel": "Herr Albers, Sie haben sich gestern Abend mit Ihrem Vater gestritten.",
+    "sprechtext": "Herr Albers, Sie haben sich gestern Abend mit Ihrem Vater gestritten.",
+    "regie": []
+  },
+  {
+    "id": "ZW3_02",
+    "sprecher": "JON",
+    "untertitel": "Ja. Okay? Ja. Es ging um das Angebot von NordInvest. Das Haus ist pleite. Viktor weiß das, ich weiß das. Nur Papa wollte es nicht wahrhaben. Ich hab „Du ruinierst alles“ gesagt. Das war das Letzte, was ich zu ihm gesagt hab.",
+    "sprechtext": "Ja. Okay? Ja. Es ging um das Angebot von Nord-Invest. Das Haus ist pleite. Viktor weiß das, ich weiß das. Nur Papa wollte es nicht wahrhaben. Ich hab Du ruinierst alles gesagt. Das war das Letzte, was ich zu ihm gesagt hab.",
+    "regie": [
+      "müde, trotzig",
+      "leise"
+    ]
+  },
+  {
+    "id": "ZW3_03",
+    "sprecher": "HAN",
+    "untertitel": "Wann sind Sie gegangen?",
+    "sprechtext": "Wann sind Sie gegangen?",
+    "regie": []
+  },
+  {
+    "id": "ZW3_04",
+    "sprecher": "JON",
+    "untertitel": "Kurz nach halb zehn. Ich bin direkt nach Hause.",
+    "sprechtext": "Kurz nach halb zehn. Ich bin direkt nach Hause.",
+    "regie": []
+  },
+  {
+    "id": "ZW3_05",
+    "sprecher": "HAN",
+    "untertitel": "Der Nachtwächter sagt, Sie waren um 22:35 noch einmal im Haus.",
+    "sprechtext": "Der Nachtwächter sagt, Sie waren um zweiundzwanzig Uhr fünfunddreißig noch einmal im Haus.",
+    "regie": []
+  },
+  {
+    "id": "ZW3_06",
+    "sprecher": "JON",
+    "untertitel": "Ja. Mein Laptop. Ich hatte ihn in meinem Büro vergessen. Ich war drei Minuten drin und bin nicht hochgegangen. Hätte ich doch nur … Ich hab's nicht gesagt, weil ich wusste, wie das aussieht.",
+    "sprechtext": "Ja. Mein Laptop. Ich hatte ihn in meinem Büro vergessen. Ich war drei Minuten drin und bin nicht hochgegangen. Hätte ich doch nur … Ich hab's nicht gesagt, weil ich wusste, wie das aussieht.",
+    "regie": [
+      "Pause"
+    ]
+  },
+  {
+    "id": "ZW3_07",
+    "sprecher": "HAN",
+    "untertitel": "Noch etwas. Ist Ihnen bei der Vorbesichtigung etwas aufgefallen?",
+    "sprechtext": "Noch etwas. Ist Ihnen bei der Vorbesichtigung etwas aufgefallen?",
+    "regie": []
+  },
+  {
+    "id": "ZW3_08",
+    "sprecher": "JON",
+    "untertitel": "Papa hat Dr. Sander gegen acht beiseitegenommen. Ich hab nur Fetzen gehört. „Frau Demir hat die Farbschichten untersucht.“ Und: „Morgen um neun, in meinem Büro, mit meinem Anwalt.“ Sie war danach ziemlich blass.",
+    "sprechtext": "Papa hat Doktor Sander gegen acht beiseitegenommen. Ich hab nur Fetzen gehört. Frau Demir hat die Farbschichten untersucht. Und: Morgen um neun, in meinem Büro, mit meinem Anwalt. Sie war danach ziemlich blass.",
+    "regie": []
+  },
+  {
+    "id": "ZW3_09",
+    "sprecher": "HAN",
+    "untertitel": "Sander wusste also, dass Konrad Bescheid wusste. Spannend.",
+    "sprechtext": "Sander wusste also, dass Konrad Bescheid wusste. Spannend.",
+    "regie": []
+  },
+  {
+    "id": "R4_INTRO_01",
+    "sprecher": "ERZ",
+    "untertitel": "04:00 Uhr. Die Sicherheitszentrale im Untergeschoss. Eine Wand aus Monitoren, ein Serverschrank voller blinkender Lämpchen, das Brummen der Lüftung.",
+    "sprechtext": "vier Uhr. Die Sicherheitszentrale im Untergeschoss. Eine Wand aus Monitoren, ein Serverschrank voller blinkender Lämpchen, das Brummen der Lüftung.",
+    "regie": []
+  },
+  {
+    "id": "R4_INTRO_02",
+    "sprecher": "ERZ",
+    "untertitel": "Kaum fällt die Tür hinter dir ins Schloss, flackert das Licht und erlischt. Stromausfall. Der Sturm. Nur ein grünes Notlicht glimmt, und irgendwo piept eine Notstromanlage.",
+    "sprechtext": "Kaum fällt die Tür hinter dir ins Schloss, flackert das Licht und erlischt. Stromausfall. Der Sturm. Nur ein grünes Notlicht glimmt, und irgendwo piept eine Notstromanlage.",
+    "regie": []
+  },
+  {
+    "id": "R4_GOAL",
+    "sprecher": "ERZ",
+    "untertitel": "Finde heraus, wer um 22:12 im Haus war.",
+    "sprechtext": "Finde heraus, wer um zweiundzwanzig Uhr zwölf im Haus war.",
+    "regie": []
+  },
+  {
+    "id": "R4_BERND_PHONE",
+    "sprecher": "BER",
+    "untertitel": "Hallo? Hier Kowalski, oben aus der Loge. Bei mir ist auch alles dunkel. Die Zentrale hat eine Notstromanlage, aber die schafft nicht alles. Wenn Sie was ausdrucken wollen, brauchen Sie den Drucker. Und für die Kartenabfrage das Lesegerät. Gucken Sie mal auf die Aufkleber, da steht drauf, was nicht ausgehen darf.",
+    "sprechtext": "Hallo? Hier Kowalski, oben aus der Loge. Bei mir ist auch alles dunkel. Die Zentrale hat eine Notstromanlage, aber die schafft nicht alles. Wenn Sie was ausdrucken wollen, brauchen Sie den Drucker. Und für die Kartenabfrage das Lesegerät. Gucken Sie mal auf die Aufkleber, da steht drauf, was nicht ausgehen darf.",
+    "regie": []
+  },
+  {
+    "id": "R4_LOOK_USV",
+    "sprecher": "ERZ",
+    "untertitel": "Die Notstromanlage. Ein Aufkleber: „Notbetrieb maximal 10 Ampere. Für den Protokollabruf erforderlich: Server, Admin-PC.“",
+    "sprechtext": "Die Notstromanlage. Ein Aufkleber: Notbetrieb maximal zehn Ampere. Für den Protokollabruf erforderlich: Server, Admin-PC.",
+    "regie": []
+  },
+  {
+    "id": "R4_LOOK_SERVER",
+    "sprecher": "ERZ",
+    "untertitel": "Der Serverschrank. Ein gelber Aufkleber: „Betrieb nur mit Serverlüftung, Kreis 3!“",
+    "sprechtext": "Der Serverschrank. Ein gelber Aufkleber: Betrieb nur mit Serverlüftung, Kreis drei!",
+    "regie": []
+  },
+  {
+    "id": "R4_LOOK_NOTLICHT",
+    "sprecher": "ERZ",
+    "untertitel": "Das grüne Notlicht über der Tür. Ein Schild: „Notbeleuchtung darf nicht abgeschaltet werden!“",
+    "sprechtext": "Das grüne Notlicht über der Tür. Ein Schild: Notbeleuchtung darf nicht abgeschaltet werden!",
+    "regie": []
+  },
+  {
+    "id": "R4_LOOK_SICHERUNG",
+    "sprecher": "ERZ",
+    "untertitel": "Das Sicherungsfeld der Notstromanlage. Zehn Schalter, jeder mit einer Ampere-Angabe. Die Anzeige steht auf null von zehn Ampere.",
+    "sprechtext": "Das Sicherungsfeld der Notstromanlage. Zehn Schalter, jeder mit einer Ampere-Angabe. Die Anzeige steht auf null von zehn Ampere.",
+    "regie": []
+  },
+  {
+    "id": "R4_LOOK_MONITORE",
+    "sprecher": "ERZ",
+    "untertitel": "Die Monitorwand. Im Normalbetrieb zeigt sie jede Kamera im Haus. Die Aufnahmen selbst liegen auf dem Server.",
+    "sprechtext": "Die Monitorwand. Im Normalbetrieb zeigt sie jede Kamera im Haus. Die Aufnahmen selbst liegen auf dem Server.",
+    "regie": []
+  },
+  {
+    "id": "R4_LOOK_PC",
+    "sprecher": "ERZ",
+    "untertitel": "Der Admin-PC. Er zeigt vier Protokolle: Zutritt, Alarme, Wächter und WLAN.",
+    "sprechtext": "Der Admin-PC. Er zeigt vier Protokolle: Zutritt, Alarme, Wächter und Weh-Lan.",
+    "regie": []
+  },
+  {
+    "id": "R4_LOOK_LESER",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Lesegerät für Ausweis- und Gästekarten.",
+    "sprechtext": "Ein Lesegerät für Ausweis- und Gästekarten.",
+    "regie": []
+  },
+  {
+    "id": "R4_LOOK_NOPOWER",
+    "sprecher": "ERZ",
+    "untertitel": "Ohne Strom tut sich hier gar nichts.",
+    "sprechtext": "Ohne Strom tut sich hier gar nichts.",
+    "regie": []
+  },
+  {
+    "id": "R4_OPT_WACHBUCH",
+    "sprecher": "ERZ",
+    "untertitel": "Eine Kopie aus Bernds Wachbuch: „Montag 23:10, Notausgang Ost, Alarm. Sturm, Tür zu. Mittwoch 02:40, dito.“",
+    "sprechtext": "Eine Kopie aus Bernds Wachbuch: Montag dreiundzwanzig Uhr zehn, Notausgang Ost, Alarm. Sturm, Tür zu. Mittwoch zwei Uhr vierzig, dito.",
+    "regie": []
+  },
+  {
+    "id": "R4_OPT_WACHBUCH_HAN",
+    "sprecher": "HAN",
+    "untertitel": "Bernd hat also nicht geflunkert. Die Tür spinnt wirklich.",
+    "sprechtext": "Bernd hat also nicht geflunkert. Die Tür spinnt wirklich.",
+    "regie": []
+  },
+  {
+    "id": "R4_P1_OVERLOAD",
+    "sprecher": "ERZ",
+    "untertitel": "Ein schriller Ton: Überlast! Die Notstromanlage schaltet ab. Zurücksetzen und neu verteilen.",
+    "sprechtext": "Ein schriller Ton: Überlast! Die Notstromanlage schaltet ab. Zurücksetzen und neu verteilen.",
+    "regie": []
+  },
+  {
+    "id": "R4_P1_HOT",
+    "sprecher": "ERZ",
+    "untertitel": "Der Server meldet: „Temperatur kritisch, Notabschaltung.“ Er braucht seine Lüftung.",
+    "sprechtext": "Der Server meldet: Temperatur kritisch, Notabschaltung. Er braucht seine Lüftung.",
+    "regie": []
+  },
+  {
+    "id": "R4_P1_NOLIGHT",
+    "sprecher": "ERZ",
+    "untertitel": "Das Notlicht geht aus, und ein Warnton heult los. Das Schild war eindeutig: Die Notbeleuchtung muss an bleiben.",
+    "sprechtext": "Das Notlicht geht aus, und ein Warnton heult los. Das Schild war eindeutig: Die Notbeleuchtung muss an bleiben.",
+    "regie": []
+  },
+  {
+    "id": "R4_P1_MISSING",
+    "sprecher": "ERZ",
+    "untertitel": "Der Strom reicht, aber etwas Wichtiges läuft noch nicht. Lies die Aufkleber noch einmal.",
+    "sprechtext": "Der Strom reicht, aber etwas Wichtiges läuft noch nicht. Lies die Aufkleber noch einmal.",
+    "regie": []
+  },
+  {
+    "id": "R4_P1_SOLVED",
+    "sprecher": "ERZ",
+    "untertitel": "Genau zehn Ampere. Der Server fährt hoch, der Admin-PC leuchtet auf, der Drucker rattert sich warm.",
+    "sprechtext": "Genau zehn Ampere. Der Server fährt hoch, der Admin-PC leuchtet auf, der Drucker rattert sich warm.",
+    "regie": []
+  },
+  {
+    "id": "R4_P2_SOLVED_01",
+    "sprecher": "ERZ",
+    "untertitel": "Das Lesegerät piept. „G-07. Ausgegeben um 17:52 an Dr. Miriam Sander. Drehkreuz Eingang: 17:52. Drehkreuz Ausgang: keiner. Rückgabe: keine.“",
+    "sprechtext": "Das Lesegerät piept. Geh null sieben. Ausgegeben um siebzehn Uhr zweiundfünfzig an Doktor Miriam Sander. Drehkreuz Eingang: siebzehn Uhr zweiundfünfzig. Drehkreuz Ausgang: keiner. Rückgabe: keine.",
+    "regie": []
+  },
+  {
+    "id": "R4_P2_SOLVED_02",
+    "sprecher": "HAN",
+    "untertitel": "Moment. Sander sagt, sie hätte sich um 20:55 ausgetragen. Auf der Papierliste, ja. Aber durchs Drehkreuz ist sie nie gegangen. Und ihre Karte lag im Büro des Toten.",
+    "sprechtext": "Moment. Sander sagt, sie hätte sich um zwanzig Uhr fünfundfünfzig ausgetragen. Auf der Papierliste, ja. Aber durchs Drehkreuz ist sie nie gegangen. Und ihre Karte lag im Büro des Toten.",
+    "regie": []
+  },
+  {
+    "id": "R4_P3_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Ordne die Handys im WLAN-Protokoll den Personen zu.",
+    "sprechtext": "Ordne die Handys im Weh-Lan-Protokoll den Personen zu.",
+    "regie": []
+  },
+  {
+    "id": "R4_P3_B_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Welches Gerät hat das Haus zur selben Zeit verlassen wie „iPhone von Miriam“?",
+    "sprechtext": "Welches Gerät hat das Haus zur selben Zeit verlassen wie iPhone von Miriam?",
+    "regie": []
+  },
+  {
+    "id": "R4_P3_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Vergleiche die Uhrzeiten mit dem Zutrittsprotokoll.",
+    "sprechtext": "Vergleiche die Uhrzeiten mit dem Zutrittsprotokoll.",
+    "regie": []
+  },
+  {
+    "id": "R4_P3_SOLVED",
+    "sprecher": "HAN",
+    "untertitel": "Sanders Handy war bis 22:21 im WLAN des Hauses. Ab Viertel nach neun im Hotel? Von wegen. Und Konrads Handy ist in derselben Minute verschwunden. Sie hat es mitgenommen.",
+    "sprechtext": "Sanders Handy war bis zweiundzwanzig Uhr einundzwanzig im Weh-Lan des Hauses. Ab Viertel nach neun im Hotel? Von wegen. Und Konrads Handy ist in derselben Minute verschwunden. Sie hat es mitgenommen.",
+    "regie": []
+  },
+  {
+    "id": "R4_P4_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Die Zeitleiste. Wo war jede Person um 22:12? Und wer war um 21:22 an der Werkstatt und um 22:19 am Notausgang?",
+    "sprechtext": "Die Zeitleiste. Wo war jede Person um zweiundzwanzig Uhr zwölf? Und wer war um einundzwanzig Uhr zweiundzwanzig an der Werkstatt und um zweiundzwanzig Uhr neunzehn am Notausgang?",
+    "regie": []
+  },
+  {
+    "id": "R4_P4_WRONG",
+    "sprecher": "ERZ",
+    "untertitel": "Mindestens eine Angabe lässt sich mit den Protokollen nicht belegen.",
+    "sprechtext": "Mindestens eine Angabe lässt sich mit den Protokollen nicht belegen.",
+    "regie": []
+  },
+  {
+    "id": "R4_P4_SOLVED_01",
+    "sprecher": "ERZ",
+    "untertitel": "Alle Alibis halten. Bis auf eines.",
+    "sprechtext": "Alle Alibis halten. Bis auf eines.",
+    "regie": []
+  },
+  {
+    "id": "R4_P4_SOLVED_02",
+    "sprecher": "HAN",
+    "untertitel": "Wolff ist um 21:05 aus der Garage gefahren. Jonas stand von 21:40 bis 22:35 draußen. Elif war seit halb acht weg. Bernd hat um 22:12 im Keller seinen Kontrollpunkt gescannt. Nur eine Person war die ganze Zeit im Haus, ohne Alibi: Miriam Sander. Sie hat sich versteckt, um 21:22 versucht, in die Werkstatt zu kommen, um 22:12 Konrad erschlagen und um 22:19 den Notausgang genommen.",
+    "sprechtext": "Wolff ist um einundzwanzig Uhr fünf aus der Garage gefahren. Jonas stand von einundzwanzig Uhr vierzig bis zweiundzwanzig Uhr fünfunddreißig draußen. Elif war seit halb acht weg. Bernd hat um zweiundzwanzig Uhr zwölf im Keller seinen Kontrollpunkt gescannt. Nur eine Person war die ganze Zeit im Haus, ohne Alibi: Miriam Sander. Sie hat sich versteckt, um einundzwanzig Uhr zweiundzwanzig versucht, in die Werkstatt zu kommen, um zweiundzwanzig Uhr zwölf Konrad erschlagen und um zweiundzwanzig Uhr neunzehn den Notausgang genommen.",
+    "regie": []
+  },
+  {
+    "id": "R4_PRINT",
+    "sprecher": "ERZ",
+    "untertitel": "Der Drucker spuckt das Zutrittsprotokoll und das WLAN-Protokoll aus.",
+    "sprechtext": "Der Drucker spuckt das Zutrittsprotokoll und das Weh-Lan-Protokoll aus.",
+    "regie": []
+  },
+  {
+    "id": "R4_DOOR_LOOK",
+    "sprecher": "ERZ",
+    "untertitel": "Oben im Foyer: die Tür zum Auktionssaal, mit zwei schweren Drehscheiben. Stunden. Minuten.",
+    "sprechtext": "Oben im Foyer: die Tür zum Auktionssaal, mit zwei schweren Drehscheiben. Stunden. Minuten.",
+    "regie": []
+  },
+  {
+    "id": "R4_DOOR_OPEN",
+    "sprecher": "ERZ",
+    "untertitel": "Die Riegel fahren zurück. Der Auktionssaal ist offen.",
+    "sprechtext": "Die Riegel fahren zurück. Der Auktionssaal ist offen.",
+    "regie": []
+  },
+  {
+    "id": "R4_OUTRO_01",
+    "sprecher": "HAN",
+    "untertitel": "Ich hab die Staatsanwältin geweckt. Sie will alles sehen, schwarz auf weiß. Bau deine Beweise im Saal auf. Um halb zehn hol ich alle zusammen: Wolff, Jonas, Elif, Bernd. Und Sander. Wolff hat sie ja selbst gebeten, das Bild heute vorzustellen.",
+    "sprechtext": "Ich hab die Staatsanwältin geweckt. Sie will alles sehen, schwarz auf weiß. Bau deine Beweise im Saal auf. Um halb zehn hol ich alle zusammen: Wolff, Jonas, Elif, Bernd. Und Sander. Wolff hat sie ja selbst gebeten, das Bild heute vorzustellen.",
+    "regie": []
+  },
+  {
+    "id": "R4_OUTRO_02",
+    "sprecher": "HAN",
+    "untertitel": "Noch was: Die Pressestelle hat nur „Todesfall im Auktionshaus“ rausgegeben. Keine Details. Wie er gestorben ist und wo er lag, wissen nur wir. Und wer dabei war.",
+    "sprechtext": "Noch was: Die Pressestelle hat nur Todesfall im Auktionshaus rausgegeben. Keine Details. Wie er gestorben ist und wo er lag, wissen nur wir. Und wer dabei war.",
+    "regie": []
+  },
+  {
+    "id": "R5_INTRO_01",
+    "sprecher": "ERZ",
+    "untertitel": "05:30 Uhr. Der Auktionssaal. Reihen leerer Stühle, das Pult mit dem Hammer und an der Stirnwand, hinter Panzerglas, die „Nachtfähre“: ein dunkles Boot auf schwarzem Wasser, ein einzelnes Licht am Bug. Vier Millionen Euro für eine Lüge.",
+    "sprechtext": "fünf Uhr dreißig. Der Auktionssaal. Reihen leerer Stühle, das Pult mit dem Hammer und an der Stirnwand, hinter Panzerglas, die Nachtfähre: ein dunkles Boot auf schwarzem Wasser, ein einzelnes Licht am Bug. Vier Millionen Euro für eine Lüge.",
+    "regie": []
+  },
+  {
+    "id": "R5_GOAL",
+    "sprecher": "ERZ",
+    "untertitel": "Überführe die Täterin, bevor der Hammer fällt.",
+    "sprechtext": "Überführe die Täterin, bevor der Hammer fällt.",
+    "regie": []
+  },
+  {
+    "id": "R5_LOOK_BILD",
+    "sprecher": "ERZ",
+    "untertitel": "Die „Nachtfähre“. Von Nahem sieht man das feine, viel zu gleichmäßige Netz der Risse.",
+    "sprechtext": "Die Nachtfähre. Von Nahem sieht man das feine, viel zu gleichmäßige Netz der Risse.",
+    "regie": []
+  },
+  {
+    "id": "R5_LOOK_PULT",
+    "sprecher": "ERZ",
+    "untertitel": "Konrads Auktionspult. Der Hammer liegt bereit, als würde er gleich wieder hereinkommen.",
+    "sprechtext": "Konrads Auktionspult. Der Hammer liegt bereit, als würde er gleich wieder hereinkommen.",
+    "regie": []
+  },
+  {
+    "id": "R5_WAND_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Die Beweiswand. Lege dich fest: Wer, warum, womit und wann?",
+    "sprechtext": "Die Beweiswand. Lege dich fest: Wer, warum, womit und wann?",
+    "regie": []
+  },
+  {
+    "id": "R5_W_WOLFF",
+    "sprecher": "HAN",
+    "untertitel": "Wolff? Der ist um 21:05 mit dem Auto aus der Garage gefahren und nicht zurückgekommen. Steht im Zutrittsprotokoll.",
+    "sprechtext": "Wolff? Der ist um einundzwanzig Uhr fünf mit dem Auto aus der Garage gefahren und nicht zurückgekommen. Steht im Zutrittsprotokoll.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_JONAS",
+    "sprecher": "HAN",
+    "untertitel": "Jonas war von 21:40 bis 22:35 draußen, Kamera und Drehkreuz belegen das. Um 22:12 war er nicht im Haus.",
+    "sprechtext": "Jonas war von einundzwanzig Uhr vierzig bis zweiundzwanzig Uhr fünfunddreißig draußen, Kamera und Drehkreuz belegen das. Um zweiundzwanzig Uhr zwölf war er nicht im Haus.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_ELIF",
+    "sprecher": "HAN",
+    "untertitel": "Elif hat das Haus um 19:30 verlassen. Und sie hat die Fälschung aufgedeckt, nicht begangen.",
+    "sprechtext": "Elif hat das Haus um neunzehn Uhr dreißig verlassen. Und sie hat die Fälschung aufgedeckt, nicht begangen.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_BERND",
+    "sprecher": "HAN",
+    "untertitel": "Bernd hat um 22:12 im Untergeschoss seinen Kontrollpunkt gescannt. Zwei Etagen unter dem Büro.",
+    "sprechtext": "Bernd hat um zweiundzwanzig Uhr zwölf im Untergeschoss seinen Kontrollpunkt gescannt. Zwei Etagen unter dem Büro.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_MOTIV",
+    "sprecher": "HAN",
+    "untertitel": "Das Motiv passt nicht zu dem, was wir im Archiv gefunden haben. Denk an Lund Kunst ApS.",
+    "sprechtext": "Das Motiv passt nicht zu dem, was wir im Archiv gefunden haben. Denk an Lund Kunst Ah-Peh-Ess.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_WAFFE",
+    "sprecher": "HAN",
+    "untertitel": "Schau noch mal in den Kurzbefund: sechzig Grad, sechs Zentimeter.",
+    "sprechtext": "Schau noch mal in den Kurzbefund: sechzig Grad, sechs Zentimeter.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_ZEIT",
+    "sprecher": "HAN",
+    "untertitel": "Die Smartwatch hat uns die Uhrzeit verraten, und die stimmt aufs Minütchen.",
+    "sprechtext": "Die Smartwatch hat uns die Uhrzeit verraten, und die stimmt aufs Minütchen.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_MISSING_R1",
+    "sprecher": "HAN",
+    "untertitel": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in Konrads Büro.",
+    "sprechtext": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in Konrads Büro.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_MISSING_R2",
+    "sprecher": "HAN",
+    "untertitel": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in der Werkstatt.",
+    "sprechtext": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in der Werkstatt.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_MISSING_R3",
+    "sprecher": "HAN",
+    "untertitel": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal im Archiv.",
+    "sprechtext": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal im Archiv.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_MISSING_R4",
+    "sprecher": "HAN",
+    "untertitel": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in der Sicherheitszentrale.",
+    "sprechtext": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in der Sicherheitszentrale.",
+    "regie": []
+  },
+  {
+    "id": "R5_W_SOLVED",
+    "sprecher": "HAN",
+    "untertitel": "Sander. Vertuschung. Das Prisma. 22:12. Seh ich genauso. Mach dich frisch und trink 'nen Kaffee. Um halb zehn wird's ernst.",
+    "sprechtext": "Sander. Vertuschung. Das Prisma. zweiundzwanzig Uhr zwölf. Seh ich genauso. Mach dich frisch und trink 'nen Kaffee. Um halb zehn wird's ernst.",
+    "regie": []
+  },
+  {
+    "id": "R5_C_INTRO",
+    "sprecher": "ERZ",
+    "untertitel": "09:30 Uhr. Durch die hohen Fenster fällt fahles Morgenlicht, der Sturm hat sich gelegt. Im Saal: Viktor Wolff, grau im Gesicht. Jonas, die Hände in den Taschen. Elif Demir mit verweinten Augen. Bernd an der Tür. Und Dr. Miriam Sander im perfekt sitzenden Kostüm, neben der „Nachtfähre“.",
+    "sprechtext": "neun Uhr dreißig. Durch die hohen Fenster fällt fahles Morgenlicht, der Sturm hat sich gelegt. Im Saal: Viktor Wolff, grau im Gesicht. Jonas, die Hände in den Taschen. Elif Demir mit verweinten Augen. Bernd an der Tür. Und Doktor Miriam Sander im perfekt sitzenden Kostüm, neben der Nachtfähre.",
+    "regie": []
+  },
+  {
+    "id": "R5_C_HAN_01",
+    "sprecher": "HAN",
+    "untertitel": "Danke, dass Sie alle gekommen sind. Die Auktion um elf findet nicht statt.",
+    "sprechtext": "Danke, dass Sie alle gekommen sind. Die Auktion um elf findet nicht statt.",
+    "regie": []
+  },
+  {
+    "id": "R5_C_WOL",
+    "sprecher": "WOL",
+    "untertitel": "Was? Das können Sie nicht …",
+    "sprechtext": "Was? Das können Sie nicht …",
+    "regie": []
+  },
+  {
+    "id": "R5_C_HAN_02",
+    "sprecher": "HAN",
+    "untertitel": "Doch. Konrad Albers ist nicht von der Leiter gefallen. Er wurde ermordet. Und hier ist jemand, der Ihnen erklären kann, von wem.",
+    "sprechtext": "Doch. Konrad Albers ist nicht von der Leiter gefallen. Er wurde ermordet. Und hier ist jemand, der Ihnen erklären kann, von wem.",
+    "regie": []
+  },
+  {
+    "id": "R5_C_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Widerlege jede Behauptung mit dem passenden Beweis.",
+    "sprechtext": "Widerlege jede Behauptung mit dem passenden Beweis.",
+    "regie": []
+  },
+  {
+    "id": "R5_C1",
+    "sprecher": "SAN",
+    "untertitel": "Ermordet? Das ist absurd. Und was hat das mit mir zu tun? Ich bin Gutachterin. Die „Nachtfähre“ ist echt, und mein Gutachten ist unangreifbar.",
+    "sprechtext": "Ermordet? Das ist absurd. Und was hat das mit mir zu tun? Ich bin Gutachterin. Die Nachtfähre ist echt, und mein Gutachten ist unangreifbar.",
+    "regie": []
+  },
+  {
+    "id": "R5_C1_OK",
+    "sprecher": "SAN",
+    "untertitel": "Titanweiß? Das … das kann eine spätere Restaurierung sein. Oder … Gut. Dann wurde ich eben getäuscht. Wie alle anderen auch.",
+    "sprechtext": "Titanweiß? Das … das kann eine spätere Restaurierung sein. Oder … Gut. Dann wurde ich eben getäuscht. Wie alle anderen auch.",
+    "regie": [
+      "stockt"
+    ]
+  },
+  {
+    "id": "R5_C2",
+    "sprecher": "SAN",
+    "untertitel": "Glauben Sie mir, ich bin genauso entsetzt wie Sie. Diese Lund Kunst ApS: Ich kenne diese Leute überhaupt nicht.",
+    "sprechtext": "Glauben Sie mir, ich bin genauso entsetzt wie Sie. Diese Lund Kunst Ah-Peh-Ess: Ich kenne diese Leute überhaupt nicht.",
+    "regie": []
+  },
+  {
+    "id": "R5_C2_OK_01",
+    "sprecher": "SAN",
+    "untertitel": "Henrik hat damit nichts zu tun. Lassen Sie ihn aus dem Spiel!",
+    "sprechtext": "Henrik hat damit nichts zu tun. Lassen Sie ihn aus dem Spiel!",
+    "regie": [
+      "scharf"
+    ]
+  },
+  {
+    "id": "R5_C2_OK_02",
+    "sprecher": "HAN",
+    "untertitel": "Die dänischen Kollegen stehen gerade vor seinem Atelier.",
+    "sprechtext": "Die dänischen Kollegen stehen gerade vor seinem Atelier.",
+    "regie": []
+  },
+  {
+    "id": "R5_C3",
+    "sprecher": "SAN",
+    "untertitel": "Selbst wenn ich bei den Bildern Fehler gemacht habe: Mit Konrads Tod habe ich nichts zu tun. Ich bin um 20:55 gegangen. Das steht auf der Gästeliste, mit meiner Unterschrift.",
+    "sprechtext": "Selbst wenn ich bei den Bildern Fehler gemacht habe: Mit Konrads Tod habe ich nichts zu tun. Ich bin um zwanzig Uhr fünfundfünfzig gegangen. Das steht auf der Gästeliste, mit meiner Unterschrift.",
+    "regie": []
+  },
+  {
+    "id": "R5_C3_OK",
+    "sprecher": "SAN",
+    "untertitel": "Dann hat das Drehkreuz eben nicht funktioniert. Oder ich habe vergessen, die Karte abzugeben.",
+    "sprechtext": "Dann hat das Drehkreuz eben nicht funktioniert. Oder ich habe vergessen, die Karte abzugeben.",
+    "regie": []
+  },
+  {
+    "id": "R5_C4",
+    "sprecher": "SAN",
+    "untertitel": "Um Viertel nach neun war ich im Hotel. Fragen Sie an der Rezeption.",
+    "sprechtext": "Um Viertel nach neun war ich im Hotel. Fragen Sie an der Rezeption.",
+    "regie": []
+  },
+  {
+    "id": "R5_C4_OK_01",
+    "sprecher": "SAN",
+    "untertitel": "Mein Handy …",
+    "sprechtext": "Mein Handy …",
+    "regie": [
+      "bricht ab"
+    ]
+  },
+  {
+    "id": "R5_C4_OK_02",
+    "sprecher": "HAN",
+    "untertitel": "… war bis 22:21 in diesem Haus eingeloggt. Genau wie das von Konrad Albers, das übrigens seitdem verschwunden ist.",
+    "sprechtext": "… war bis zweiundzwanzig Uhr einundzwanzig in diesem Haus eingeloggt. Genau wie das von Konrad Albers, das übrigens seitdem verschwunden ist.",
+    "regie": []
+  },
+  {
+    "id": "R5_C5",
+    "sprecher": "SAN",
+    "untertitel": "Na schön. Ich war vielleicht noch eine Weile im Haus. Ich habe Unterlagen durchgesehen. Aber in Konrads Büro war ich nicht. Nach dem Empfang habe ich ihn nicht mehr gesehen.",
+    "sprechtext": "Na schön. Ich war vielleicht noch eine Weile im Haus. Ich habe Unterlagen durchgesehen. Aber in Konrads Büro war ich nicht. Nach dem Empfang habe ich ihn nicht mehr gesehen.",
+    "regie": []
+  },
+  {
+    "id": "R5_C5_OK_01",
+    "sprecher": "ERZ",
+    "untertitel": "Du legst die Gästekarte G-07 auf den Tisch, mit dem abgerissenen Schlüsselband.",
+    "sprechtext": "Du legst die Gästekarte Geh null sieben auf den Tisch, mit dem abgerissenen Schlüsselband.",
+    "regie": []
+  },
+  {
+    "id": "R5_C5_OK_02",
+    "sprecher": "SAN",
+    "untertitel": "Die … die kann sonst wo gelegen haben.",
+    "sprechtext": "Die … die kann sonst wo gelegen haben.",
+    "regie": []
+  },
+  {
+    "id": "R5_C5_OK_03",
+    "sprecher": "HAN",
+    "untertitel": "Unter seiner Heizung. Drei Meter von der Stelle, an der er lag.",
+    "sprechtext": "Unter seiner Heizung. Drei Meter von der Stelle, an der er lag.",
+    "regie": []
+  },
+  {
+    "id": "R5_C6",
+    "sprecher": "SAN",
+    "untertitel": "Hören Sie auf! Konrad war siebenundsechzig! Er hätte nie allein auf diese alte Bibliotheksleiter steigen dürfen. Es war ein Unfall. Ein schrecklicher, sinnloser Unfall!",
+    "sprechtext": "Hören Sie auf! Konrad war siebenundsechzig! Er hätte nie allein auf diese alte Bibliotheksleiter steigen dürfen. Es war ein Unfall. Ein schrecklicher, sinnloser Unfall!",
+    "regie": [
+      "laut, verzweifelt"
+    ]
+  },
+  {
+    "id": "R5_C6_TASK",
+    "sprecher": "ERZ",
+    "untertitel": "Etwas an diesem Satz stimmt nicht. Markiere es.",
+    "sprechtext": "Etwas an diesem Satz stimmt nicht. Markiere es.",
+    "regie": []
+  },
+  {
+    "id": "R5_C6_WRONG_WORD",
+    "sprecher": "ERZ",
+    "untertitel": "Nein, das ist es nicht. Was kann sie eigentlich gar nicht wissen?",
+    "sprechtext": "Nein, das ist es nicht. Was kann sie eigentlich gar nicht wissen?",
+    "regie": []
+  },
+  {
+    "id": "R5_C6_OK_01",
+    "sprecher": "HAN",
+    "untertitel": "Bibliotheksleiter. Interessant. Frau Dr. Sander, woher wissen Sie, dass eine Leiter im Spiel war? Wir haben nur „Todesfall“ gemeldet. Herr Wolff, Herr Albers, haben Sie es ihr erzählt?",
+    "sprechtext": "Bibliotheksleiter. Interessant. Frau Doktor Sander, woher wissen Sie, dass eine Leiter im Spiel war? Wir haben nur Todesfall gemeldet. Herr Wolff, Herr Albers, haben Sie es ihr erzählt?",
+    "regie": []
+  },
+  {
+    "id": "R5_C6_OK_02",
+    "sprecher": "WOL",
+    "untertitel": "Nein. Ich … nein.",
+    "sprechtext": "Nein. Ich … nein.",
+    "regie": []
+  },
+  {
+    "id": "R5_C6_OK_03",
+    "sprecher": "JON",
+    "untertitel": "Ich habe mit niemandem gesprochen.",
+    "sprechtext": "Ich habe mit niemandem gesprochen.",
+    "regie": []
+  },
+  {
+    "id": "R5_C6_OK_04",
+    "sprecher": "BER",
+    "untertitel": "Ich auch nicht. Mit keiner Menschenseele.",
+    "sprechtext": "Ich auch nicht. Mit keiner Menschenseele.",
+    "regie": []
+  },
+  {
+    "id": "R5_C_WRONG_01",
+    "sprecher": "SAN",
+    "untertitel": "Ist das alles? Damit wollen Sie mir einen Mord anhängen?",
+    "sprechtext": "Ist das alles? Damit wollen Sie mir einen Mord anhängen?",
+    "regie": []
+  },
+  {
+    "id": "R5_C_WRONG_02",
+    "sprecher": "SAN",
+    "untertitel": "Das beweist überhaupt nichts.",
+    "sprechtext": "Das beweist überhaupt nichts.",
+    "regie": []
+  },
+  {
+    "id": "R5_C_WRONG_03",
+    "sprecher": "SAN",
+    "untertitel": "Sie greifen nach Strohhalmen.",
+    "sprechtext": "Sie greifen nach Strohhalmen.",
+    "regie": [
+      "kühl"
+    ]
+  },
+  {
+    "id": "R5_GEST_01",
+    "sprecher": "ERZ",
+    "untertitel": "Es wird sehr still im Saal. Miriam Sander starrt auf die „Nachtfähre“. Als sie spricht, ist ihre Stimme kaum zu hören.",
+    "sprechtext": "Es wird sehr still im Saal. Miriam Sander starrt auf die Nachtfähre. Als sie spricht, ist ihre Stimme kaum zu hören.",
+    "regie": []
+  },
+  {
+    "id": "R5_GEST_02",
+    "sprecher": "SAN",
+    "untertitel": "Er hat mir alles beigebracht. Wie man ein Bild ansieht. Wie man es liest. Und dann stand er da und sagte: „Morgen früh gehe ich zur Polizei.“ Einfach so. Nach allem.",
+    "sprechtext": "Er hat mir alles beigebracht. Wie man ein Bild ansieht. Wie man es liest. Und dann stand er da und sagte: Morgen früh gehe ich zur Polizei. Einfach so. Nach allem.",
+    "regie": []
+  },
+  {
+    "id": "R5_GEST_03",
+    "sprecher": "SAN",
+    "untertitel": "Ich wollte nur den Bericht. Ich habe mich versteckt und es an der Werkstatt versucht, aber sie war zu. Also bin ich zu ihm. Ich habe ihn angefleht. Ich habe ihm Geld angeboten. Er hat mich nur angesehen. So … enttäuscht.",
+    "sprechtext": "Ich wollte nur den Bericht. Ich habe mich versteckt und es an der Werkstatt versucht, aber sie war zu. Also bin ich zu ihm. Ich habe ihn angefleht. Ich habe ihm Geld angeboten. Er hat mich nur angesehen. So … enttäuscht.",
+    "regie": []
+  },
+  {
+    "id": "R5_GEST_04",
+    "sprecher": "SAN",
+    "untertitel": "Ich wollte das nicht. Das Prisma stand da, und dann … dann lag er auf dem Boden. Ich habe die Leiter hingeschoben. Ich habe sein Handy genommen und bin durch den Notausgang raus. Ich weiß nicht einmal mehr, wie ich ins Hotel gekommen bin.",
+    "sprechtext": "Ich wollte das nicht. Das Prisma stand da, und dann … dann lag er auf dem Boden. Ich habe die Leiter hingeschoben. Ich habe sein Handy genommen und bin durch den Notausgang raus. Ich weiß nicht einmal mehr, wie ich ins Hotel gekommen bin.",
+    "regie": []
+  },
+  {
+    "id": "R5_GEST_05",
+    "sprecher": "HAN",
+    "untertitel": "Miriam Sander, ich nehme Sie fest wegen des dringenden Verdachts des Mordes an Konrad Albers und des gewerbsmäßigen Betrugs. Sie müssen nichts sagen und können jederzeit einen Anwalt hinzuziehen.",
+    "sprechtext": "Miriam Sander, ich nehme Sie fest wegen des dringenden Verdachts des Mordes an Konrad Albers und des gewerbsmäßigen Betrugs. Sie müssen nichts sagen und können jederzeit einen Anwalt hinzuziehen.",
+    "regie": []
+  },
+  {
+    "id": "EPI_01",
+    "sprecher": "HAN",
+    "untertitel": "Weißt du, was wir in ihrer Handtasche gefunden haben? Konrads Handy. Gesperrt. Sie hat es weder entsperren können noch weggeworfen.",
+    "sprechtext": "Weißt du, was wir in ihrer Handtasche gefunden haben? Konrads Handy. Gesperrt. Sie hat es weder entsperren können noch weggeworfen.",
+    "regie": []
+  },
+  {
+    "id": "EPI_02",
+    "sprecher": "HAN",
+    "untertitel": "Und das Hotel hat sich gemeldet. Ihre Zimmerkarte wurde um 22:47 benutzt. Nicht um Viertel nach neun.",
+    "sprechtext": "Und das Hotel hat sich gemeldet. Ihre Zimmerkarte wurde um zweiundzwanzig Uhr siebenundvierzig benutzt. Nicht um Viertel nach neun.",
+    "regie": []
+  },
+  {
+    "id": "EPI_03",
+    "sprecher": "ERZ",
+    "untertitel": "Am Nachmittag durchsucht die dänische Polizei ein Atelier in Kopenhagen. Sie findet zwei halbfertige „Kerbers“, Leinwände mit moderner Grundierung und einen Trockenofen. Henrik Lund wird noch am selben Abend festgenommen.",
+    "sprechtext": "Am Nachmittag durchsucht die dänische Polizei ein Atelier in Kopenhagen. Sie findet zwei halbfertige Kerbers, Leinwände mit moderner Grundierung und einen Trockenofen. Henrik Lund wird noch am selben Abend festgenommen.",
+    "regie": []
+  },
+  {
+    "id": "EPI_04",
+    "sprecher": "ERZ",
+    "untertitel": "Die „Nachtfähre“ wird beschlagnahmt. Die Käufer von „Hafenkräne“ und „Bildnis M.“ bekommen Post von der Staatsanwaltschaft.",
+    "sprechtext": "Die Nachtfähre wird beschlagnahmt. Die Käufer von Hafenkräne und Bildnis Emm bekommen Post von der Staatsanwaltschaft.",
+    "regie": []
+  },
+  {
+    "id": "EPI_05",
+    "sprecher": "ERZ",
+    "untertitel": "Viktor Wolff meldet im Januar Insolvenz an. Doch Jonas Albers lehnt das Angebot der Investoren ab und steckt sein eigenes Geld in das Haus seines Vaters.",
+    "sprechtext": "Viktor Wolff meldet im Januar Insolvenz an. Doch Jonas Albers lehnt das Angebot der Investoren ab und steckt sein eigenes Geld in das Haus seines Vaters.",
+    "regie": []
+  },
+  {
+    "id": "EPI_06",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Jahr später leitet Elif Demir die neue Prüfstelle für Provenienzforschung bei Albers & Wolff. Kein Bild verlässt das Haus mehr ohne ihre Unterschrift.",
+    "sprechtext": "Ein Jahr später leitet Elif Demir die neue Prüfstelle für Provenienzforschung bei Albers und Wolff. Kein Bild verlässt das Haus mehr ohne ihre Unterschrift.",
+    "regie": []
+  },
+  {
+    "id": "EPI_07",
+    "sprecher": "ERZ",
+    "untertitel": "Auf Konrads Schreibtisch liegt jetzt sein alter Auktionshammer. Jonas hat ihn dort hingelegt, wo früher das gläserne Prisma stand. Der letzte Zuschlag ging nicht an eine Fälschung. Er ging an die Wahrheit.",
+    "sprechtext": "Auf Konrads Schreibtisch liegt jetzt sein alter Auktionshammer. Jonas hat ihn dort hingelegt, wo früher das gläserne Prisma stand. Der letzte Zuschlag ging nicht an eine Fälschung. Er ging an die Wahrheit.",
+    "regie": []
+  },
+  {
+    "id": "EPI_08",
+    "sprecher": "HAN",
+    "untertitel": "Gute Arbeit. Wirklich. Komm, ich lad dich auf ein Franzbrötchen ein.",
+    "sprechtext": "Gute Arbeit. Wirklich. Komm, ich lad dich auf ein Franzbrötchen ein.",
+    "regie": []
+  },
+  {
+    "id": "END_3",
+    "sprecher": "ERZ",
+    "untertitel": "Drei Sterne: Legende der Mordkommission. Ein Fall wie aus dem Lehrbuch.",
+    "sprechtext": "Drei Sterne: Legende der Mordkommission. Ein Fall wie aus dem Lehrbuch.",
+    "regie": []
+  },
+  {
+    "id": "END_2",
+    "sprecher": "ERZ",
+    "untertitel": "Zwei Sterne: Scharfer Blick. Ein sauber gelöster Fall.",
+    "sprechtext": "Zwei Sterne: Scharfer Blick. Ein sauber gelöster Fall.",
+    "regie": []
+  },
+  {
+    "id": "END_1",
+    "sprecher": "ERZ",
+    "untertitel": "Ein Stern: Spürnase. Der Fall ist gelöst. Beim nächsten Mal vielleicht mit ein paar Anrufen weniger bei Hanne.",
+    "sprechtext": "Ein Stern: Spürnase. Der Fall ist gelöst. Beim nächsten Mal vielleicht mit ein paar Anrufen weniger bei Hanne.",
+    "regie": []
+  },
+  {
+    "id": "H_GEN_EXPLORE",
+    "sprecher": "HAN",
+    "untertitel": "Schau dich erst mal in Ruhe um. Alles, was du untersuchen kannst, leuchtet auf, wenn du darauf zeigst oder es antippst.",
+    "sprechtext": "Schau dich erst mal in Ruhe um. Alles, was du untersuchen kannst, leuchtet auf, wenn du darauf zeigst oder es antippst.",
+    "regie": []
+  },
+  {
+    "id": "H_GEN_3FAIL",
+    "sprecher": "HAN",
+    "untertitel": "Hängst du fest? Ich hätte da einen kleinen Denkanstoß. Ruf mich an, wenn du willst.",
+    "sprechtext": "Hängst du fest? Ich hätte da einen kleinen Denkanstoß. Ruf mich an, wenn du willst.",
+    "regie": []
+  },
+  {
+    "id": "H_GEN_ALLDONE",
+    "sprecher": "HAN",
+    "untertitel": "Hier hast du alles erledigt. Weiter geht's durch die Tür.",
+    "sprechtext": "Hier hast du alles erledigt. Weiter geht's durch die Tür.",
+    "regie": []
+  },
+  {
+    "id": "H_GEN_ROOMDONE",
+    "sprecher": "HAN",
+    "untertitel": "Diesen Raum haben wir schon gelöst. Schau dich ruhig noch einmal um, vielleicht findest du ein Extra. Weiter geht es über den Fallpfad oben rechts.",
+    "sprechtext": "Diesen Raum haben wir schon gelöst. Schau dich ruhig noch einmal um, vielleicht findest du ein Extra. Weiter geht es über den Fallpfad oben rechts.",
+    "regie": []
+  },
+  {
+    "id": "H_GEN_ROOMDONE_ALL",
+    "sprecher": "HAN",
+    "untertitel": "Diesen Raum haben wir schon gelöst, und gefunden hast du hier auch alles. Weiter geht es über den Fallpfad oben rechts.",
+    "sprechtext": "Diesen Raum haben wir schon gelöst, und gefunden hast du hier auch alles. Weiter geht es über den Fallpfad oben rechts.",
+    "regie": []
+  },
+  {
+    "id": "H_GEN_COST",
+    "sprecher": "HAN",
+    "untertitel": "Ein Tipp kostet dich ein paar Punkte, aber keine Würde.",
+    "sprechtext": "Ein Tipp kostet dich ein paar Punkte, aber keine Würde.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P1_1",
+    "sprecher": "HAN",
+    "untertitel": "Die Ärztin hat dir einen Zettel dagelassen. Was steht da über die Wunde?",
+    "sprechtext": "Die Ärztin hat dir einen Zettel dagelassen. Was steht da über die Wunde?",
+    "regie": []
+  },
+  {
+    "id": "H_R1P1_2",
+    "sprecher": "HAN",
+    "untertitel": "Sechzig Grad, sechs Zentimeter. Welcher Gegenstand im Raum hat genau so eine Kante? Schau dir die Profile an.",
+    "sprechtext": "Sechzig Grad, sechs Zentimeter. Welcher Gegenstand im Raum hat genau so eine Kante? Schau dir die Profile an.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P1_3",
+    "sprecher": "HAN",
+    "untertitel": "Das Kristallprisma. Ein gleichseitiges Dreieck hat drei Ecken mit sechzig Grad. Öffne den Kurzbefund, wähl „Mit Gegenstand vergleichen“ und dann das Prisma.",
+    "sprechtext": "Das Kristallprisma. Ein gleichseitiges Dreieck hat drei Ecken mit sechzig Grad. Öffne den Kurzbefund, wähl Mit Gegenstand vergleichen und dann das Prisma.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P2_1",
+    "sprecher": "HAN",
+    "untertitel": "Die Smartwatch im Beutel hat die ganze Zeit mitgemessen.",
+    "sprechtext": "Die Smartwatch im Beutel hat die ganze Zeit mitgemessen.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P2_2",
+    "sprecher": "HAN",
+    "untertitel": "Der Puls steigt erst an und dann kommt nichts mehr. Ab wann misst die Uhr nichts mehr?",
+    "sprechtext": "Der Puls steigt erst an und dann kommt nichts mehr. Ab wann misst die Uhr nichts mehr?",
+    "regie": []
+  },
+  {
+    "id": "H_R1P2_3",
+    "sprecher": "HAN",
+    "untertitel": "22:12. Trag das in der Fallakte bei „Wann starb Konrad Albers?“ ein.",
+    "sprechtext": "zweiundzwanzig Uhr zwölf. Trag das in der Fallakte bei Wann starb Konrad Albers? ein.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P3_1",
+    "sprecher": "HAN",
+    "untertitel": "„Mein erster Zuschlag.“ Irgendwo im Raum erinnert sich Konrad an seine erste Auktion.",
+    "sprechtext": "Mein erster Zuschlag. Irgendwo im Raum erinnert sich Konrad an seine erste Auktion.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P3_2",
+    "sprecher": "HAN",
+    "untertitel": "Bei einer Auktion ist der Zuschlag der Preis, bei dem der Hammer fällt. Schau dir die gerahmte Katalogseite an.",
+    "sprechtext": "Bei einer Auktion ist der Zuschlag der Preis, bei dem der Hammer fällt. Schau dir die gerahmte Katalogseite an.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P3_3",
+    "sprecher": "HAN",
+    "untertitel": "Zuschlag: viertausendzweihundert Mark. Die PIN ist 4200.",
+    "sprechtext": "Zuschlag: viertausendzweihundert Mark. Die PIN ist vier, zwei, null, null.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P4_1",
+    "sprecher": "HAN",
+    "untertitel": "Bei dem Sturm ist es am Fenster ganz schön dunkel. Hast du da unten mal hingeleuchtet?",
+    "sprechtext": "Bei dem Sturm ist es am Fenster ganz schön dunkel. Hast du da unten mal hingeleuchtet?",
+    "regie": []
+  },
+  {
+    "id": "H_R1P4_2",
+    "sprecher": "HAN",
+    "untertitel": "Unter der Heizkörperverkleidung steckt was. Mit den Fingern kommst du nicht ran, aber vielleicht mit etwas Flachem vom Schreibtisch.",
+    "sprechtext": "Unter der Heizkörperverkleidung steckt was. Mit den Fingern kommst du nicht ran, aber vielleicht mit etwas Flachem vom Schreibtisch.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P4_3",
+    "sprecher": "HAN",
+    "untertitel": "Erst die Taschenlampe auf den Heizkörper, dann den Brieföffner vom Schreibtisch auf den Spalt.",
+    "sprechtext": "Erst die Taschenlampe auf den Heizkörper, dann den Brieföffner vom Schreibtisch auf den Spalt.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P5_1",
+    "sprecher": "HAN",
+    "untertitel": "Die Plakette am Sekretär sagt dir, wie du die Symbole ordnen musst. Und an der Wand hängt eine passende Karte.",
+    "sprechtext": "Die Plakette am Sekretär sagt dir, wie du die Symbole ordnen musst. Und an der Wand hängt eine passende Karte.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P5_2",
+    "sprecher": "HAN",
+    "untertitel": "Die Elbe fließt von Hamburg zur Nordsee. Fang in der Stadt an und folge dem Fluss. Was flussaufwärts liegt, gehört nicht dazu.",
+    "sprechtext": "Die Elbe fließt von Hamburg zur Nordsee. Fang in der Stadt an und folge dem Fluss. Was flussaufwärts liegt, gehört nicht dazu.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P5_3",
+    "sprecher": "HAN",
+    "untertitel": "Kirchturm, Leuchtturm, Fähre, Bake. Also Hamburg, Blankenese, Glückstadt, Cuxhaven.",
+    "sprechtext": "Kirchturm, Leuchtturm, Fähre, Bake. Also Hamburg, Blankenese, Glückstadt, Cuxhaven.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P6_1",
+    "sprecher": "HAN",
+    "untertitel": "Auf dem Schreibtisch fehlt etwas, das da eigentlich hingehört. Folge mal dem Kabel.",
+    "sprechtext": "Auf dem Schreibtisch fehlt etwas, das da eigentlich hingehört. Folge mal dem Kabel.",
+    "regie": []
+  },
+  {
+    "id": "H_R1P6_2",
+    "sprecher": "HAN",
+    "untertitel": "Am Ladekabel hängt kein Handy. Wo ist es?",
+    "sprechtext": "Am Ladekabel hängt kein Handy. Wo ist es?",
+    "regie": []
+  },
+  {
+    "id": "H_R1P6_3",
+    "sprecher": "HAN",
+    "untertitel": "Untersuch das leere Ladekabel, dann steht es in der Fallakte: Konrads Handy fehlt.",
+    "sprechtext": "Untersuch das leere Ladekabel, dann steht es in der Fallakte: Konrads Handy fehlt.",
+    "regie": []
+  },
+  {
+    "id": "H_R1T_0",
+    "sprecher": "HAN",
+    "untertitel": "Ohne Konrads Eselsbrücke wird das nichts. Bernd meinte, er hat seine Sachen immer gut versteckt. Schau dir mal den alten Sekretär an.",
+    "sprechtext": "Ohne Konrads Eselsbrücke wird das nichts. Bernd meinte, er hat seine Sachen immer gut versteckt. Schau dir mal den alten Sekretär an.",
+    "regie": []
+  },
+  {
+    "id": "H_R1T_1",
+    "sprecher": "HAN",
+    "untertitel": "Im Notizbuch steht: „Das Jahr, in dem man mich ehrte.“ Wofür hat man ihn geehrt?",
+    "sprechtext": "Im Notizbuch steht: Das Jahr, in dem man mich ehrte. Wofür hat man ihn geehrt?",
+    "regie": []
+  },
+  {
+    "id": "H_R1T_2",
+    "sprecher": "HAN",
+    "untertitel": "Der Glaspreis hat eine Gravur. Dreh ihn in der Inventaransicht um und lies die Jahreszahl. Dann „von hinten gelesen“.",
+    "sprechtext": "Der Glaspreis hat eine Gravur. Dreh ihn in der Inventaransicht um und lies die Jahreszahl. Dann von hinten gelesen.",
+    "regie": []
+  },
+  {
+    "id": "H_R1T_3",
+    "sprecher": "HAN",
+    "untertitel": "2015 rückwärts gelesen: 5102.",
+    "sprechtext": "Zweitausendfünfzehn, rückwärts gelesen: fünf, eins, null, zwei.",
+    "regie": []
+  },
+  {
+    "id": "H_R2P1_1",
+    "sprecher": "HAN",
+    "untertitel": "Aus dem Laborbuch fehlt eine Seite. Aber wer fest aufdrückt, hinterlässt Spuren auf der nächsten.",
+    "sprechtext": "Aus dem Laborbuch fehlt eine Seite. Aber wer fest aufdrückt, hinterlässt Spuren auf der nächsten.",
+    "regie": []
+  },
+  {
+    "id": "H_R2P1_2",
+    "sprecher": "HAN",
+    "untertitel": "Alter Detektivtrick: Mit einem weichen Stift flach drüberschraffieren.",
+    "sprechtext": "Alter Detektivtrick: Mit einem weichen Stift flach drüberschraffieren.",
+    "regie": []
+  },
+  {
+    "id": "H_R2P1_3",
+    "sprecher": "HAN",
+    "untertitel": "Nimm den Bleistift aus dem Becher und benutz ihn mit dem Laborbuch.",
+    "sprechtext": "Nimm den Bleistift aus dem Becher und benutz ihn mit dem Laborbuch.",
+    "regie": []
+  },
+  {
+    "id": "H_R2P2_1",
+    "sprecher": "HAN",
+    "untertitel": "Elif hat zwei Messungen gemacht, 0347 und 0348. Schau dir die Ergebnisse auf dem RFA-Gerät an und dann den Pigmentschrank.",
+    "sprechtext": "Elif hat zwei Messungen gemacht, null, drei, vier, sieben und null, drei, vier, acht. Schau dir die Ergebnisse auf dem Er-Eff-A-Gerät an und dann den Pigmentschrank.",
+    "regie": []
+  },
+  {
+    "id": "H_R2P2_2",
+    "sprecher": "HAN",
+    "untertitel": "Such für jedes gemessene Element das passende Pigment im Schrank. Eine Schicht ist nie älter als ihr jüngstes Pigment. Und pass auf: Zink ohne Barium ist kein Lithopone.",
+    "sprechtext": "Such für jedes gemessene Element das passende Pigment im Schrank. Eine Schicht ist nie älter als ihr jüngstes Pigment. Und pass auf: Zink ohne Barium ist kein Lithopone.",
+    "regie": []
+  },
+  {
+    "id": "H_R2P2_3",
+    "sprecher": "HAN",
+    "untertitel": "Für 0347 Titanweiß, seit 1921, also 1921. Für 0348 ist Kobaltblau von 1802 das jüngste Pigment, also 1802.",
+    "sprechtext": "Für null, drei, vier, sieben Titanweiß, seit neunzehnhunderteinundzwanzig, also neunzehnhunderteinundzwanzig. Für null, drei, vier, acht ist Kobaltblau von achtzehnhundertzwei das jüngste Pigment, also achtzehnhundertzwei.",
+    "regie": []
+  },
+  {
+    "id": "H_R2P3_1",
+    "sprecher": "HAN",
+    "untertitel": "Elifs Karteikarte an der Pinnwand nennt drei Merkmale für echte und künstliche Risse.",
+    "sprechtext": "Elifs Karteikarte an der Pinnwand nennt drei Merkmale für echte und künstliche Risse.",
+    "regie": []
+  },
+  {
+    "id": "H_R2P3_2",
+    "sprecher": "HAN",
+    "untertitel": "Am deutlichsten ist die Risstiefe. Elif hat sie an jedes Foto geschrieben: „bis Grundierung“ oder „nur Firnis“.",
+    "sprechtext": "Am deutlichsten ist die Risstiefe. Elif hat sie an jedes Foto geschrieben: bis Grundierung oder nur Firnis.",
+    "regie": []
+  },
+  {
+    "id": "H_R2P3_3",
+    "sprecher": "HAN",
+    "untertitel": "Elbstrand-Studie echt. Hafenkräne, Bildnis M. und Nachtfähre künstlich.",
+    "sprechtext": "Elbstrand-Studie echt. Hafenkräne, Bildnis Emm und Nachtfähre künstlich.",
+    "regie": []
+  },
+  {
+    "id": "H_R2T_1",
+    "sprecher": "HAN",
+    "untertitel": "„Elifs Weiß.“ Welches Weiß hat Elif in der Grundierung gefunden?",
+    "sprechtext": "Elifs Weiß. Welches Weiß hat Elif in der Grundierung gefunden?",
+    "regie": []
+  },
+  {
+    "id": "H_R2T_2",
+    "sprecher": "HAN",
+    "untertitel": "Titanweiß. „Sein Zeichen“ ist das chemische Symbol, „sein Jahrgang“ das Jahr, seit dem es das Pigment gibt.",
+    "sprechtext": "Titanweiß. Sein Zeichen ist das chemische Symbol, sein Jahrgang das Jahr, seit dem es das Pigment gibt.",
+    "regie": []
+  },
+  {
+    "id": "H_R2T_3",
+    "sprecher": "HAN",
+    "untertitel": "T, I für Titan, dann 1921. Also TI1921.",
+    "sprechtext": "Teh, Ih für Titan, dann neunzehnhunderteinundzwanzig. Also: Teh, Ih, eins, neun, zwei, eins.",
+    "regie": []
+  },
+  {
+    "id": "H_R3P1_1",
+    "sprecher": "HAN",
+    "untertitel": "Konrad hat dir eine Notiz dagelassen: „Mit Brandes-Originalen vergleichen.“ Leg die beiden Briefe nebeneinander und nimm seinen Spickzettel dazu.",
+    "sprechtext": "Konrad hat dir eine Notiz dagelassen: Mit Brandes-Originalen vergleichen. Leg die beiden Briefe nebeneinander und nimm seinen Spickzettel dazu.",
+    "regie": []
+  },
+  {
+    "id": "H_R3P1_2",
+    "sprecher": "HAN",
+    "untertitel": "Schau dir die Adresszeile genau an. Und was sagt der Spickzettel über Papier unter UV-Licht?",
+    "sprechtext": "Schau dir die Adresszeile genau an. Und was sagt der Spickzettel über Papier unter Uh-Vau-Licht?",
+    "regie": []
+  },
+  {
+    "id": "H_R3P1_2B",
+    "sprecher": "HAN",
+    "untertitel": "Die UV-Lampe liegt übrigens noch oben in der Werkstatt. Hol sie dir.",
+    "sprechtext": "Die Uh-Vau-Lampe liegt übrigens noch oben in der Werkstatt. Hol sie dir.",
+    "regie": []
+  },
+  {
+    "id": "H_R3P1_3",
+    "sprecher": "HAN",
+    "untertitel": "Markier die Postleitzahl 20457 und leuchte den Brief mit der UV-Lampe an.",
+    "sprechtext": "Markier die Postleitzahl zwei, null, vier, fünf, sieben und leuchte den Brief mit der Uh-Vau-Lampe an.",
+    "regie": []
+  },
+  {
+    "id": "H_R3P2_1",
+    "sprecher": "HAN",
+    "untertitel": "Konrad schreibt: „Konto prüfen! Wo noch?“ Vergleiche die Auszahlungskonten der Verträge.",
+    "sprechtext": "Konrad schreibt: Konto prüfen! Wo noch? Vergleiche die Auszahlungskonten der Verträge.",
+    "regie": []
+  },
+  {
+    "id": "H_R3P2_2",
+    "sprecher": "HAN",
+    "untertitel": "Firmennamen können sich ändern, ein Konto nicht so schnell. Such die IBAN der „Nachtfähre“ in den anderen Verträgen. Vorsicht bei ähnlich klingenden Namen.",
+    "sprechtext": "Firmennamen können sich ändern, ein Konto nicht so schnell. Such die Iban der Nachtfähre in den anderen Verträgen. Vorsicht bei ähnlich klingenden Namen.",
+    "regie": []
+  },
+  {
+    "id": "H_R3P2_3",
+    "sprecher": "HAN",
+    "untertitel": "Die Verträge 3, 5 und 7: Hafenkräne, Bildnis M. und Nachtfähre. Alle mit derselben dänischen IBAN.",
+    "sprechtext": "Die Verträge drei, fünf und sieben: Hafenkräne, Bildnis Emm und Nachtfähre. Alle mit derselben dänischen Iban.",
+    "regie": []
+  },
+  {
+    "id": "H_R3P3_1",
+    "sprecher": "HAN",
+    "untertitel": "Wer steckt hinter Lund Kunst ApS? Das Fax aus Dänemark verrät es.",
+    "sprechtext": "Wer steckt hinter Lund Kunst Ah-Peh-Ess? Das Fax aus Dänemark verrät es.",
+    "regie": []
+  },
+  {
+    "id": "H_R3P3_2",
+    "sprecher": "HAN",
+    "untertitel": "Der Direktor heißt Henrik Lund. Wo taucht ein Henrik noch auf? Schau ins Bücherregal und in die alten Gästelisten.",
+    "sprechtext": "Der Direktor heißt Henrik Lund. Wo taucht ein Henrik noch auf? Schau ins Bücherregal und in die alten Gästelisten.",
+    "regie": []
+  },
+  {
+    "id": "H_R3P3_3",
+    "sprecher": "HAN",
+    "untertitel": "Sander zu Henrik Lund, mit der Gästeliste 2022 oder der Widmung. Henrik Lund zu Lund Kunst ApS, mit dem CVR-Auszug. Lund Kunst ApS zu den Bildern, mit den Einlieferungsverträgen.",
+    "sprechtext": "Sander zu Henrik Lund, mit der Gästeliste zweitausendzweiundzwanzig oder der Widmung. Henrik Lund zu Lund Kunst Ah-Peh-Ess, mit dem Zeh-Vau-Err-Auszug. Lund Kunst Ah-Peh-Ess zu den Bildern, mit den Einlieferungsverträgen.",
+    "regie": []
+  },
+  {
+    "id": "H_R3T_1",
+    "sprecher": "HAN",
+    "untertitel": "„Lunds Konto.“ Das hast du gerade gefunden.",
+    "sprechtext": "Lunds Konto. Das hast du gerade gefunden.",
+    "regie": []
+  },
+  {
+    "id": "H_R3T_2",
+    "sprecher": "HAN",
+    "untertitel": "Die IBAN von Lund Kunst ApS endet auf 1162 43. Du brauchst die letzten sechs Ziffern.",
+    "sprechtext": "Die IBAN von Lund Kunst Ah-Peh-Ess endet auf eins, eins, sechs, zwei, vier, drei. Du brauchst die letzten sechs Ziffern.",
+    "regie": []
+  },
+  {
+    "id": "H_R3T_3",
+    "sprecher": "HAN",
+    "untertitel": "116243.",
+    "sprechtext": "Eins, eins, sechs, zwei, vier, drei.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P1_1",
+    "sprecher": "HAN",
+    "untertitel": "Lies die Aufkleber im Raum. Auf jedem steht, was laufen muss.",
+    "sprechtext": "Lies die Aufkleber im Raum. Auf jedem steht, was laufen muss.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P1_2",
+    "sprecher": "HAN",
+    "untertitel": "Notlicht, Server, Serverlüftung und Admin-PC. Und für Bernds Sachen noch Drucker und Kartenleser. Rechne mal zusammen.",
+    "sprechtext": "Notlicht, Server, Serverlüftung und Admin-PC. Und für Bernds Sachen noch Drucker und Kartenleser. Rechne mal zusammen.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P1_3",
+    "sprecher": "HAN",
+    "untertitel": "Schalter eins bis sechs an, sieben bis zehn aus. Das ergibt genau zehn Ampere.",
+    "sprechtext": "Schalter eins bis sechs an, sieben bis zehn aus. Das ergibt genau zehn Ampere.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P2_1",
+    "sprecher": "HAN",
+    "untertitel": "Du hast doch eine Gästekarte aus Konrads Büro dabei.",
+    "sprechtext": "Du hast doch eine Gästekarte aus Konrads Büro dabei.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P2_2",
+    "sprecher": "HAN",
+    "untertitel": "Hier steht ein Kartenleser. Der verrät dir, wem G-07 gehört. Strom braucht er natürlich.",
+    "sprechtext": "Hier steht ein Kartenleser. Der verrät dir, wem Geh null sieben gehört. Strom braucht er natürlich.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P2_3",
+    "sprecher": "HAN",
+    "untertitel": "Leg die Gästekarte G-07 auf den Kartenleser.",
+    "sprechtext": "Leg die Gästekarte Geh null sieben auf den Kartenleser.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P3_1",
+    "sprecher": "HAN",
+    "untertitel": "Die Gerätenamen verraten schon einiges. Für den Rest vergleichst du die Uhrzeiten mit dem Zutrittsprotokoll.",
+    "sprechtext": "Die Gerätenamen verraten schon einiges. Für den Rest vergleichst du die Uhrzeiten mit dem Zutrittsprotokoll.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P3_2",
+    "sprecher": "HAN",
+    "untertitel": "Wer in derselben Minute durchs Drehkreuz geht, in der sich ein Handy aus dem WLAN abmeldet, dem gehört vermutlich das Handy. Das „Pixel 8“ geht um 19:31, Elif um 19:30.",
+    "sprechtext": "Wer in derselben Minute durchs Drehkreuz geht, in der sich ein Handy aus dem Weh-Lan abmeldet, dem gehört vermutlich das Handy. Das Pixel acht geht um neunzehn Uhr einunddreißig, Elif um neunzehn Uhr dreißig.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P3_3",
+    "sprecher": "HAN",
+    "untertitel": "Konrad: iPhone von Konrad. Sander: iPhone von Miriam. Jonas: Galaxy-JA. Wolff: VW-iPhone. Elif: Pixel 8. Bernd: KB-Dienst. Und zeitgleich mit Miriams Handy verschwindet das iPhone von Konrad.",
+    "sprechtext": "Konrad: iPhone von Konrad. Sander: iPhone von Miriam. Jonas: Galaxy Jot-Ah. Wolff: Vau-Weh-iPhone. Elif: Pixel acht. Bernd: Ka-Beh-Dienst. Und zeitgleich mit Miriams Handy verschwindet das iPhone von Konrad.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P4_1",
+    "sprecher": "HAN",
+    "untertitel": "Geh die Personen einzeln durch. Für jede brauchst du einen Beleg: rein, raus oder Kontrollpunkt.",
+    "sprechtext": "Geh die Personen einzeln durch. Für jede brauchst du einen Beleg: rein, raus oder Kontrollpunkt.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P4_2",
+    "sprecher": "HAN",
+    "untertitel": "Ins Haus kommt man nur durchs Drehkreuz oder die Garage, und beides wird protokolliert. Wer vor 22:12 raus und erst danach wieder rein ist, war nicht da. Bernds Kontrollpunkte zeigen, wo er war.",
+    "sprechtext": "Ins Haus kommt man nur durchs Drehkreuz oder die Garage, und beides wird protokolliert. Wer vor zweiundzwanzig Uhr zwölf raus und erst danach wieder rein ist, war nicht da. Bernds Kontrollpunkte zeigen, wo er war.",
+    "regie": []
+  },
+  {
+    "id": "H_R4P4_3",
+    "sprecher": "HAN",
+    "untertitel": "Wolff, Jonas und Elif: außer Haus. Bernd: im Haus, nachweislich woanders. Sander: im Haus, ohne Alibi. Und Sander war es auch um 21:22 an der Werkstatt und um 22:19 am Notausgang.",
+    "sprechtext": "Wolff, Jonas und Elif: außer Haus. Bernd: im Haus, nachweislich woanders. Sander: im Haus, ohne Alibi. Und Sander war es auch um einundzwanzig Uhr zweiundzwanzig an der Werkstatt und um zweiundzwanzig Uhr neunzehn am Notausgang.",
+    "regie": []
+  },
+  {
+    "id": "H_R4T_1",
+    "sprecher": "HAN",
+    "untertitel": "„Wie lange mein Haus schläft.“ Von wann bis wann gilt der Tresormodus?",
+    "sprechtext": "Wie lange mein Haus schläft. Von wann bis wann gilt der Tresormodus?",
+    "regie": []
+  },
+  {
+    "id": "H_R4T_2",
+    "sprecher": "HAN",
+    "untertitel": "Im Alarmprotokoll steht, wann Konrad ihn eingeschaltet hat: 21:44, nicht 21:48. Enden soll er um neun Uhr morgens. Wie lange ist das?",
+    "sprechtext": "Im Alarmprotokoll steht, wann Konrad ihn eingeschaltet hat: einundzwanzig Uhr vierundvierzig, nicht einundzwanzig Uhr achtundvierzig. Enden soll er um neun Uhr morgens. Wie lange ist das?",
+    "regie": []
+  },
+  {
+    "id": "H_R4T_3",
+    "sprecher": "HAN",
+    "untertitel": "Elf Stunden und sechzehn Minuten. Stell die Scheiben auf 11 und 16.",
+    "sprechtext": "Elf Stunden und sechzehn Minuten. Stell die Scheiben auf elf und sechzehn.",
+    "regie": []
+  },
+  {
+    "id": "H_R5P1_1",
+    "sprecher": "HAN",
+    "untertitel": "Geh deine Fallakte durch: Wer hatte Gelegenheit, und wer ein Motiv?",
+    "sprechtext": "Geh deine Fallakte durch: Wer hatte Gelegenheit, und wer ein Motiv?",
+    "regie": []
+  },
+  {
+    "id": "H_R5P1_2",
+    "sprecher": "HAN",
+    "untertitel": "Laut Zeitleiste hatte nur eine Person Gelegenheit. Die Tatwaffe kennst du aus dem Kurzbefund, die Uhrzeit von der Smartwatch.",
+    "sprechtext": "Laut Zeitleiste hatte nur eine Person Gelegenheit. Die Tatwaffe kennst du aus dem Kurzbefund, die Uhrzeit von der Smartwatch.",
+    "regie": []
+  },
+  {
+    "id": "H_R5P1_3",
+    "sprecher": "HAN",
+    "untertitel": "Dr. Miriam Sander, Vertuschung des Kunstbetrugs, Kristallprisma, 22:12.",
+    "sprechtext": "Doktor Miriam Sander, Vertuschung des Kunstbetrugs, Kristallprisma, zweiundzwanzig Uhr zwölf.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C1_1",
+    "sprecher": "HAN",
+    "untertitel": "Womit hast du bewiesen, dass die „Nachtfähre“ nicht von 1913 ist?",
+    "sprechtext": "Womit hast du bewiesen, dass die Nachtfähre nicht von neunzehnhundertdreizehn ist?",
+    "regie": []
+  },
+  {
+    "id": "H_R5C1_2",
+    "sprecher": "HAN",
+    "untertitel": "Denk an die Werkstatt. Pigmente, Titanweiß.",
+    "sprechtext": "Denk an die Werkstatt. Pigmente, Titanweiß.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C1_3",
+    "sprecher": "HAN",
+    "untertitel": "Leg den RFA-Befund vor.",
+    "sprechtext": "Leg den Er-Eff-A-Befund vor.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C2_1",
+    "sprecher": "HAN",
+    "untertitel": "Sie behauptet, die Firma nicht zu kennen. Aber wen kennt sie sehr gut?",
+    "sprechtext": "Sie behauptet, die Firma nicht zu kennen. Aber wen kennt sie sehr gut?",
+    "regie": []
+  },
+  {
+    "id": "H_R5C2_2",
+    "sprecher": "HAN",
+    "untertitel": "Denk an die Verbindungskette aus dem Archiv.",
+    "sprechtext": "Denk an die Verbindungskette aus dem Archiv.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C2_3",
+    "sprecher": "HAN",
+    "untertitel": "Leg das Dossier Sander–Lund vor.",
+    "sprechtext": "Leg das Dossier Sander–Lund vor.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C3_1",
+    "sprecher": "HAN",
+    "untertitel": "Die Gästeliste ist aus Papier. Was sagt das System?",
+    "sprechtext": "Die Gästeliste ist aus Papier. Was sagt das System?",
+    "regie": []
+  },
+  {
+    "id": "H_R5C3_2",
+    "sprecher": "HAN",
+    "untertitel": "Das Drehkreuz protokolliert jeden, der geht.",
+    "sprechtext": "Das Drehkreuz protokolliert jeden, der geht.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C3_3",
+    "sprecher": "HAN",
+    "untertitel": "Leg das Zutrittsprotokoll vor.",
+    "sprechtext": "Leg das Zutrittsprotokoll vor.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C4_1",
+    "sprecher": "HAN",
+    "untertitel": "Ab Viertel nach neun im Hotel? Wo war ihr Handy?",
+    "sprechtext": "Ab Viertel nach neun im Hotel? Wo war ihr Handy?",
+    "regie": []
+  },
+  {
+    "id": "H_R5C4_2",
+    "sprecher": "HAN",
+    "untertitel": "Ein Handy meldet sich im WLAN an und ab.",
+    "sprechtext": "Ein Handy meldet sich im Weh-Lan an und ab.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C4_3",
+    "sprecher": "HAN",
+    "untertitel": "Leg das WLAN-Protokoll vor.",
+    "sprechtext": "Leg das Weh-Lan-Protokoll vor.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C5_1",
+    "sprecher": "HAN",
+    "untertitel": "Nie im Büro? Was hast du unter der Heizung gefunden?",
+    "sprechtext": "Nie im Büro? Was hast du unter der Heizung gefunden?",
+    "regie": []
+  },
+  {
+    "id": "H_R5C5_2",
+    "sprecher": "HAN",
+    "untertitel": "Die Karte mit dem abgerissenen Band.",
+    "sprechtext": "Die Karte mit dem abgerissenen Band.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C5_3",
+    "sprecher": "HAN",
+    "untertitel": "Leg die Gästekarte G-07 vor.",
+    "sprechtext": "Leg die Gästekarte Geh null sieben vor.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C6_1",
+    "sprecher": "HAN",
+    "untertitel": "Hör genau hin. Sie weiß etwas, das sie gar nicht wissen kann.",
+    "sprechtext": "Hör genau hin. Sie weiß etwas, das sie gar nicht wissen kann.",
+    "regie": []
+  },
+  {
+    "id": "H_R5C6_2",
+    "sprecher": "HAN",
+    "untertitel": "Was haben wir der Presse gesagt, und was nicht? Und was hat Bernd gesehen, als er Konrad fand?",
+    "sprechtext": "Was haben wir der Presse gesagt, und was nicht? Und was hat Bernd gesehen, als er Konrad fand?",
+    "regie": []
+  },
+  {
+    "id": "H_R5C6_3",
+    "sprecher": "HAN",
+    "untertitel": "Markiere das Wort „Bibliotheksleiter“.",
+    "sprechtext": "Markiere das Wort Bibliotheksleiter.",
+    "regie": []
+  }
+]

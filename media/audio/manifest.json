@@ -1,0 +1,3582 @@
+{
+  "PRO_02": {
+    "datei": "sprache/PRO_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 9.88,
+    "wer": 0.074,
+    "versuche": 1,
+    "untertitel": "Moin. Tut mir leid, dass ich dich aus der Rufbereitschaft hole. Wir haben einen Toten in der Speicherstadt. Konrad Albers, siebenundsechzig, Chef vom Auktionshaus Albers & Wolff.",
+    "erkannt": "Moin. Tut mir leid, dass ich dich aus der Rufbereitschaft hole. Wir haben einen Toten in der Speicherstadt. Konrad Albers, 67, Chef vom Auktionshaus Albers & Wolf.",
+    "pruefen": false
+  },
+  "PRO_03": {
+    "datei": "sprache/PRO_03.mp3",
+    "sprecher": "HAN",
+    "dauer": 9.17,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Nachtwächter hat ihn um 22:41 in seinem Büro gefunden. Sieht aus wie ein Sturz von der Bücherleiter. Sieht aus. Mir gefällt die Sache trotzdem nicht.",
+    "erkannt": "Der Nachtwächter hat ihn um 22.41 Uhr in seinem Büro gefunden. Sieht aus wie ein Sturz von der Bücherleiter. Sieht aus. Mir gefällt die Sache trotzdem nicht.",
+    "pruefen": false
+  },
+  "TITLE_01": {
+    "datei": "sprache/TITLE_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.44,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der letzte Zuschlag. Ein Kriminalfall in der Speicherstadt.",
+    "erkannt": "Der letzte Zuschlag. Ein Kriminalfall in der Speicherstadt.",
+    "pruefen": false
+  },
+  "PRO_01": {
+    "datei": "sprache/PRO_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.64,
+    "wer": 0.031,
+    "versuche": 1,
+    "untertitel": "Hamburg, eine Freitagnacht im Dezember. Der Sturm drückt das Wasser in die Fleete der Speicherstadt, und der Regen trommelt auf die alten Backsteindächer. Es ist 23:05 Uhr, als dein Diensthandy klingelt.",
+    "erkannt": "Hamburg, eine Freitagnacht im Dezember. Der Sturm drückt das Wasser in die Flete der Speicherstadt und der Regen trommelt auf die alten Backsteindächer. Es ist 23.05 Uhr, als dein Diensthandy klingelt.",
+    "pruefen": false
+  },
+  "PRO_04": {
+    "datei": "sprache/PRO_04.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.05,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Morgen um elf wollte Albers ein Gemälde für vier Millionen versteigern. Und ausgerechnet heute Nacht stirbt er. Fahr bitte hin und schau dir das an. Ich halte dir vom Präsidium aus den Rücken.",
+    "erkannt": "Morgen um elf wollte Albers ein Gemälde für vier Millionen versteigern. Und ausgerechnet heute Nacht stirbt er. Fahr bitte hin und schau dir das an. Ich halte dir vom Präsidium aus den Rücken.",
+    "pruefen": false
+  },
+  "PRO_05": {
+    "datei": "sprache/PRO_05.mp3",
+    "sprecher": "ERZ",
+    "dauer": 9.41,
+    "wer": 0.043,
+    "versuche": 1,
+    "untertitel": "Eine halbe Stunde später. Der Backsteinspeicher ragt dunkel über das Fleet. Im Foyer wartet ein Mann in Wachdienstjacke, die Mütze in den Händen.",
+    "erkannt": "Eine halbe Stunde später. Der Backsteinspeicher ragt dunkel über das Fliet. Im Foyer wartet ein Mann in Wachdienstjacke, die Mütze in den Händen.",
+    "pruefen": false
+  },
+  "PRO_06": {
+    "datei": "sprache/PRO_06.mp3",
+    "sprecher": "BER",
+    "dauer": 10.27,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Kowalski, Bernd. Ich bin hier der Nachtwächter. Neunzehn Jahre schon. Ich hab ihn gefunden, den Herrn Albers. Auf meiner Runde, kurz nach halb elf.",
+    "erkannt": "Kowalski Bernd, ich bin hier der Nachtwächter. 19 Jahre schon. Ich hab ihn gefunden, den Herrn Albers. Auf meiner Runde, kurz nach halb elf.",
+    "pruefen": false
+  },
+  "PRO_07": {
+    "datei": "sprache/PRO_07.mp3",
+    "sprecher": "BER",
+    "dauer": 13.66,
+    "wer": 0.03,
+    "versuche": 1,
+    "untertitel": "Er lag vor dem Bücherregal, die Leiter daneben. Ich hab sofort den Notruf gewählt. Ihre Kollegen von der Spurensicherung haben schon Fotos gemacht. Die Ärztin hat ihn mitgenommen und Ihnen einen Zettel dagelassen.",
+    "erkannt": "Er lag vor dem Bücherregal, die Leiter daneben. Ich habe sofort den Notruf gewählt. Ihre Kollegen von der Spurensicherung haben schon Fotos gemacht. Die Ärztin hat ihn mitgenommen und ihnen einen Zettel dagelassen.",
+    "pruefen": false
+  },
+  "PRO_08": {
+    "datei": "sprache/PRO_08.mp3",
+    "sprecher": "BER",
+    "dauer": 13.2,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Und dann ist da noch was. Der Chef hat heute Abend den Tresormodus angemacht. Werkstatt, Archiv, Sicherheitszentrale, Auktionssaal: alles zu. Neue Codes. Die kannte nur er.",
+    "erkannt": "Und dann ist da noch was. Der Chef hat heute Abend den Tresormodus angemacht. Werkstatt, Archiv, Sicherheitszentrale, Auktionssaal, alles zu. Neue Codes. Die kannte nur er.",
+    "pruefen": false
+  },
+  "PRO_09": {
+    "datei": "sprache/PRO_09.mp3",
+    "sprecher": "BER",
+    "dauer": 9.51,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Aufmachen kann den Modus nur, wer ihn eingeschaltet hat. Oder man hat die Codes. Von allein gehen die Türen erst morgen früh um neun wieder auf.",
+    "erkannt": "Aufmachen kann den Modus nur, wer ihn eingeschaltet hat. Oder man hat die Codes. Von allein gehen die Türen erst morgen früh um neun wieder auf.",
+    "pruefen": false
+  },
+  "PRO_10": {
+    "datei": "sprache/PRO_10.mp3",
+    "sprecher": "BER",
+    "dauer": 13.67,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Aufgeschrieben hat der Chef seine Codes nie. Seit dem Einbruch 2011 nicht mehr. Der hat sich immer nur so Eselsbrücken notiert, die keiner verstanden hat. Wir haben uns oft drüber lustig gemacht. Jetzt ist das nicht mehr lustig.",
+    "erkannt": "Aufgeschrieben hat der Chef seine Codes nie. Seit dem Einbruch 2011 nicht mehr. Der hat sich immer nur so Eselsbrücken notiert, die keiner verstanden hat. Wir haben uns oft drüber lustig gemacht. Jetzt ist das nicht mehr lustig.",
+    "pruefen": false
+  },
+  "PRO_11": {
+    "datei": "sprache/PRO_11.mp3",
+    "sprecher": "BER",
+    "dauer": 10.49,
+    "wer": 0.036,
+    "versuche": 1,
+    "untertitel": "Ach, und das sollten Sie wissen: Um Viertel nach neun hab ich gehört, wie er sich mit seinem Sohn gestritten hat. Laut. „Du ruinierst alles!“, hat Jonas gerufen.",
+    "erkannt": "Ach, und das sollten Sie wissen. Um Viertel nach neun habe ich gehört, wie er sich mit seinem Sohn gestritten hat. Laut. Du ruinierst alles, hat Jonas gerufen.",
+    "pruefen": false
+  },
+  "PRO_12": {
+    "datei": "sprache/PRO_12.mp3",
+    "sprecher": "BER",
+    "dauer": 18.52,
+    "wer": 0.067,
+    "versuche": 1,
+    "untertitel": "Um 22:19 ging der Alarm am Notausgang Ost. Ich hab nachgesehen: Tür zu, niemand da. Die Tür spinnt bei Sturm, das war diese Woche schon zweimal so. Und um 22:35 war Jonas noch mal kurz da und hat seinen Laptop geholt.",
+    "erkannt": "Um 22.19 Uhr ging der Alarm am Notausgang Ost. Ich habe nachgesehen, Tür zu, niemand da. Die Tür spinnt bei Sturm. Das war diese Woche schon zweimal so. Und um 22.35 Uhr war Jonas nochmal kurz da und hat seinen Laptop geholt.",
+    "pruefen": false
+  },
+  "PRO_13": {
+    "datei": "sprache/PRO_13.mp3",
+    "sprecher": "HAN",
+    "dauer": 12.83,
+    "wer": 0.027,
+    "versuche": 1,
+    "untertitel": "Ich hab mit der Staatsanwältin telefoniert. Wenn das kein Unfall war, brauchen wir Beweise, bevor um neun die Türen aufgehen und um elf der Hammer fällt. Die Stahltüren aufbrechen? Das dauert Stunden und macht jede Spur kaputt.",
+    "erkannt": "Ich habe mit der Staatsanwältin telefoniert. Wenn das kein Unfall war, brauchen wir Beweise, bevor um neun die Türen aufgehen und um elf der Hammer fällt. Die Stahltüren aufbrechen? Das dauert Stunden und macht jede Spur kaputt.",
+    "pruefen": false
+  },
+  "PRO_14": {
+    "datei": "sprache/PRO_14.mp3",
+    "sprecher": "HAN",
+    "dauer": 8.37,
+    "wer": 0.071,
+    "versuche": 1,
+    "untertitel": "Albers hat seine Codes also als Rätsel notiert. Na, dann woll'n wir mal. Wenn du nicht weiterkommst, ruf mich an. Ich hab hier Kaffee und viel Geduld.",
+    "erkannt": "Albers hat seine Codes also als Rätsel notiert. Na, dann wollen wir mal. Wenn du nicht weiterkommst, ruf mich an. Ich hab hier Kaffee und viel Geduld.",
+    "pruefen": false
+  },
+  "PRO_15": {
+    "datei": "sprache/PRO_15.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.42,
+    "wer": 0.043,
+    "versuche": 1,
+    "untertitel": "Bernd führt dich in den zweiten Stock. Vor der Bürotür bleibt er stehen. „Da geh ich nicht noch mal rein“, sagt er leise.",
+    "erkannt": "Bernd führt dich in den zweiten Stock. Vor der Bürotür bleibt er stehen. Da gehe ich nicht noch mal rein, sagt er leise.",
+    "pruefen": false
+  },
+  "R1_INTRO_01": {
+    "datei": "sprache/R1_INTRO_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 13.12,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "23:40 Uhr. Konrad Albers' Büro. Dunkles Holz, Bücher bis unter die Decke, und hinter den Sprossenfenstern heult der Sturm. Nummerierte Marker der Spurensicherung stehen vor dem Regal auf dem Teppich.",
+    "erkannt": "23.40 Uhr. Konrad Albers Büro. Dunkles Holz, Bücher bis unter die Decke und hinter den Sprossenfenstern heult der Sturm. Nummerierte Marker der Spurensicherung stehen vor dem Regal auf dem Teppich.",
+    "pruefen": false
+  },
+  "R1_GOAL": {
+    "datei": "sprache/R1_GOAL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.57,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Finde heraus, ob Konrad Albers verunglückt ist oder ermordet wurde.",
+    "erkannt": "Finde heraus, ob Konrad Albers verunglückt ist oder ermordet wurde.",
+    "pruefen": false
+  },
+  "R1_LOOK_SCHREIBTISCH": {
+    "datei": "sprache/R1_LOOK_SCHREIBTISCH.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.67,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein schwerer Eichenschreibtisch. Die Schubladen stehen offen, Papiere liegen durcheinander. Hat hier jemand etwas gesucht?",
+    "erkannt": "Ein schwerer Eichenschreibtisch. Die Schubladen stehen offen, Papiere liegen durcheinander. Hat hier jemand etwas gesucht?",
+    "pruefen": false
+  },
+  "R1_LOOK_KURZBEFUND": {
+    "datei": "sprache/R1_LOOK_KURZBEFUND.mp3",
+    "sprecher": "ERZ",
+    "dauer": 20.16,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein Zettel der Rechtsmedizin, Dr. Lena Okafor: „Einzelne Verletzung am Hinterkopf. Abdruck einer geraden, scharfen Kante, Eckwinkel etwa sechzig Grad, Kantenlänge etwa sechs Zentimeter. Hände und Knie unverletzt. Keine typischen Verletzungen, wie man sie sich beim Abstützen nach einem Sturz zuzieht.“",
+    "erkannt": "Ein Zettel der Rechtsmedizin Dr. Lena Okafor. Einzelne Verletzung am Hinterkopf. Abdruck einer geraden, scharfen Kante, Eckwinkel etwa 60 Grad, Kantenlänge etwa 6 Zentimeter. Hände und Knie unverletzt. Keine typischen Verletzungen, wie man sie sich beim Abstützen nach einem Sturz zuzieht.",
+    "pruefen": false
+  },
+  "R1_LOOK_PRISMA": {
+    "datei": "sprache/R1_LOOK_PRISMA.mp3",
+    "sprecher": "ERZ",
+    "dauer": 12.48,
+    "wer": 0.037,
+    "versuche": 1,
+    "untertitel": "Ein schweres Glasprisma, dreieckig, mit etwa sechs Zentimetern Kantenlänge. Eine Auszeichnung. Die Gravur zeigt zur Wand. Merkwürdig, auf dem Foto an der Wand steht sie nach vorn.",
+    "erkannt": "Ein schweres Glasprisma, dreieckig, mit etwa 6 cm Kantenlänge. Eine Auszeichnung. Die Gravur zeigt zur Wand. Merkwürdig auf dem Foto an der Wand steht sie nach vorn.",
+    "pruefen": false
+  },
+  "R1_LOOK_PRISMA_GRAVUR": {
+    "datei": "sprache/R1_LOOK_PRISMA_GRAVUR.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.55,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Gravur: „Hamburger Kunsthandelspreis 2015. Konrad Albers. Für Verdienste um den Hamburger Kunsthandel.“",
+    "erkannt": "Die Gravur Hamburger Kunsthandelspreis 2015 Konrad Albers für Verdienste um den Hamburger Kunsthandel.",
+    "pruefen": false
+  },
+  "R1_LOOK_LEITER": {
+    "datei": "sprache/R1_LOOK_LEITER.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.43,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Eine Rollleiter aus Eiche. Die Holme sind rechteckig, die Kanten gerade und rechtwinklig.",
+    "erkannt": "Eine Rollleiter aus Eiche. Die Holme sind rechteckig, die Kanten gerade und rechtwinklig.",
+    "pruefen": false
+  },
+  "R1_LOOK_KANTE": {
+    "datei": "sprache/R1_LOOK_KANTE.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.09,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Kante des Schreibtischs ist sauber abgerundet. Daran schneidet man sich nicht einmal.",
+    "erkannt": "Die Kante des Schreibtischs ist sauber abgerundet. Daran schneidet man sich nicht einmal.",
+    "pruefen": false
+  },
+  "R1_LOOK_BUCH": {
+    "datei": "sprache/R1_LOOK_BUCH.mp3",
+    "sprecher": "ERZ",
+    "dauer": 9.47,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein Bildband über Hamburger Kaufmannshäuser. Er liegt aufgeschlagen auf dem Boden, als wäre er Konrad aus der Hand gefallen. Der Buchrücken ist weich gerundet.",
+    "erkannt": "Ein Bildband über Hamburger Kaufmannshäuser. Er liegt aufgeschlagen auf dem Boden, als wäre er Konrad aus der Hand gefallen. Der Buchrücken ist weich gerundet.",
+    "pruefen": false
+  },
+  "R1_LOOK_UHR": {
+    "datei": "sprache/R1_LOOK_UHR.mp3",
+    "sprecher": "ERZ",
+    "dauer": 8.38,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Konrads Smartwatch, verpackt in einem Asservatenbeutel der Spurensicherung. Das Display zeigt noch die Herzfrequenz der letzten halben Stunde.",
+    "erkannt": "Konrads Smartwatch, verpackt in einem Asservatenbeutel der Spurensicherung. Das Display zeigt noch die Herzfrequenz der letzten halben Stunde.",
+    "pruefen": false
+  },
+  "R1_LOOK_KABEL": {
+    "datei": "sprache/R1_LOOK_KABEL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.6,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein Ladekabel, das zum Schreibtisch führt. Am Ende hängt nichts.",
+    "erkannt": "Ein Ladekabel, das zum Schreibtisch führt. Am Ende hängt nichts.",
+    "pruefen": false
+  },
+  "R1_FOUND_HANDY": {
+    "datei": "sprache/R1_FOUND_HANDY.mp3",
+    "sprecher": "BER",
+    "dauer": 6.03,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Sein Handy? Das hatte er immer dabei. Immer. Das müsste hier liegen.",
+    "erkannt": "Sein Handy? Das hatte er immer dabei. Immer. Das müsste hier liegen.",
+    "pruefen": false
+  },
+  "R1_LOOK_BRIEFOEFFNER": {
+    "datei": "sprache/R1_LOOK_BRIEFOEFFNER.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.8,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein flacher Brieföffner aus Messing. Schmal und lang.",
+    "erkannt": "Ein flacher Brieföffner aus Messing, schmal und lang.",
+    "pruefen": false
+  },
+  "R1_LOOK_PC": {
+    "datei": "sprache/R1_LOOK_PC.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.06,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Bildschirm ist gesperrt. „PIN eingeben. Hinweis: Mein erster Zuschlag.“",
+    "erkannt": "Der Bildschirm ist gesperrt. Pin eingeben. Hinweis, mein erster Zuschlag.",
+    "pruefen": false
+  },
+  "R1_LOOK_KATALOG": {
+    "datei": "sprache/R1_LOOK_KATALOG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 24.32,
+    "wer": 0.081,
+    "versuche": 1,
+    "untertitel": "Eine gerahmte Katalogseite: Auktionshaus Albers, erste Auktion, 14. Oktober 1989. Los 1: Johannes Kerber, „Möwen über dem Fleet“, Holzschnitt von 1911. Schätzung dreitausend bis viertausend Mark. Zuschlag: viertausendzweihundert Mark. Darunter in blauer Tinte: „Mein erster Hammerschlag! K.“",
+    "erkannt": "Eine gerahmte Katalogseite, Auktionshaus Albers, 1. Auktion, 14. Oktober 1989. Los 1, Johannes Kerber, Möwen über dem Fliet, Holzschnitt von 1911. Schätzung 3000 bis 4000 Mark. Zuschlag 4200 Mark. Darunter in blauer Tinte, mein erster Hammerschlag, K.",
+    "pruefen": false
+  },
+  "R1_LOOK_FOTO2015": {
+    "datei": "sprache/R1_LOOK_FOTO2015.mp3",
+    "sprecher": "ERZ",
+    "dauer": 9.65,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein Pressefoto von 2015. Konrad Albers strahlt in die Kamera und hält ein gläsernes Prisma hoch. Die Gravur zeigt nach vorn.",
+    "erkannt": "Ein Pressefoto von 2015. Konrad Albers strahlt in die Kamera und hält ein gläsernes Prisma hoch. Die Gravur zeigt nach vorn.",
+    "pruefen": false
+  },
+  "R1_LOOK_KARTE": {
+    "datei": "sprache/R1_LOOK_KARTE.mp3",
+    "sprecher": "ERZ",
+    "dauer": 18.24,
+    "wer": 0.023,
+    "versuche": 1,
+    "untertitel": "Eine alte, kunstvoll gezeichnete Elbkarte. Kleine Bilder markieren die Orte am Fluss: eine Windmühle bei Lauenburg, der Kirchturm des Michel in Hamburg, ein Leuchtturm in Blankenese, eine Fähre bei Glückstadt und die Kugelbake in Cuxhaven, kurz bevor die Elbe in die Nordsee mündet.",
+    "erkannt": "Eine alte, kunstvoll gezeichnete Elbkarte. Kleine Bilder markieren die Orte am Fluss. Eine Windmühle bei Lauenburg, der Kirchturm des Michel in Hamburg, ein Leuchtturm in Blankenese, eine Fähre bei Glückstadt und die Kugelbarke in Cuxhaven, kurz bevor die Elbe in die Nordsee mündet.",
+    "pruefen": false
+  },
+  "R1_LOOK_SEKRETAER": {
+    "datei": "sprache/R1_LOOK_SEKRETAER.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.51,
+    "wer": 0.071,
+    "versuche": 1,
+    "untertitel": "Ein antiker Sekretär mit Einlegearbeiten. In der Mitte sitzt eine Messingrosette mit vier drehbaren Feldern. Darunter eine kleine Plakette: „Wie die Elbe fließt, von der Stadt zum Meer.“",
+    "erkannt": "Ein antiker Sekretär mit Einlegerarbeiten. In der Mitte sitzt eine Messinggrosette mit vier drehbaren Feldern, darunter eine kleine Plakette. Wie die Elbe fließt von der Stadt zum Meer.",
+    "pruefen": false
+  },
+  "R1_LOOK_HEIZUNG_DUNKEL": {
+    "datei": "sprache/R1_LOOK_HEIZUNG_DUNKEL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.62,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Unter der Heizkörperverkleidung ist ein schmaler, dunkler Spalt. Man sieht nichts.",
+    "erkannt": "Unter der Heizkörperverkleidung ist ein schmaler, dunkler Spalt. Man sieht nichts.",
+    "pruefen": false
+  },
+  "R1_LOOK_HEIZUNG_LICHT": {
+    "datei": "sprache/R1_LOOK_HEIZUNG_LICHT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.22,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Im Licht der Taschenlampe glänzt etwas: eine Plastikkarte, tief im Spalt. Mit den Fingern kommst du da nicht ran.",
+    "erkannt": "Im Licht der Taschenlampe glänzt etwas. Eine Plastikkarte tief im Spalt. Mit den Fingern kommst du da nicht ran.",
+    "pruefen": false
+  },
+  "R1_FOUND_G07": {
+    "datei": "sprache/R1_FOUND_G07.mp3",
+    "sprecher": "ERZ",
+    "dauer": 9.08,
+    "wer": 0.083,
+    "versuche": 1,
+    "untertitel": "Eine Gästekarte mit der Nummer G-07. Am Clip hängt ein abgerissenes Stück Schlüsselband. Jemand muss sie bei einer heftigen Bewegung verloren haben.",
+    "erkannt": "Eine Gästekarte mit der Nummer G07. Am Clip hängt ein abgerissenes Stück Schlüsselband. Jemand muss sie bei einer heftigen Bewegung verloren haben.",
+    "pruefen": false
+  },
+  "R1_G07_BER": {
+    "datei": "sprache/R1_G07_BER.mp3",
+    "sprecher": "BER",
+    "dauer": 9.95,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Gästekarten kriegen die Besucher am Empfang. Wer welche Nummer hatte, steht nur im System, unten in der Sicherheitszentrale. Und die ist ja jetzt zu.",
+    "erkannt": "Gästekarten kriegen die Besucher am Empfang. Wer welche Nummer hatte, steht nur im System, unten in der Sicherheitszentrale. Und die ist ja jetzt zu.",
+    "pruefen": false
+  },
+  "R1_LOOK_FENSTER": {
+    "datei": "sprache/R1_LOOK_FENSTER.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.11,
+    "wer": 0.067,
+    "versuche": 1,
+    "untertitel": "Regen peitscht gegen die Scheiben. Unten auf dem Fleet schaukeln die Barkassen an ihren Leinen.",
+    "erkannt": "Regen peitscht gegen die Scheiben. Unten auf dem Fliet schaukeln die Barkassen an ihren Leinen.",
+    "pruefen": false
+  },
+  "R1_LOOK_MARKER": {
+    "datei": "sprache/R1_LOOK_MARKER.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.66,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Vier gelbe Marker der Spurensicherung. Hier lag Konrad Albers.",
+    "erkannt": "Vier gelbe Marker der Spurensicherung. Hier lag Konrad Albers.",
+    "pruefen": false
+  },
+  "R1_OPT_FOTO": {
+    "datei": "sprache/R1_OPT_FOTO.mp3",
+    "sprecher": "ERZ",
+    "dauer": 14.28,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ganz hinten in einer Schublade liegt ein Foto: Konrad, jünger, neben einer jungen Frau mit Notizblock. Auf der Rückseite steht: „Für Konrad, der mir das Sehen beigebracht hat. Miriam, Praktikum 2011.“",
+    "erkannt": "Ganz hinten in einer Schublade liegt ein Foto. Konrad, Jünger, neben einer jungen Frau mit Notizblock. Auf der Rückseite steht, für Konrad, der mir das Sehen beigebracht hat. Miriam, Praktikum 2011.",
+    "pruefen": false
+  },
+  "R1_P1_TASK": {
+    "datei": "sprache/R1_P1_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.75,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Womit wurde diese Wunde verursacht? Vergleiche den Befund mit den Gegenständen im Raum.",
+    "erkannt": "Womit wurde diese Wunde verursacht? Vergleiche den Befund mit den Gegenständen im Raum.",
+    "pruefen": false
+  },
+  "R1_P1_WRONG_LEITER": {
+    "datei": "sprache/R1_P1_WRONG_LEITER.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.75,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Holme der Leiter sind rechtwinklig. Im Befund steht sechzig Grad.",
+    "erkannt": "Die Holme der Leiter sind rechtwinklig. Im Befund steht 60 Grad.",
+    "pruefen": false
+  },
+  "R1_P1_WRONG_KANTE": {
+    "datei": "sprache/R1_P1_WRONG_KANTE.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.88,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Schreibtischkante ist abgerundet. Sie hinterlässt keinen scharfen Abdruck.",
+    "erkannt": "Die Schreibtischkante ist abgerundet. Sie hinterlässt keinen scharfen Abdruck.",
+    "pruefen": false
+  },
+  "R1_P1_WRONG_BUCH": {
+    "datei": "sprache/R1_P1_WRONG_BUCH.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.41,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein Buchrücken ist weich gerundet. Das passt nicht.",
+    "erkannt": "Ein Buchrücken ist weich gerundet. Das passt nicht.",
+    "pruefen": false
+  },
+  "R1_P1_SOLVED_01": {
+    "datei": "sprache/R1_P1_SOLVED_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.74,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein gleichseitiges Dreieck. Sechzig Grad, sechs Zentimeter. Das Prisma passt genau.",
+    "erkannt": "Ein gleichseitiges Dreieck. 60 Grad, 6 Zentimeter. Das Prisma passt genau.",
+    "pruefen": false
+  },
+  "R1_P1_SOLVED_02": {
+    "datei": "sprache/R1_P1_SOLVED_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.61,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Dann war das kein Sturz. Jemand hat ihn mit seinem eigenen Preis erschlagen und das Ding danach zurückgestellt. Verkehrt herum.",
+    "erkannt": "Dann war das kein Sturz. Jemand hat ihn mit seinem eigenen Preis erschlagen und das Ding danach zurückgestellt. Verkehrt herum.",
+    "pruefen": false
+  },
+  "R1_P2_TASK": {
+    "datei": "sprache/R1_P2_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.47,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Fallakte fragt: Wann starb Konrad Albers?",
+    "erkannt": "Die Fallakte fragt, wann starb Konrad Albers?",
+    "pruefen": false
+  },
+  "R1_P2_WRONG": {
+    "datei": "sprache/R1_P2_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.65,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Sieh dir die Kurve noch einmal genau an. Wann bricht sie ab?",
+    "erkannt": "Sieh dir die Kurve noch einmal genau an. Wann bricht sie ab?",
+    "pruefen": false
+  },
+  "R1_P2_SOLVED_01": {
+    "datei": "sprache/R1_P2_SOLVED_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.64,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "22:12 Uhr. Ab dann misst die Uhr nichts mehr.",
+    "erkannt": "22.12 Uhr. Ab dann misst die Uhr nichts mehr.",
+    "pruefen": false
+  },
+  "R1_P2_SOLVED_02": {
+    "datei": "sprache/R1_P2_SOLVED_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.53,
+    "wer": 0.036,
+    "versuche": 1,
+    "untertitel": "Und davor sieben Minuten lang steigender Puls, von zweiundsiebzig auf hundertachtundzwanzig. Wer von der Leiter fällt, regt sich nicht sieben Minuten vorher auf. Der hat mit jemandem gestritten.",
+    "erkannt": "Und davor sieben Minuten lang steigender Puls, von 72 auf 128. Wer von der Leiter fällt, regt sich nicht sieben Minuten vorher auf. Der hat mit jemandem gestritten.",
+    "pruefen": false
+  },
+  "R1_P3_WRONG": {
+    "datei": "sprache/R1_P3_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 1.19,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Falsche PIN.",
+    "erkannt": "Falsche PIN.",
+    "pruefen": false
+  },
+  "R1_P3_SOLVED": {
+    "datei": "sprache/R1_P3_SOLVED.mp3",
+    "sprecher": "ERZ",
+    "dauer": 8.5,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Bildschirm entsperrt sich. Ein E-Mail-Programm ist geöffnet, darin ein Entwurf. Dazu zwei Meldungen der Sicherheitsanlage.",
+    "erkannt": "Der Bildschirm entsperrt sich. Ein E-Mail-Programm ist geöffnet. Darin ein Entwurf. Dazu zwei Meldungen der Sicherheitsanlage.",
+    "pruefen": false
+  },
+  "R1_EMAIL": {
+    "datei": "sprache/R1_EMAIL.mp3",
+    "sprecher": "KON",
+    "dauer": 32.03,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "An das LKA Hamburg, Dezernat Kunstdelikte. Betreff: Verdacht auf Kunstfälschung, Los 47. Sehr geehrte Damen und Herren, ich muss Ihnen einen schwerwiegenden Verdacht melden. Das Gemälde „Nachtfähre“ von Johannes Kerber, das wir morgen versteigern wollen, ist nach einer Analyse meiner Restauratorin mit großer Wahrscheinlichkeit eine Fälschung. Ich habe Grund zu der Annahme, dass es nicht die erste ist. Ich bitte um einen Termin morgen früh. Bitte behandeln Sie die Sache vertraulich. Ich weiß noch nicht, wem in meinem Haus ich trauen kann, und",
+    "erkannt": "An das LKA Hamburg. Dezernat Kunstdelikte. Betreff? Verdacht auf Kunstfälschung. Los 47. Sehr geehrte Damen und Herren, ich muss Ihnen einen schwerwiegenden Verdacht melden. Das Gemälde Nachtfähre von Johannes Kerber, das wir morgen versteigern wollen, ist nach einer Analyse meiner Restauratorin mit großer Wahrscheinlichkeit eine Fälschung. Ich habe Grund zu der Annahme, dass es nicht die erste ist. Ich bitte um einen Termin morgen früh. Bitte behandeln Sie die Sache vertraulich. Ich weiß noch nicht, wem in meinem Haus ich trauen kann und...",
+    "pruefen": false
+  },
+  "R1_EMAIL_META": {
+    "datei": "sprache/R1_EMAIL_META.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.24,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Entwurf bricht mitten im Satz ab. Zuletzt gespeichert um 22:04 Uhr. Abgeschickt wurde er nie.",
+    "erkannt": "Der Entwurf bricht mitten im Satz ab. Zuletzt gespeichert um 22.04 Uhr. Abgeschickt wurde er nie.",
+    "pruefen": false
+  },
+  "R1_ALERTS": {
+    "datei": "sprache/R1_ALERTS.mp3",
+    "sprecher": "ERZ",
+    "dauer": 12.5,
+    "wer": 0.059,
+    "versuche": 1,
+    "untertitel": "Zwei Systemmeldungen. Erstens: „21:22 Uhr, Codeschloss Werkstatt, drei Fehlversuche.“ Zweitens: „Tresormodus aktiv. Ende: Samstag, 9 Uhr.“",
+    "erkannt": "Zwei Systemmeldungen. Erstens 21.22 Uhr, Kurdeschloss Werkstatt, drei Fehlversuche. Zweitens Tresormodus aktiv. Ende Samstag, 9 Uhr.",
+    "pruefen": false
+  },
+  "R1_P3_HAN": {
+    "datei": "sprache/R1_P3_HAN.mp3",
+    "sprecher": "HAN",
+    "dauer": 9.17,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Eine Fälschung. Da steckt irgendwo dein Motiv. Und um 21:22 wollte jemand in die Werkstatt, der den Code nicht kannte. Interessant.",
+    "erkannt": "Eine Fälschung. Da steckt irgendwo dein Motiv. Und um 21.22 Uhr wollte jemand in die Werkstatt, der den Code nicht kannte. Interessant.",
+    "pruefen": false
+  },
+  "R1_P4_NEEDLIGHT": {
+    "datei": "sprache/R1_P4_NEEDLIGHT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.31,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Zu dunkel. Da müsste man hineinleuchten.",
+    "erkannt": "Zu dunkel. Da müsste man hineinleuchten.",
+    "pruefen": false
+  },
+  "R1_P4_NEEDTOOL": {
+    "datei": "sprache/R1_P4_NEEDTOOL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.05,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Karte steckt zu tief. Du brauchst etwas Flaches und Langes.",
+    "erkannt": "Die Karte steckt zu tief. Du brauchst etwas Flaches und Langes.",
+    "pruefen": false
+  },
+  "R1_P5_WRONG": {
+    "datei": "sprache/R1_P5_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.65,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Rosette rührt sich nicht. Die Reihenfolge stimmt noch nicht.",
+    "erkannt": "Die Rosette rührt sich nicht. Die Reihenfolge stimmt noch nicht.",
+    "pruefen": false
+  },
+  "R1_P5_SOLVED": {
+    "datei": "sprache/R1_P5_SOLVED.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.73,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Mit einem leisen Klicken springt eine verborgene Lade auf. Darin liegt ein abgegriffenes Notizbuch aus Leder.",
+    "erkannt": "Mit einem leisen Klicken springt eine verborgene Lade auf. Darin liegt ein abgegriffenes Notizbuch aus Leder.",
+    "pruefen": false
+  },
+  "R1_NOTIZ_01": {
+    "datei": "sprache/R1_NOTIZ_01.mp3",
+    "sprecher": "KON",
+    "dauer": 5.14,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Neue Codes. Freitag, 21 Uhr 48. Nur für mich.",
+    "erkannt": "Neue Codes. Freitag, 21.48 Uhr. Nur für mich.",
+    "pruefen": false
+  },
+  "R1_NOTIZ_02": {
+    "datei": "sprache/R1_NOTIZ_02.mp3",
+    "sprecher": "KON",
+    "dauer": 4.84,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Werkstatt: Das Jahr, in dem man mich ehrte, von hinten gelesen.",
+    "erkannt": "Werkstatt, das Jahr, in dem man mich ehrte, von hinten gelesen.",
+    "pruefen": false
+  },
+  "R1_NOTIZ_03": {
+    "datei": "sprache/R1_NOTIZ_03.mp3",
+    "sprecher": "KON",
+    "dauer": 5.64,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Archiv: Elifs Weiß. Erst sein Zeichen, dann sein Jahrgang.",
+    "erkannt": "Archiv Elifs Weiss. Erst sein Zeichen, dann sein Jahrgang.",
+    "pruefen": false
+  },
+  "R1_NOTIZ_04": {
+    "datei": "sprache/R1_NOTIZ_04.mp3",
+    "sprecher": "KON",
+    "dauer": 3.81,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Zentrale: Lunds Konto. Die letzten sechs.",
+    "erkannt": "Zentrale, Lunds Konto, die letzten sechs.",
+    "pruefen": false
+  },
+  "R1_NOTIZ_05": {
+    "datei": "sprache/R1_NOTIZ_05.mp3",
+    "sprecher": "KON",
+    "dauer": 5.35,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Saal: Wie lange mein Haus schläft. Erst die Stunden, dann die Minuten.",
+    "erkannt": "Saal. Wie lange mein Haus schläft. Erst die Stunden, dann die Minuten.",
+    "pruefen": false
+  },
+  "R1_NOTIZ_06": {
+    "datei": "sprache/R1_NOTIZ_06.mp3",
+    "sprecher": "KON",
+    "dauer": 7.32,
+    "wer": 0.222,
+    "versuche": 3,
+    "untertitel": "Werkstatt, 21 Uhr 22. Drei Fehlversuche. Wer? V.? J.?",
+    "erkannt": "Werkstatt 21 Uhr 22. Drei Fehlversuche. Wer? Wau? Jod?",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R1_NOTIZ_07": {
+    "datei": "sprache/R1_NOTIZ_07.mp3",
+    "sprecher": "KON",
+    "dauer": 3.25,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Falls mir etwas zustößt: Folgen Sie den Brücken.",
+    "erkannt": "Falls mir etwas zustößt, folgen Sie den Brücken.",
+    "pruefen": false
+  },
+  "R1_NOTIZ_HAN": {
+    "datei": "sprache/R1_NOTIZ_HAN.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.5,
+    "wer": 0.067,
+    "versuche": 1,
+    "untertitel": "„Folgen Sie den Brücken.“ Er hat geahnt, dass ihm etwas passieren könnte. V. und J. sind wohl Viktor Wolff und Jonas. Der Partner und der Sohn. Behalten wir im Kopf.",
+    "erkannt": "Folgen Sie den Brücken. Er hat geahnt, dass ihm etwas passieren könnte. V und Jor sind wohl Viktor Wolf und Jonas, der Partner und der Sohn. Behalten wir im Kopf.",
+    "pruefen": false
+  },
+  "DOOR_WRONG": {
+    "datei": "sprache/DOOR_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.0,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Das Display blinkt rot. Falscher Code.",
+    "erkannt": "Das Display blinkt rot. Falscher Code.",
+    "pruefen": false
+  },
+  "DOOR_NOT_YET": {
+    "datei": "sprache/DOOR_NOT_YET.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.25,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Moment noch. Bevor du weitergehst, sollten wir hier alle Spuren sichern. Schau mal auf den Zähler.",
+    "erkannt": "Moment noch. Bevor du weitergehst, sollten wir hier alle Spuren sichern. Schau mal auf den Zähler.",
+    "pruefen": false
+  },
+  "R1_DOOR_OPEN": {
+    "datei": "sprache/R1_DOOR_OPEN.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.07,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein grünes Licht, ein schweres Klacken. Die Tür zur Werkstatt ist offen.",
+    "erkannt": "Ein grünes Licht, ein schweres Klacken. Die Tür zur Werkstatt ist offen.",
+    "pruefen": false
+  },
+  "R1_DOOR_NOBOOK": {
+    "datei": "sprache/R1_DOOR_NOBOOK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.46,
+    "wer": 0.111,
+    "versuche": 1,
+    "untertitel": "Ein Codeschloss. Ohne Konrads Eselsbrücke wäre das reines Raten.",
+    "erkannt": "Ein Kodeschloss. Ohne Konrads Eselsbrücke wäre das reines Raten.",
+    "pruefen": false
+  },
+  "R1_OUTRO": {
+    "datei": "sprache/R1_OUTRO.mp3",
+    "sprecher": "HAN",
+    "dauer": 14.39,
+    "wer": 0.051,
+    "versuche": 1,
+    "untertitel": "Gute Arbeit. Kein Unfall, sondern Mord, um 22:12. Konrad wollte eine Fälschung melden, sein Handy ist weg, und irgendwer hat eine Gästekarte verloren. Ich hab inzwischen mit Viktor Wolff gesprochen, dem Partner. Hör dir das mal an.",
+    "erkannt": "Gute Arbeit. Kein Unfall, sondern Mord um 22.12 Uhr. Konrad wollte eine Fälschung melden, sein Handy ist weg und irgendwer hat eine Gästekarte verloren. Ich habe inzwischen mit Viktor Wolf gesprochen, dem Partner. Hör dir das mal an.",
+    "pruefen": false
+  },
+  "ZW1_01": {
+    "datei": "sprache/ZW1_01.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.24,
+    "wer": 0.1,
+    "versuche": 1,
+    "untertitel": "Herr Wolff, wann haben Sie das Haus gestern Abend verlassen?",
+    "erkannt": "Herr Wolf, wann haben Sie das Haus gestern Abend verlassen?",
+    "pruefen": false
+  },
+  "ZW1_02": {
+    "datei": "sprache/ZW1_02.mp3",
+    "sprecher": "WOL",
+    "dauer": 5.02,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Gegen Viertel vor neun. Direkt nach der Vorbesichtigung. Ich war erschöpft.",
+    "erkannt": "Gegen Viertel vor neun, direkt nach der Vorbesichtigung. Ich war erschöpft.",
+    "pruefen": false
+  },
+  "ZW1_03": {
+    "datei": "sprache/ZW1_03.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.99,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Wussten Sie, dass Ihr Partner Zweifel an der „Nachtfähre“ hatte?",
+    "erkannt": "Wussten Sie, dass Ihr Partner Zweifel an der Nachtfähre hatte?",
+    "pruefen": false
+  },
+  "ZW1_04": {
+    "datei": "sprache/ZW1_04.mp3",
+    "sprecher": "WOL",
+    "dauer": 12.6,
+    "wer": 0.065,
+    "versuche": 1,
+    "untertitel": "Zweifel? Konrad hatte immer Zweifel. Das Bild hat ein Gutachten von Dr. Sander, der besten Kerber-Kennerin, die es gibt. Die Auktion findet statt. Konrad hätte gewollt, dass das Haus weiterlebt.",
+    "erkannt": "Zweifel? Konrad hatte immer Zweifel. Das Bild hat ein Gutachten von Dr. Sander, der besten Kerberkennerin, die es gibt. Die Auktion findet statt. Konrad hätte gewollt, dass das Haus weiterlebt.",
+    "pruefen": false
+  },
+  "ZW1_05": {
+    "datei": "sprache/ZW1_05.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.93,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Und wie steht es um das Haus? Finanziell, meine ich.",
+    "erkannt": "Und wie steht es um das Haus? Finanziell meine ich.",
+    "pruefen": false
+  },
+  "ZW1_06": {
+    "datei": "sprache/ZW1_06.mp3",
+    "sprecher": "WOL",
+    "dauer": 2.58,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Das tut hier nichts zur Sache. Sind wir fertig?",
+    "erkannt": "Das tut hier nichts zur Sache. Sind wir fertig?",
+    "pruefen": false
+  },
+  "ZW1_07": {
+    "datei": "sprache/ZW1_07.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.51,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Mann schwitzt, und das liegt nicht an der Heizung. Merk dir: Er sagt, er sei um Viertel vor neun gegangen.",
+    "erkannt": "Der Mann schwitzt und das liegt nicht an der Heizung. Merk dir, er sagt, er sei um viertel vor neun gegangen.",
+    "pruefen": false
+  },
+  "R2_INTRO_01": {
+    "datei": "sprache/R2_INTRO_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 15.59,
+    "wer": 0.053,
+    "versuche": 1,
+    "untertitel": "01:00 Uhr. Die Werkstatt unter dem Dach. Regen läuft über die Oberlichter, es riecht nach Terpentin und Firnis. Pinsel in Gläsern, eine abgedeckte Leinwand auf der Staffelei, an der Wand ein Schrank voller Farbpigmente. Hier arbeitet Elif Demir.",
+    "erkannt": "Die Werkstatt unter dem Dach. Regen läuft über die Oberlichter. Es riecht nach Terpentin und Firnis. Pinsel in Gläsern, eine abgedeckte Leinwand auf der Staffelei, an der Wand ein Schrank voller Farbpigmente. Hier arbeitet Elif Demir.",
+    "pruefen": false
+  },
+  "R2_GOAL": {
+    "datei": "sprache/R2_GOAL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.11,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Finde heraus, was Konrad über die „Nachtfähre“ wusste.",
+    "erkannt": "Finde heraus, was Konrad über die Nachtfähre wusste.",
+    "pruefen": false
+  },
+  "R2_LOOK_WERKBANK": {
+    "datei": "sprache/R2_LOOK_WERKBANK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.48,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Elifs Werkbank. Alles ordentlich, bis auf das Laborbuch, aus dem eine Seite herausgerissen wurde.",
+    "erkannt": "Elifs Werkbank. Alles ordentlich, bis auf das Laborbuch, aus dem eine Seite herausgerissen wurde.",
+    "pruefen": false
+  },
+  "R2_LOOK_LABORBUCH": {
+    "datei": "sprache/R2_LOOK_LABORBUCH.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.11,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die letzte beschriebene Seite fehlt. Aber auf der nächsten kann man die Eindrücke des Kugelschreibers noch erahnen.",
+    "erkannt": "Die letzte beschriebene Seite fehlt, aber auf der nächsten kann man die Eindrücke des Kugelschreibers noch erahnen.",
+    "pruefen": false
+  },
+  "R2_LOOK_BLEISTIFT": {
+    "datei": "sprache/R2_LOOK_BLEISTIFT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.91,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein weicher Bleistift, 6B. Ideal zum Schraffieren.",
+    "erkannt": "Ein weicher Bleistift 6B. Ideal zum Schraffieren.",
+    "pruefen": false
+  },
+  "R2_LOOK_UV": {
+    "datei": "sprache/R2_LOOK_UV.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.6,
+    "wer": 0.118,
+    "versuche": 1,
+    "untertitel": "Eine UV-Lampe. Damit sieht man, was dem bloßen Auge verborgen bleibt: Retuschen, Firnis, besondere Papiere.",
+    "erkannt": "Eine U-Wau-Lampe. Damit sieht man, was dem bloßen Auge verborgen bleibt. Retuschen, Firnis, besondere Papiere.",
+    "pruefen": false
+  },
+  "R2_TAKE_UV": {
+    "datei": "sprache/R2_TAKE_UV.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.44,
+    "wer": 0.0,
+    "versuche": 2,
+    "untertitel": "Die nimm mal mit. Sowas kann man immer brauchen.",
+    "erkannt": "Die nimm mal mit, sowas kann man immer brauchen.",
+    "pruefen": false
+  },
+  "R2_LOOK_STAFFELEI": {
+    "datei": "sprache/R2_LOOK_STAFFELEI.mp3",
+    "sprecher": "ERZ",
+    "dauer": 8.39,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Unter dem Tuch: ein kleines Stillleben mit Äpfeln, halb gereinigt. Elifs aktuelle Arbeit. Mit dem Fall hat es nichts zu tun.",
+    "erkannt": "Unter dem Tuch ein kleines Stillleben mit Äpfeln halb gereinigt. Elifs aktuelle Arbeit. Mit dem Fall hat es nichts zu tun.",
+    "pruefen": false
+  },
+  "R2_LOOK_RFA": {
+    "datei": "sprache/R2_LOOK_RFA.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.37,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein RFA-Handgerät, ein Röntgenfluoreszenz-Analysator. Es zeigt an, welche chemischen Elemente in einer Farbschicht stecken. Auf dem Display steht eine Liste mit Messnummern, ohne Namen.",
+    "erkannt": "Ein RFA-Handgerät, ein Röntgenfluoreszenz-Analysator. Es zeigt an, welche chemischen Elemente in einer Farbschicht stecken. Auf dem Display steht eine Liste mit Messnummern, ohne Namen.",
+    "pruefen": false
+  },
+  "R2_LOOK_SCHRANK": {
+    "datei": "sprache/R2_LOOK_SCHRANK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 12.44,
+    "wer": 0.065,
+    "versuche": 1,
+    "untertitel": "Der Pigmentschrank. Jedes Glas hat ein Etikett mit Namen, chemischen Elementen und dem Jahr, seit dem es das Pigment zu kaufen gibt. An der Tür klebt ein Zettel in Elifs Handschrift.",
+    "erkannt": "Der Pigmentschrank. Jedes Glas hat ein Etikett mit Namen, chemischen Elementen und dem Jahr, seitdem es das Pigment zu kaufen gibt. An der Tür klebt ein Zettel in Elifs Handschrift.",
+    "pruefen": false
+  },
+  "R2_REGEL": {
+    "datei": "sprache/R2_REGEL.mp3",
+    "sprecher": "ELI",
+    "dauer": 3.82,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Regel: Eine Farbschicht ist nie älter als ihr jüngstes Pigment.",
+    "erkannt": "Regel. Eine Farbschicht ist nie älter als ihr jüngstes Pigment.",
+    "pruefen": false
+  },
+  "R2_LOOK_PINNWAND": {
+    "datei": "sprache/R2_LOOK_PINNWAND.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.37,
+    "wer": 0.25,
+    "versuche": 3,
+    "untertitel": "Vier Mikroskop-Aufnahmen von Rissbildern. Darunter eine Karteikarte: „Craquelé, echt oder künstlich?“",
+    "erkannt": "Vier Mikroskopaufnahmen von Rissbildern, darunter eine Karteikarte, Krakle, echt oder künstlich.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R2_KRITERIEN": {
+    "datei": "sprache/R2_KRITERIEN.mp3",
+    "sprecher": "ELI",
+    "dauer": 20.2,
+    "wer": 0.068,
+    "versuche": 1,
+    "untertitel": "Echtes Alterscraquelé: ein unregelmäßiges Netz, die Schollen verschieden groß. Die Risse reichen bis in die Grundierung, die Kanten wölben sich leicht auf. Künstliches Craquelé, aus Ofen und Rollen: auffallend gleichmäßig. Risse nur im Firnis. Und meistens mit dunkler Tusche eingefärbt, damit sie alt aussehen.",
+    "erkannt": "Echtes Alters Krakkelee, ein unregelmäßiges Netz, die Schollen verschieden groß. Die Risse reichen bis in die Grundierung, die Kanten wölben sich leicht auf. Künstliches Krakkelee aus Ofen und Rollen, auffallend gleichmäßig. Risse nur im Firnis. Und meistens mit dunkler Tusche eingefärbt, damit sie alt aussehen.",
+    "pruefen": false
+  },
+  "R2_LOOK_OBERLICHT": {
+    "datei": "sprache/R2_LOOK_OBERLICHT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.23,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Über dir trommelt der Regen auf das Glas. Irgendwo da draußen ist die Elbe.",
+    "erkannt": "Über dir trommelt der Regen auf das Glas. Irgendwo da draußen ist die Elbe.",
+    "pruefen": false
+  },
+  "R2_OPT_VISITENKARTE": {
+    "datei": "sprache/R2_OPT_VISITENKARTE.mp3",
+    "sprecher": "ERZ",
+    "dauer": 12.3,
+    "wer": 0.045,
+    "versuche": 1,
+    "untertitel": "Eine Visitenkarte, halb verdeckt: „Henrik Lund, Maler und Konservator, København.“ Auf der Rückseite hat Elif notiert: „Hat 2022 ‚Bildnis M.‘ persönlich angeliefert.“",
+    "erkannt": "Eine Visitenkarte, halb verdeckt. Henrik Lund, Maler und Konservator, Kopenhagen. Auf der Rückseite hat Elif notiert. Hat 2022 Bildnis M persönlich angeliefert.",
+    "pruefen": false
+  },
+  "R2_P1_SOLVED": {
+    "datei": "sprache/R2_P1_SOLVED.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.55,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Du schraffierst vorsichtig über das Papier. Weiße Linien tauchen aus dem Grau auf.",
+    "erkannt": "Du schraffierst vorsichtig über das Papier. Weiße Linien tauchen aus dem Grau auf.",
+    "pruefen": false
+  },
+  "R2_LABOR": {
+    "datei": "sprache/R2_LABOR.mp3",
+    "sprecher": "ELI",
+    "dauer": 33.4,
+    "wer": 0.062,
+    "versuche": 1,
+    "untertitel": "Freitag, 17 Uhr 05. Los 47, „Nachtfähre“. Probe 47-A, Grundierung, Rand unten links: Messung 0347. Probe 47-B, Malschicht, Himmel: Messung 0348. Ergebnis 0347: Titan! Das kann nicht sein. 17 Uhr 30: K. informiert. Er sagt: zu niemandem ein Wort. Nachtrag: Dr. Sander hat am 18. November meine Laboruntersuchung abgelehnt. „Nicht nötig, die Fotos genügen.“",
+    "erkannt": "Freitag, 17.05 Uhr, Los 47, Nachtfähre. Probe 47a, Grundierung, Rand unten links, Messung 0347. Probe 47b, Malschicht, Himmel, Messung 0348. Ergebnis 0347, Titan. Das kann nicht sein. 17.30 Uhr, K. informiert. Er sagt, zu niemandem ein Wort. Nachtrag, Dr. Sander hat am 18. November meine Laboruntersuchung abgelehnt. Nicht nötig, die Fotos genügen.",
+    "pruefen": false
+  },
+  "R2_P1_HAN": {
+    "datei": "sprache/R2_P1_HAN.mp3",
+    "sprecher": "HAN",
+    "dauer": 8.9,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Gutachterin wollte das Bild nicht im Labor sehen? Bei vier Millionen? Das ist entweder sehr selbstbewusst. Oder sehr dumm. Oder etwas ganz anderes.",
+    "erkannt": "Die Gutachterin wollte das Bild nicht im Labor sehen? Bei vier Millionen? Das ist entweder sehr selbstbewusst. Oder sehr dumm. Oder etwas ganz anderes.",
+    "pruefen": false
+  },
+  "R2_P2_TASK": {
+    "datei": "sprache/R2_P2_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 9.07,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Datierungsassistent fragt: Was ist das frühestmögliche Entstehungsjahr für Messung 0347 und für Messung 0348?",
+    "erkannt": "Der Datierungsassistent fragt, was ist das frühestmögliche Entstehungsjahr für Messung 0347 und für Messung 0348?",
+    "pruefen": false
+  },
+  "R2_P2_WRONG": {
+    "datei": "sprache/R2_P2_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.45,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Assistent widerspricht: Das passt nicht zu allen gemessenen Elementen.",
+    "erkannt": "Der Assistent widerspricht. Das passt nicht zu allen gemessenen Elementen.",
+    "pruefen": false
+  },
+  "R2_P2_NOID": {
+    "datei": "sprache/R2_P2_NOID.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.31,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Welche Messungen gehören zur „Nachtfähre“? Ohne Elifs Notizen ist das nur eine Liste von Nummern.",
+    "erkannt": "Welche Messungen gehören zur Nachtfähre? Ohne Elifs Notizen ist das nur eine Liste von Nummern.",
+    "pruefen": false
+  },
+  "R2_P2_SOLVED_01": {
+    "datei": "sprache/R2_P2_SOLVED_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 10.47,
+    "wer": 0.059,
+    "versuche": 1,
+    "untertitel": "Der kleine Drucker surrt: „Befund Los 47. Grundierung frühestens 1921. Eine Entstehung im Jahr 1913 ist ausgeschlossen.“",
+    "erkannt": "Der kleine Drucker Surt befund Los 47, Grundierung frühestens 1921. Eine Entstehung im Jahr 1913 ist ausgeschlossen.",
+    "pruefen": false
+  },
+  "R2_P2_SOLVED_02": {
+    "datei": "sprache/R2_P2_SOLVED_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 13.24,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Farben obendrauf hätte es 1913 schon gegeben. Aber darunter steckt Titanweiß, und das gibt's erst seit 1921. Der Fälscher hat sauber gemalt, aber auf einem modernen Untergrund. Die „Nachtfähre“ ist falsch.",
+    "erkannt": "Die Farben obendrauf hätte es 1913 schon gegeben. Aber darunter steckt Titanweiß. Und das gibt's erst seit 1921. Der Fälscher hat sauber gemalt, aber auf einem modernen Untergrund. Die Nachtfähre ist falsch.",
+    "pruefen": false
+  },
+  "R2_P3_WRONG": {
+    "datei": "sprache/R2_P3_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.89,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Noch nicht ganz. Prüfe jedes Foto an allen drei Kriterien.",
+    "erkannt": "Noch nicht ganz. Prüfe jedes Foto an allen drei Kriterien.",
+    "pruefen": false
+  },
+  "R2_P3_SOLVED_01": {
+    "datei": "sprache/R2_P3_SOLVED_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 9.12,
+    "wer": 0.056,
+    "versuche": 1,
+    "untertitel": "Drei der vier Bilder zeigen dasselbe künstliche Rissmuster: „Hafenkräne“ von 2019, „Bildnis M.“ von 2022 und die „Nachtfähre“.",
+    "erkannt": "Drei der vier Bilder zeigen dasselbe künstliche Rissmuster. Hafenkräne von 2019, Bildnis M von 2022 und die Nachtfähre.",
+    "pruefen": false
+  },
+  "R2_P3_SOLVED_02": {
+    "datei": "sprache/R2_P3_SOLVED_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 9.23,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Drei Kerbers, ein Fälscher? Dann hat das Haus schon zweimal Fälschungen verkauft. „Nicht die erste“, hat Konrad in seiner Mail geschrieben. Er hat es geahnt.",
+    "erkannt": "Drei Kerbers? Ein Fälscher? Dann hat das Haus schon zweimal Fälschungen verkauft. Nicht die erste hat Konrad in seiner Mail geschrieben. Er hat es geahnt.",
+    "pruefen": false
+  },
+  "R2_ELIF_INTRO": {
+    "datei": "sprache/R2_ELIF_INTRO.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.33,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Dein Handy vibriert. 02:10 Uhr. Eine Sprachnachricht, von Hanne weitergeleitet.",
+    "erkannt": "Dein Handy vibriert. 2.10 Uhr. Eine Sprachnachricht von Hanne weitergeleitet.",
+    "pruefen": false
+  },
+  "R2_ELIF_01": {
+    "datei": "sprache/R2_ELIF_01.mp3",
+    "sprecher": "ELI",
+    "dauer": 9.73,
+    "wer": 0.038,
+    "versuche": 1,
+    "untertitel": "Hallo, hier ist Elif Demir. Ich hab gerade mein Handy angemacht und die Nachrichten von der Polizei gesehen. Ist das wahr? Herr Albers ist … Oh Gott.",
+    "erkannt": "Hallo, hier ist Elif Demir. Ich habe gerade mein Handy angemacht und die Nachrichten von der Polizei gesehen. Ist das wahr? Herr Albers ist... Oh Gott.",
+    "pruefen": false
+  },
+  "R2_ELIF_02": {
+    "datei": "sprache/R2_ELIF_02.mp3",
+    "sprecher": "ELI",
+    "dauer": 12.94,
+    "wer": 0.025,
+    "versuche": 1,
+    "untertitel": "Ich hatte das Handy aus, weil ich Angst hatte. Ich hab die „Nachtfähre“ untersucht. In der Grundierung ist Titanweiß, das Bild ist gefälscht. Herr Albers hat mich um halb acht nach Hause geschickt und gesagt, ich soll mit niemandem reden.",
+    "erkannt": "Ich hatte das Handy aus, weil ich Angst hatte. Ich habe die Nachtfähre untersucht. In der Grundierung ist Titanweiß, das Bild ist gefälscht. Herr Albers hat mich um halb acht nach Hause geschickt und gesagt, ich soll mit niemandem reden.",
+    "pruefen": false
+  },
+  "R2_ELIF_03": {
+    "datei": "sprache/R2_ELIF_03.mp3",
+    "sprecher": "ELI",
+    "dauer": 23.93,
+    "wer": 0.075,
+    "versuche": 1,
+    "untertitel": "Die alten Zustandsfotos von „Hafenkräne“ und „Bildnis M.“ hab ich am Dienstag rausgesucht. Dasselbe Rissmuster. Damals ist mir das nicht aufgefallen, ich hab ja nur Schäden dokumentiert. Die Seite aus dem Laborbuch hab ich mitgenommen. Ich wollte, dass es einen Beweis gibt, falls … Ich weiß auch nicht. Und dann ist da noch eine Nachricht von ihm auf meiner Mailbox, von 21:47. Ich schick sie Ihnen.",
+    "erkannt": "Die alten Zustandsfotos von Hafenkräne und Bildnis M habe ich am Dienstag rausgesucht. Dasselbe Rissmuster. Damals ist mir das nicht aufgefallen. Ich habe ja nur Schäden dokumentiert. Die Seite aus dem Laborbuch habe ich mitgenommen. Ich wollte, dass es einen Beweis gibt, falls... Ich weiß auch nicht. Und dann ist da noch eine Nachricht von ihm auf meiner Mailbox. Von 21.47 Uhr. Ich schicke sie Ihnen.",
+    "pruefen": false
+  },
+  "R2_KONRAD_MAILBOX": {
+    "datei": "sprache/R2_KONRAD_MAILBOX.mp3",
+    "sprecher": "KON",
+    "dauer": 12.45,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Elif, hier ist Albers. Jemand wollte vorhin in die Werkstatt, ohne den Code. Ich habe alles verschlossen. Sagen Sie niemandem etwas, auch Viktor nicht. Morgen früh klären wir das. Gute Nacht, Elif.",
+    "erkannt": "Elif, hier ist Albers. Jemand wollte vorhin in die Werkstatt, ohne den Code. Ich habe alles verschlossen. Sagen Sie niemandem etwas. Auch Viktor nicht. Morgen früh klären wir das. Gute Nacht, Elif.",
+    "pruefen": false
+  },
+  "R2_ELIF_HAN": {
+    "datei": "sprache/R2_ELIF_HAN.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.53,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Um 21:47 lebt er noch und hat Angst um seine Beweise. Und er traut seinem eigenen Partner nicht.",
+    "erkannt": "Um 21.47 Uhr lebt er noch und hat Angst um seine Beweise. Und er traut seinem eigenen Partner nicht.",
+    "pruefen": false
+  },
+  "R2_DOOR_OPEN": {
+    "datei": "sprache/R2_DOOR_OPEN.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.6,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Das Schloss gibt nach. Der Weg ins Archiv ist frei.",
+    "erkannt": "Das Schloss gibt nach. Der Weg ins Archiv ist frei.",
+    "pruefen": false
+  },
+  "R2_OUTRO": {
+    "datei": "sprache/R2_OUTRO.mp3",
+    "sprecher": "HAN",
+    "dauer": 9.52,
+    "wer": 0.077,
+    "versuche": 1,
+    "untertitel": "Das Bild ist gefälscht, und vermutlich zwei weitere auch. Ich hab inzwischen Dr. Sander erreicht, die Gutachterin. Im Hotel. Ich hab sie aus dem Bett geklingelt.",
+    "erkannt": "Das Bild ist gefälscht und vermutlich zwei weitere auch. Ich habe inzwischen Dr. Sander erreicht, die Gutachterin. Im Hotel. Ich habe sie aus dem Bett geklingelt.",
+    "pruefen": false
+  },
+  "ZW2_01": {
+    "datei": "sprache/ZW2_01.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.92,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Frau Dr. Sander, Sie waren gestern Abend bei der Vorbesichtigung. Wann sind Sie gegangen?",
+    "erkannt": "Frau Dr. Sander, Sie waren gestern Abend bei der Vorbesichtigung. Wann sind Sie gegangen?",
+    "pruefen": false
+  },
+  "ZW2_02": {
+    "datei": "sprache/ZW2_02.mp3",
+    "sprecher": "SAN",
+    "dauer": 9.12,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Gegen fünf vor neun. Ich habe mich ganz ordentlich auf der Gästeliste ausgetragen. Dann bin ich zu Fuß ins Hotel. Um Viertel nach neun war ich auf meinem Zimmer.",
+    "erkannt": "Gegen fünf vor neun. Ich habe mich ganz ordentlich auf der Gästeliste ausgetragen. Dann bin ich zu Fuß ins Hotel. Um Viertel nach neun war ich auf meinem Zimmer.",
+    "pruefen": false
+  },
+  "ZW2_03": {
+    "datei": "sprache/ZW2_03.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.05,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Herr Albers hatte Zweifel an der Echtheit der „Nachtfähre“.",
+    "erkannt": "Herr Albers hatte Zweifel an der Echtheit der Nachtfähre.",
+    "pruefen": false
+  },
+  "ZW2_04": {
+    "datei": "sprache/ZW2_04.mp3",
+    "sprecher": "SAN",
+    "dauer": 8.48,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Konrad hatte bei jedem großen Bild Lampenfieber. Mein Gutachten ist unangreifbar. Ich kenne Kerbers Werk wie kein anderer Mensch.",
+    "erkannt": "Konrad hatte bei jedem großen Bild Lampenfieber. Mein Gutachten ist unangreifbar. Ich kenne Kerbers Werk wie kein anderer Mensch.",
+    "pruefen": false
+  },
+  "ZW2_05": {
+    "datei": "sprache/ZW2_05.mp3",
+    "sprecher": "HAN",
+    "dauer": 1.96,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Sie standen sich nahe, Sie und Herr Albers?",
+    "erkannt": "Sie standen sich nahe, sie und Herr Albers?",
+    "pruefen": false
+  },
+  "ZW2_06": {
+    "datei": "sprache/ZW2_06.mp3",
+    "sprecher": "SAN",
+    "dauer": 8.39,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Er war mein Mentor. Mein erster Lehrer. Es ist furchtbar. Wirklich furchtbar. Brauchen Sie noch etwas? Ich bin sehr müde.",
+    "erkannt": "Er war mein Mentor, mein erster Lehrer. Es ist furchtbar, wirklich furchtbar. Brauchen Sie noch etwas? Ich bin sehr müde.",
+    "pruefen": false
+  },
+  "ZW2_07": {
+    "datei": "sprache/ZW2_07.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.29,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Abgang 20:55, ab 21:15 im Hotel. Notier dir das.",
+    "erkannt": "Abgang 20.55 Uhr ab 21.15 Uhr im Hotel. Notier dir das.",
+    "pruefen": false
+  },
+  "R3_INTRO_01": {
+    "datei": "sprache/R3_INTRO_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 14.13,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "02:30 Uhr. Das Archiv. Neonröhren flackern über endlosen Rollregalen. Auf dem Leuchttisch liegt eine aufgeschlagene Akte: „Los 47, Provenienz“. Konrad hat hier angefangen zu suchen. Du machst weiter.",
+    "erkannt": "2.30 Uhr. Das Archiv. Neonröhren flackern über endlosen Rollregalen. Auf dem Leuchttisch liegt eine aufgeschlagene Akte. Los 47, Provenienz. Konrad hat hier angefangen zu suchen. Du machst weiter.",
+    "pruefen": false
+  },
+  "R3_GOAL": {
+    "datei": "sprache/R3_GOAL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.2,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Finde heraus, woher die „Nachtfähre“ angeblich stammt und wer daran verdient.",
+    "erkannt": "Finde heraus, woher die Nachtfähre angeblich stammt und wer daran verdient.",
+    "pruefen": false
+  },
+  "R3_LOOK_LEUCHTTISCH": {
+    "datei": "sprache/R3_LOOK_LEUCHTTISCH.mp3",
+    "sprecher": "ERZ",
+    "dauer": 15.09,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Provenienzakte von Los 47: ein Brief von 1938, Dr. Sanders Gutachten und der Einlieferungsvertrag. Auf dem Brief klebt Konrads Haftnotiz: „Mit Brandes-Originalen vergleichen! Register B.“",
+    "erkannt": "Die Provenienzakte von Los 47, ein Brief von 1938, Dr. Sanders Gutachten und der Einlieferungsvertrag. Auf dem Brief klebt Konrads Haftnotiz mit Brandes originalen Vergleichen. Register B.",
+    "pruefen": false
+  },
+  "R3_LOOK_BRIEF": {
+    "datei": "sprache/R3_LOOK_BRIEF.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.94,
+    "wer": 0.037,
+    "versuche": 1,
+    "untertitel": "Ein Brief der Kunsthandlung Carl Brandes vom 3. Mai 1938. Er soll belegen, dass die „Nachtfähre“ damals an eine dänische Sammlerin verkauft wurde: Ingrid Lund aus Kopenhagen.",
+    "erkannt": "Ein Brief der Kunsthandlung Karl Brandes vom 3. Mai 1938. Er soll belegen, dass die Nachtfähre damals an eine dänische Sammlerin verkauft wurde, Ingrid Lund aus Kopenhagen.",
+    "pruefen": false
+  },
+  "R3_LOOK_GUTACHTEN": {
+    "datei": "sprache/R3_LOOK_GUTACHTEN.mp3",
+    "sprecher": "ERZ",
+    "dauer": 8.71,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Dr. Sanders Gutachten, vier Seiten voller Begeisterung. Der letzte Satz: „Ein Hauptwerk, dessen Echtheit außer Zweifel steht.“",
+    "erkannt": "Dr. Sanders' Gutachten, vier Seiten voller Begeisterung. Der letzte Satz, ein Hauptwerk, dessen Echtheit außer Zweifel steht.",
+    "pruefen": false
+  },
+  "R3_LOOK_REGISTER_B": {
+    "datei": "sprache/R3_LOOK_REGISTER_B.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.74,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Im Hängeregister B liegt ein echter Brief der Kunsthandlung Brandes von 1937, vergilbt und brüchig.",
+    "erkannt": "Im Hängeregister B liegt ein echter Brief der Kunsthandlung Brandes von 1937, vergilbt und brüchig.",
+    "pruefen": false
+  },
+  "R3_LOOK_SPICKZETTEL": {
+    "datei": "sprache/R3_LOOK_SPICKZETTEL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.44,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "An der Wand hängt Konrads Spickzettel: „Datierungshilfen Provenienzforschung“.",
+    "erkannt": "An der Wand hängt Konrads Spickzettel. Datierungshilfen, Provenienzforschung.",
+    "pruefen": false
+  },
+  "R3_SPICK": {
+    "datei": "sprache/R3_SPICK.mp3",
+    "sprecher": "KON",
+    "dauer": 36.37,
+    "wer": 0.132,
+    "versuche": 1,
+    "untertitel": "Postleitzahlen: vor 1941 keine. 1941 zweistellige Leitgebiete. 1962 vierstellig, zum Beispiel 2000 Hamburg. Seit dem 1. Juli 1993 fünfstellig. Papier: optische Aufheller ab etwa 1950. Unter UV-Licht leuchtet modernes Papier hell bläulich-weiß, altes Papier bleibt matt. Reichsmark: 1924 bis 1948. „Fernruf“ heißt Telefon und war bis in die Fünfzigerjahre gebräuchlich.",
+    "erkannt": "Postleitzahlen. Vor 1941 keine. 1941 zweistellige Leitgebiete. 1962 vierstellig, zum Beispiel 2000 Hamburg. Seit dem 1. Juli 1993 fünfstellig. Papier, optische Aufheller ab etwa 1950. Unter U-Waulicht leuchtet modernes Papier hellbläulich-weiß. Altes Papier bleibt matt. Reichsmark 1924 bis 1948. Fernruf heißt Telefon und war bis in die 50er Jahre gebräuchlich.",
+    "pruefen": false
+  },
+  "R3_LOOK_REGISTER_E": {
+    "datei": "sprache/R3_LOOK_REGISTER_E.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.99,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Hängeregister „Einlieferungen Kerber“: acht Verträge aus den letzten zehn Jahren.",
+    "erkannt": "Hängeregister-Einlieferungen Kerber, acht Verträge aus den letzten zehn Jahren.",
+    "pruefen": false
+  },
+  "R3_LOOK_VERTRAG7": {
+    "datei": "sprache/R3_LOOK_VERTRAG7.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.37,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Auf dem Vertrag der „Nachtfähre“ klebt eine Haftnotiz von Konrad: „Konto prüfen! Wo noch?“",
+    "erkannt": "Auf dem Vertrag der Nachtfähre klebt eine Haftnotiz von Konrad. Konto prüfen. Wo noch?",
+    "pruefen": false
+  },
+  "R3_LOOK_CVR": {
+    "datei": "sprache/R3_LOOK_CVR.mp3",
+    "sprecher": "ERZ",
+    "dauer": 12.62,
+    "wer": 0.077,
+    "versuche": 1,
+    "untertitel": "Ein Fax aus Dänemark, gestern um 16:40 eingegangen: ein Auszug aus dem dänischen Unternehmensregister. Konrad hat am Rand übersetzt: „tidligere navn heißt früherer Name“.",
+    "erkannt": "Ein Fax aus Dänemark, gestern um 16.40 Uhr eingegangen, ein Auszug aus dem dänischen Unternehmensregister. Konrad hat am Rand übersetzt, Tiedligere Narven heißt früherer Name.",
+    "pruefen": false
+  },
+  "R3_CVR": {
+    "datei": "sprache/R3_CVR.mp3",
+    "sprecher": "ERZ",
+    "dauer": 13.41,
+    "wer": 0.28,
+    "versuche": 3,
+    "untertitel": "Lund Kunst ApS. Früherer Name: Nordisk Kunstforvaltning ApS, umbenannt im Juni 2021. Direktor: Henrik Lund. Zweck: Handel mit Kunst und Antiquitäten.",
+    "erkannt": "Lund Kunst APS, früherer Name, Nordisk Kunstvorwaltning APS, umbenannt im Juni 2021. Direktor Henrik Lund, Zweck, Handel mit Kunst und Antiquitäten.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R3_LOOK_WERKVERZEICHNIS": {
+    "datei": "sprache/R3_LOOK_WERKVERZEICHNIS.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.39,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "„Johannes Kerber, Werkverzeichnis“, von Dr. Miriam Sander, 2016. Auf der ersten Seite eine Widmung: „Für Henrik. Ohne dich gäbe es dieses Buch nicht.“",
+    "erkannt": "Johannes Kerber, Werkverzeichnis von Dr. Miriam Sander, 2016. Auf der ersten Seite eine Widmung für Henrik. Ohne dich gäbe es dieses Buch nicht.",
+    "pruefen": false
+  },
+  "R3_LOOK_GAESTE2022": {
+    "datei": "sprache/R3_LOOK_GAESTE2022.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.05,
+    "wer": 0.048,
+    "versuche": 1,
+    "untertitel": "Die Gästeliste der Vorbesichtigung von 2022, als „Bildnis M.“ versteigert wurde. Eine Zeile fällt auf: „Dr. Miriam Sander, Begleitung: Henrik Lund.“",
+    "erkannt": "Die Gästeliste der Vorbesichtigung von 2022, als Bildnis M versteigert wurde. Eine Zeile fällt auf. Dr. Miriam Sander, Begleitung, Henrik Lund.",
+    "pruefen": false
+  },
+  "R3_P1_TASK": {
+    "datei": "sprache/R3_P1_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.75,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Finde zwei Beweise dafür, dass dieser Brief nicht aus dem Jahr 1938 stammen kann.",
+    "erkannt": "Finde zwei Beweise dafür, dass dieser Brief nicht aus dem Jahr 1938 stammen kann.",
+    "pruefen": false
+  },
+  "R3_P1_DATUM": {
+    "datei": "sprache/R3_P1_DATUM.mp3",
+    "sprecher": "ERZ",
+    "dauer": 2.01,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Das Datum allein verrät nichts.",
+    "erkannt": "Das Datum allein verrät nichts.",
+    "pruefen": false
+  },
+  "R3_P1_RM": {
+    "datei": "sprache/R3_P1_RM.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.74,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Reichsmark. 1938 völlig korrekt.",
+    "erkannt": "Reichsmark. 1938 völlig korrekt.",
+    "pruefen": false
+  },
+  "R3_P1_FERNRUF": {
+    "datei": "sprache/R3_P1_FERNRUF.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.61,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "„Fernruf“ sagte man 1938 tatsächlich. Das passt.",
+    "erkannt": "Fernruf sagte man 1938 tatsächlich. Das passt.",
+    "pruefen": false
+  },
+  "R3_P1_FRU": {
+    "datei": "sprache/R3_P1_FRU.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.69,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "„Fru“ ist die dänische Anrede für eine Frau. Passt.",
+    "erkannt": "Fru ist die dänische Anrede für eine Frau. Passt.",
+    "pruefen": false
+  },
+  "R3_P1_UNTERSCHRIFT": {
+    "datei": "sprache/R3_P1_UNTERSCHRIFT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.77,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Unterschrift sieht der auf dem echten Brief zum Verwechseln ähnlich. Damit lässt sich nichts beweisen.",
+    "erkannt": "Die Unterschrift sieht der auf dem echten Brief zum Verwechseln ähnlich. Damit lässt sich nichts beweisen.",
+    "pruefen": false
+  },
+  "R3_P1_PLZ": {
+    "datei": "sprache/R3_P1_PLZ.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.92,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "„20457 Hamburg“. Fünfstellige Postleitzahlen gibt es erst seit 1993. Auf dem echten Brief von 1937 steht „Hamburg 11“.",
+    "erkannt": "2 0 4 5 7 Hamburg. Fünfstellige Postleitzahlen gibt es erst seit 1993. Auf dem echten Brief von 1937 steht Hamburg 11.",
+    "pruefen": false
+  },
+  "R3_P1_UV_FAKE": {
+    "datei": "sprache/R3_P1_UV_FAKE.mp3",
+    "sprecher": "ERZ",
+    "dauer": 12.32,
+    "wer": 0.182,
+    "versuche": 3,
+    "untertitel": "Unter dem UV-Licht leuchtet der angebliche Brief von 1938 hell bläulich-weiß. Optische Aufheller. Dieses Papier wurde nach 1950 hergestellt.",
+    "erkannt": "Unter dem U-Wau-Licht leuchtet der angebliche Brief von 1938 hellbläulich-weiß. Optische Aufheller. Dieses Papier wurde nach 1950 hergestellt.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R3_P1_UV_REAL": {
+    "datei": "sprache/R3_P1_UV_REAL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.89,
+    "wer": 0.111,
+    "versuche": 1,
+    "untertitel": "Der echte Brief von 1937 bleibt unter UV-Licht matt und gelblich. So sieht altes Papier aus.",
+    "erkannt": "Der echte Brief von 1937 bleibt unter Uwau-Licht matt und gelblich. So sieht altes Papier aus.",
+    "pruefen": false
+  },
+  "R3_P1_NOUV": {
+    "datei": "sprache/R3_P1_NOUV.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.49,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Mit bloßem Auge sieht das Papier alt aus. Aber das muss nichts heißen.",
+    "erkannt": "Mit bloßem Auge sieht das Papier alt aus. Aber das muss nichts heißen.",
+    "pruefen": false
+  },
+  "R3_P1_SOLVED": {
+    "datei": "sprache/R3_P1_SOLVED.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.83,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Eine Postleitzahl von 1993 und Papier aus der Nachkriegszeit auf einem Brief von 1938. Die ganze Herkunftsgeschichte ist erfunden. Wer erfindet so etwas? Und für wen?",
+    "erkannt": "Eine Postleitzahl von 1993 und Papier aus der Nachkriegszeit auf einem Brief von 1938. Die ganze Herkunftsgeschichte ist erfunden. Wer erfindet so etwas und für wen?",
+    "pruefen": false
+  },
+  "R3_P2_TASK": {
+    "datei": "sprache/R3_P2_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.76,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Welche drei Einlieferungen stammen aus derselben Quelle wie die „Nachtfähre“?",
+    "erkannt": "Welche drei Einlieferungen stammen aus derselben Quelle wie die Nachtfähre?",
+    "pruefen": false
+  },
+  "R3_P2_WRONG": {
+    "datei": "sprache/R3_P2_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.32,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Das passt noch nicht. Namen kann man ändern. Was ändert sich nicht so leicht?",
+    "erkannt": "Das passt noch nicht. Namen kann man ändern. Was ändert sich nicht so leicht?",
+    "pruefen": false
+  },
+  "R3_P2_SOLVED_01": {
+    "datei": "sprache/R3_P2_SOLVED_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 14.72,
+    "wer": 0.259,
+    "versuche": 3,
+    "untertitel": "Drei Verträge, ein Konto. „Hafenkräne“ 2019, damals noch über eine Firma namens Nordisk Kunstforvaltning. „Bildnis M.“ 2022 und die „Nachtfähre“, beide über Lund Kunst ApS.",
+    "erkannt": "Drei Verträge, ein Konto. Hafenkräne 2019, damals noch über eine Firma namens Nordisk Kunstvorwaltning. Bildnis M 2022 und die Nachtfähre, beide über Lundkunst APS.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R3_P2_SOLVED_02": {
+    "datei": "sprache/R3_P2_SOLVED_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.18,
+    "wer": 0.059,
+    "versuche": 1,
+    "untertitel": "Genau die drei mit dem künstlichen Craquelé. Jetzt brauchen wir nur noch das Gesicht hinter dem Konto.",
+    "erkannt": "Genau die drei mit dem künstlichen Croquelet. Jetzt brauchen wir nur noch das Gesicht hinter dem Konto.",
+    "pruefen": false
+  },
+  "R3_P3_TASK": {
+    "datei": "sprache/R3_P3_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.16,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Verbinde Dr. Miriam Sander mit den drei gefälschten Bildern. Wähle für jede Verbindung einen Beweis.",
+    "erkannt": "Verbinde Dr. Miriam Sander mit den drei gefälschten Bildern. Wähle für jede Verbindung einen Beweis.",
+    "pruefen": false
+  },
+  "R3_P3_WRONG": {
+    "datei": "sprache/R3_P3_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 2.53,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Diese Verbindung lässt sich so nicht belegen.",
+    "erkannt": "Diese Verbindung lässt sich so nicht belegen.",
+    "pruefen": false
+  },
+  "R3_P3_SOLVED": {
+    "datei": "sprache/R3_P3_SOLVED.mp3",
+    "sprecher": "HAN",
+    "dauer": 17.12,
+    "wer": 0.043,
+    "versuche": 1,
+    "untertitel": "Sander bestätigt die Bilder als echt, ihr Lebensgefährte liefert sie ein, und das Geld landet auf seinem Konto. 1,2 Millionen, 2,4 Millionen, und morgen sollten noch mal vier dazukommen. Wenn die „Nachtfähre“ auffliegt, fliegt alles auf. Das ist ein Motiv. Ein verdammt gutes.",
+    "erkannt": "Sander bestätigt die Bilder als echt, ihr Lebensgefährte liefert sie ein und das Geld landet auf seinem Konto. 1,2 Millionen, 2,4 Millionen und morgen sollten nochmal vier dazukommen. Wenn die Nachtfähre auffliegt, fliegt alles auf. Das ist ein Motiv. Ein verdammt gutes.",
+    "pruefen": false
+  },
+  "R3_OPT_BANK": {
+    "datei": "sprache/R3_OPT_BANK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 13.92,
+    "wer": 0.031,
+    "versuche": 1,
+    "untertitel": "Ein Schreiben der Elbe-Kreditbank an Viktor Wolff: Ein Darlehen über 2,1 Millionen Euro ist am 31. Dezember fällig. Mit Bleistift darauf: „Rückruf Frau Krüger, Freitag 20:45. Verlängerung?!“",
+    "erkannt": "Ein Schreiben der Elbe-Kreditbank an Viktor Wolf, ein Darlehen über 2,1 Millionen Euro, ist am 31. Dezember fällig. Mit Bleistift darauf, Rückruf Frau Krüger, Freitag 20.45 Uhr. Verlängerung",
+    "pruefen": false
+  },
+  "R3_OPT_BANK_HAN": {
+    "datei": "sprache/R3_OPT_BANK_HAN.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.46,
+    "wer": 0.043,
+    "versuche": 1,
+    "untertitel": "Darum hat Wolff gelogen. Um Viertel vor neun saß er nicht im Auto, sondern am Telefon mit seiner Bank. Peinlich, aber kein Mord.",
+    "erkannt": "Darum hat Wolf gelogen. Um viertel vor neun saß er nicht im Auto, sondern am Telefon mit seiner Bank. Peinlich, aber kein Mord.",
+    "pruefen": false
+  },
+  "R3_OPT_INVEST": {
+    "datei": "sprache/R3_OPT_INVEST.mp3",
+    "sprecher": "ERZ",
+    "dauer": 12.14,
+    "wer": 0.083,
+    "versuche": 1,
+    "untertitel": "Ein Angebot der NordInvest Kunst GmbH an Jonas Albers: sechs Millionen Euro für einundfünfzig Prozent des Auktionshauses. Quer darüber in Konrads Handschrift: „NIEMALS.“",
+    "erkannt": "Ein Angebot der Nordinvest Kunst GmbH an Jonas Albers. 6 Millionen Euro für 51 Prozent des Auktionshauses. Quer darüber in Konrads Handschrift. Niemals.",
+    "pruefen": false
+  },
+  "R3_OPT_INVEST_HAN": {
+    "datei": "sprache/R3_OPT_INVEST_HAN.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.24,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Daher der Streit. Der Sohn wollte verkaufen, der Vater nicht.",
+    "erkannt": "Daher der Streit. Der Sohn wollte verkaufen, der Vater nicht.",
+    "pruefen": false
+  },
+  "R3_OPT_EINBRUCH": {
+    "datei": "sprache/R3_OPT_EINBRUCH.mp3",
+    "sprecher": "ERZ",
+    "dauer": 10.48,
+    "wer": 0.05,
+    "versuche": 1,
+    "untertitel": "Eine Anzeige von 2011: Einbruch ins Auktionshaus, die Täter kannten den Tresorcode. Daneben Konrads Notiz: „Nie wieder Codes auf Papier.“",
+    "erkannt": "Eine Anzeige von 2011. Einbruch ins Auktionshaus. Die Täter kannten den Tresorkod. Daneben Konrads Notiz. Nie wieder Codes auf Papier.",
+    "pruefen": false
+  },
+  "R3_OPT_EINBRUCH_HAN": {
+    "datei": "sprache/R3_OPT_EINBRUCH_HAN.mp3",
+    "sprecher": "HAN",
+    "dauer": 1.61,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Daher also die Eselsbrücken.",
+    "erkannt": "Daher also die Eselsbrücken.",
+    "pruefen": false
+  },
+  "R3_DOOR_OPEN": {
+    "datei": "sprache/R3_DOOR_OPEN.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.46,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Sechs Ziffern, ein Summen. Die Sicherheitszentrale im Untergeschoss ist offen.",
+    "erkannt": "Sechs Ziffern, ein Summen. Die Sicherheitszentrale im Untergeschoss ist offen.",
+    "pruefen": false
+  },
+  "R3_OUTRO": {
+    "datei": "sprache/R3_OUTRO.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.45,
+    "wer": 0.059,
+    "versuche": 1,
+    "untertitel": "Wir haben ein Motiv. Jetzt brauchen wir die Gelegenheit. Ich hab noch mal mit Jonas Albers gesprochen.",
+    "erkannt": "Wir haben ein Motiv. Jetzt brauchen wir die Gelegenheit. Ich habe noch mal mit Jonas Albers gesprochen.",
+    "pruefen": false
+  },
+  "ZW3_01": {
+    "datei": "sprache/ZW3_01.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.37,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Herr Albers, Sie haben sich gestern Abend mit Ihrem Vater gestritten.",
+    "erkannt": "Herr Albers, Sie haben sich gestern Abend mit Ihrem Vater gestritten.",
+    "pruefen": false
+  },
+  "ZW3_02": {
+    "datei": "sprache/ZW3_02.mp3",
+    "sprecher": "JON",
+    "dauer": 15.49,
+    "wer": 0.07,
+    "versuche": 1,
+    "untertitel": "Ja. Okay? Ja. Es ging um das Angebot von NordInvest. Das Haus ist pleite. Viktor weiß das, ich weiß das. Nur Papa wollte es nicht wahrhaben. Ich hab „Du ruinierst alles“ gesagt. Das war das Letzte, was ich zu ihm gesagt hab.",
+    "erkannt": "Ja, okay? Ja, es ging um das Angebot von Nord & West. Das Haus ist pleite. Victor weiß das, ich weiß das. Nur Papa wollte es nicht wahrhaben. Ich hab du ruinierst alles gesagt. Das war das Letzte, was ich zu ihm gesagt hab.",
+    "pruefen": false
+  },
+  "ZW3_03": {
+    "datei": "sprache/ZW3_03.mp3",
+    "sprecher": "HAN",
+    "dauer": 1.12,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Wann sind Sie gegangen?",
+    "erkannt": "Wann sind Sie gegangen?",
+    "pruefen": false
+  },
+  "ZW3_04": {
+    "datei": "sprache/ZW3_04.mp3",
+    "sprecher": "JON",
+    "dauer": 2.64,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Kurz nach halb zehn. Ich bin direkt nach Hause.",
+    "erkannt": "Kurz nach halb zehn. Ich bin direkt nach Hause.",
+    "pruefen": false
+  },
+  "ZW3_05": {
+    "datei": "sprache/ZW3_05.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.53,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Nachtwächter sagt, Sie waren um 22:35 noch einmal im Haus.",
+    "erkannt": "Der Nachtwächter sagt, sie waren um 22.35 Uhr noch einmal im Haus.",
+    "pruefen": false
+  },
+  "ZW3_06": {
+    "datei": "sprache/ZW3_06.mp3",
+    "sprecher": "JON",
+    "dauer": 10.35,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ja. Mein Laptop. Ich hatte ihn in meinem Büro vergessen. Ich war drei Minuten drin und bin nicht hochgegangen. Hätte ich doch nur … Ich hab's nicht gesagt, weil ich wusste, wie das aussieht.",
+    "erkannt": "Ja, mein Laptop. Ich hatte ihn in meinem Büro vergessen. Ich war drei Minuten drin und bin nicht hochgegangen. Hätte ich doch nur... Ich hab's nicht gesagt, weil ich wusste, wie das aussieht.",
+    "pruefen": false
+  },
+  "ZW3_07": {
+    "datei": "sprache/ZW3_07.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.14,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Noch etwas. Ist Ihnen bei der Vorbesichtigung etwas aufgefallen?",
+    "erkannt": "Noch etwas. Ist Ihnen bei der Vorbesichtigung etwas aufgefallen?",
+    "pruefen": false
+  },
+  "ZW3_08": {
+    "datei": "sprache/ZW3_08.mp3",
+    "sprecher": "JON",
+    "dauer": 12.34,
+    "wer": 0.091,
+    "versuche": 1,
+    "untertitel": "Papa hat Dr. Sander gegen acht beiseitegenommen. Ich hab nur Fetzen gehört. „Frau Demir hat die Farbschichten untersucht.“ Und: „Morgen um neun, in meinem Büro, mit meinem Anwalt.“ Sie war danach ziemlich blass.",
+    "erkannt": "Papa hat Dr. Sander gegen Acht beiseite genommen. Ich habe nur Fetzen gehört. Frau Demir hat die Farbschichten untersucht. Und morgen um neun, in meinem Büro, mit meinem Anwalt. Sie war danach ziemlich blass.",
+    "pruefen": false
+  },
+  "ZW3_09": {
+    "datei": "sprache/ZW3_09.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.31,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Sander wusste also, dass Konrad Bescheid wusste. Spannend.",
+    "erkannt": "Sander wusste also, dass Konrad Bescheid wusste. Spannend.",
+    "pruefen": false
+  },
+  "R4_INTRO_01": {
+    "datei": "sprache/R4_INTRO_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 9.01,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "04:00 Uhr. Die Sicherheitszentrale im Untergeschoss. Eine Wand aus Monitoren, ein Serverschrank voller blinkender Lämpchen, das Brummen der Lüftung.",
+    "erkannt": "Vier Uhr. Die Sicherheitszentrale im Untergeschoss. Eine Wand aus Monitoren, ein Serverschrank voller blinkender Lämpchen, das Brummen der Lüftung.",
+    "pruefen": false
+  },
+  "R4_INTRO_02": {
+    "datei": "sprache/R4_INTRO_02.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.97,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Kaum fällt die Tür hinter dir ins Schloss, flackert das Licht und erlischt. Stromausfall. Der Sturm. Nur ein grünes Notlicht glimmt, und irgendwo piept eine Notstromanlage.",
+    "erkannt": "Kaum fällt die Tür hinter dir ins Schloss, flackert das Licht und erlischt. Stromausfall, der Sturm. Nur ein grünes Notlicht glimmt und irgendwo piept eine Notstromanlage.",
+    "pruefen": false
+  },
+  "R4_GOAL": {
+    "datei": "sprache/R4_GOAL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.07,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Finde heraus, wer um 22:12 im Haus war.",
+    "erkannt": "Finde heraus, wer um 22.12 Uhr im Haus war.",
+    "pruefen": false
+  },
+  "R4_BERND_PHONE": {
+    "datei": "sprache/R4_BERND_PHONE.mp3",
+    "sprecher": "BER",
+    "dauer": 18.85,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Hallo? Hier Kowalski, oben aus der Loge. Bei mir ist auch alles dunkel. Die Zentrale hat eine Notstromanlage, aber die schafft nicht alles. Wenn Sie was ausdrucken wollen, brauchen Sie den Drucker. Und für die Kartenabfrage das Lesegerät. Gucken Sie mal auf die Aufkleber, da steht drauf, was nicht ausgehen darf.",
+    "erkannt": "Hallo? Hier Kowalski, oben aus der Loge. Bei mir ist auch alles dunkel. Die Zentrale hat eine Notstromanlage, aber die schafft nicht alles. Wenn Sie was ausdrucken wollen, brauchen Sie den Drucker. Und für die Kartenabfrage das Lesegerät. Gucken Sie mal auf die Aufkleber, da steht drauf, was nicht ausgehen darf.",
+    "pruefen": false
+  },
+  "R4_LOOK_USV": {
+    "datei": "sprache/R4_LOOK_USV.mp3",
+    "sprecher": "ERZ",
+    "dauer": 9.44,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Notstromanlage. Ein Aufkleber: „Notbetrieb maximal 10 Ampere. Für den Protokollabruf erforderlich: Server, Admin-PC.“",
+    "erkannt": "Die Notstromanlage. Ein Aufkleber. Notbetrieb maximal 10 Ampere. Für den Protokollabruf erforderlich. Server, Admin, PC.",
+    "pruefen": false
+  },
+  "R4_LOOK_SERVER": {
+    "datei": "sprache/R4_LOOK_SERVER.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.15,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Serverschrank. Ein gelber Aufkleber: „Betrieb nur mit Serverlüftung, Kreis 3!“",
+    "erkannt": "Der Serverschrank. Ein gelber Aufkleber. Betrieb nur mit Serverlüftung Kreis 3.",
+    "pruefen": false
+  },
+  "R4_LOOK_NOTLICHT": {
+    "datei": "sprache/R4_LOOK_NOTLICHT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.18,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Das grüne Notlicht über der Tür. Ein Schild: „Notbeleuchtung darf nicht abgeschaltet werden!“",
+    "erkannt": "Das grüne Notlicht über der Tür. Ein Schild. Notbeleuchtung darf nicht abgeschaltet werden.",
+    "pruefen": false
+  },
+  "R4_LOOK_SICHERUNG": {
+    "datei": "sprache/R4_LOOK_SICHERUNG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 8.5,
+    "wer": 0.105,
+    "versuche": 1,
+    "untertitel": "Das Sicherungsfeld der Notstromanlage. Zehn Schalter, jeder mit einer Ampere-Angabe. Die Anzeige steht auf null von zehn Ampere.",
+    "erkannt": "Das Sicherungsfeld der Notstromanlage. 10 Schalter, jeder mit einer Ampereangabe. Die Anzeige steht auf 0 von 10 Ampere.",
+    "pruefen": false
+  },
+  "R4_LOOK_MONITORE": {
+    "datei": "sprache/R4_LOOK_MONITORE.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.45,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Monitorwand. Im Normalbetrieb zeigt sie jede Kamera im Haus. Die Aufnahmen selbst liegen auf dem Server.",
+    "erkannt": "Die Monitorwand. Im Normalbetrieb zeigt sie jede Kamera im Haus. Die Aufnahmen selbst liegen auf dem Server.",
+    "pruefen": false
+  },
+  "R4_LOOK_PC": {
+    "datei": "sprache/R4_LOOK_PC.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.53,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Admin-PC. Er zeigt vier Protokolle: Zutritt, Alarme, Wächter und WLAN.",
+    "erkannt": "Der Admin-PC. Er zeigt vier Protokolle. Zutritt, Alarme, Wächter und WLAN.",
+    "pruefen": false
+  },
+  "R4_LOOK_LESER": {
+    "datei": "sprache/R4_LOOK_LESER.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.12,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein Lesegerät für Ausweis- und Gästekarten.",
+    "erkannt": "Ein Lesegerät für Ausweis und Gästekarten.",
+    "pruefen": false
+  },
+  "R4_LOOK_NOPOWER": {
+    "datei": "sprache/R4_LOOK_NOPOWER.mp3",
+    "sprecher": "ERZ",
+    "dauer": 2.12,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ohne Strom tut sich hier gar nichts.",
+    "erkannt": "Ohne Strom tut sich hier gar nichts.",
+    "pruefen": false
+  },
+  "R4_OPT_WACHBUCH": {
+    "datei": "sprache/R4_OPT_WACHBUCH.mp3",
+    "sprecher": "ERZ",
+    "dauer": 10.53,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Eine Kopie aus Bernds Wachbuch: „Montag 23:10, Notausgang Ost, Alarm. Sturm, Tür zu. Mittwoch 02:40, dito.“",
+    "erkannt": "Eine Kopie aus Bernds Wachbuch, Montag 23.10 Uhr, Notausgang Ost, Alarm. Sturm, Tür zu. Mittwoch 2.40 Uhr, Dito.",
+    "pruefen": false
+  },
+  "R4_OPT_WACHBUCH_HAN": {
+    "datei": "sprache/R4_OPT_WACHBUCH_HAN.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.06,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Bernd hat also nicht geflunkert. Die Tür spinnt wirklich.",
+    "erkannt": "Bernd hat also nicht geflunkert. Die Tür spinnt wirklich.",
+    "pruefen": false
+  },
+  "R4_P1_OVERLOAD": {
+    "datei": "sprache/R4_P1_OVERLOAD.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.1,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein schriller Ton: Überlast! Die Notstromanlage schaltet ab. Zurücksetzen und neu verteilen.",
+    "erkannt": "Ein schriller Ton. Überlast. Die Notstromanlage schaltet ab. Zurücksetzen und neu verteilen.",
+    "pruefen": false
+  },
+  "R4_P1_HOT": {
+    "datei": "sprache/R4_P1_HOT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.56,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Server meldet: „Temperatur kritisch, Notabschaltung.“ Er braucht seine Lüftung.",
+    "erkannt": "Der Server meldet Temperatur kritisch, Notabschaltung. Er braucht seine Lüftung.",
+    "pruefen": false
+  },
+  "R4_P1_NOLIGHT": {
+    "datei": "sprache/R4_P1_NOLIGHT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 8.43,
+    "wer": 0.111,
+    "versuche": 1,
+    "untertitel": "Das Notlicht geht aus, und ein Warnton heult los. Das Schild war eindeutig: Die Notbeleuchtung muss an bleiben.",
+    "erkannt": "Das Notlicht geht aus und ein Warnton heult los. Das Schild war eindeutig, die Notbeleuchtung muss anbleiben.",
+    "pruefen": false
+  },
+  "R4_P1_MISSING": {
+    "datei": "sprache/R4_P1_MISSING.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.78,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Strom reicht, aber etwas Wichtiges läuft noch nicht. Lies die Aufkleber noch einmal.",
+    "erkannt": "Der Strom reicht, aber etwas Wichtiges läuft noch nicht. Lies die Aufkleber noch einmal.",
+    "pruefen": false
+  },
+  "R4_P1_SOLVED": {
+    "datei": "sprache/R4_P1_SOLVED.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.06,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Genau zehn Ampere. Der Server fährt hoch, der Admin-PC leuchtet auf, der Drucker rattert sich warm.",
+    "erkannt": "Genau 10 Ampere. Der Server fährt hoch, der Admin-PC leuchtet auf, der Drucker rattert sich warm.",
+    "pruefen": false
+  },
+  "R4_P2_SOLVED_01": {
+    "datei": "sprache/R4_P2_SOLVED_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 13.89,
+    "wer": 0.24,
+    "versuche": 3,
+    "untertitel": "Das Lesegerät piept. „G-07. Ausgegeben um 17:52 an Dr. Miriam Sander. Drehkreuz Eingang: 17:52. Drehkreuz Ausgang: keiner. Rückgabe: keine.“",
+    "erkannt": "Das Lesegerät piept. G07. Ausgegeben um 17.52 Uhr an Dr. Miriam Sander. Drehkreuzeingang 17.52 Uhr. Drehkreuzausgang keiner. Rückgabe keine.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R4_P2_SOLVED_02": {
+    "datei": "sprache/R4_P2_SOLVED_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.49,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Moment. Sander sagt, sie hätte sich um 20:55 ausgetragen. Auf der Papierliste, ja. Aber durchs Drehkreuz ist sie nie gegangen. Und ihre Karte lag im Büro des Toten.",
+    "erkannt": "Moment. Sander sagt, sie hätte sich um 20.55 Uhr ausgetragen. Auf der Papierliste, ja. Aber durchs Drehkreuz ist sie nie gegangen. Und ihre Karte lag im Büro des Toten.",
+    "pruefen": false
+  },
+  "R4_P3_TASK": {
+    "datei": "sprache/R4_P3_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.47,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ordne die Handys im WLAN-Protokoll den Personen zu.",
+    "erkannt": "Ordne die Handys im WLAN-Protokoll den Personen zu.",
+    "pruefen": false
+  },
+  "R4_P3_B_TASK": {
+    "datei": "sprache/R4_P3_B_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.3,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Welches Gerät hat das Haus zur selben Zeit verlassen wie „iPhone von Miriam“?",
+    "erkannt": "Welches Gerät hat das Haus zur selben Zeit verlassen wie iPhone von Miriam?",
+    "pruefen": false
+  },
+  "R4_P3_WRONG": {
+    "datei": "sprache/R4_P3_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.04,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Vergleiche die Uhrzeiten mit dem Zutrittsprotokoll.",
+    "erkannt": "Vergleiche die Uhrzeiten mit dem Zutrittsprotokoll.",
+    "pruefen": false
+  },
+  "R4_P3_SOLVED": {
+    "datei": "sprache/R4_P3_SOLVED.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.91,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Sanders Handy war bis 22:21 im WLAN des Hauses. Ab Viertel nach neun im Hotel? Von wegen. Und Konrads Handy ist in derselben Minute verschwunden. Sie hat es mitgenommen.",
+    "erkannt": "Sanders Handy war bis 22.21 Uhr im WLAN des Hauses. Ab Viertel nach neun im Hotel? Von wegen. Und Konrads Handy ist in derselben Minute verschwunden. Sie hat es mitgenommen.",
+    "pruefen": false
+  },
+  "R4_P4_TASK": {
+    "datei": "sprache/R4_P4_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.53,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Zeitleiste. Wo war jede Person um 22:12? Und wer war um 21:22 an der Werkstatt und um 22:19 am Notausgang?",
+    "erkannt": "Die Zeitleiste. Wo war jede Person um 22.12 Uhr? Und wer war um 21.22 Uhr an der Werkstatt und um 22.19 Uhr am Notausgang?",
+    "pruefen": false
+  },
+  "R4_P4_WRONG": {
+    "datei": "sprache/R4_P4_WRONG.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.91,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Mindestens eine Angabe lässt sich mit den Protokollen nicht belegen.",
+    "erkannt": "Mindestens eine Angabe lässt sich mit den Protokollen nicht belegen.",
+    "pruefen": false
+  },
+  "R4_P4_SOLVED_01": {
+    "datei": "sprache/R4_P4_SOLVED_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 2.68,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Alle Alibis halten. Bis auf eines.",
+    "erkannt": "Alle Alibis halten. Bis auf eines.",
+    "pruefen": false
+  },
+  "R4_P4_SOLVED_02": {
+    "datei": "sprache/R4_P4_SOLVED_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 28.56,
+    "wer": 0.013,
+    "versuche": 1,
+    "untertitel": "Wolff ist um 21:05 aus der Garage gefahren. Jonas stand von 21:40 bis 22:35 draußen. Elif war seit halb acht weg. Bernd hat um 22:12 im Keller seinen Kontrollpunkt gescannt. Nur eine Person war die ganze Zeit im Haus, ohne Alibi: Miriam Sander. Sie hat sich versteckt, um 21:22 versucht, in die Werkstatt zu kommen, um 22:12 Konrad erschlagen und um 22:19 den Notausgang genommen.",
+    "erkannt": "Wolf ist um 21.05 Uhr aus der Garage gefahren. Jonas stand von 21.40 Uhr bis 22.35 Uhr draußen. Elif war seit halb acht weg. Bernd hat um 22.12 Uhr im Keller seinen Kontrollpunkt gescannt. Nur eine Person war die ganze Zeit im Haus ohne Alibi, Miriam Sander. Sie hat sich versteckt, um 21.22 Uhr versucht in die Werkstatt zu kommen, um 22.12 Uhr Konrad erschlagen und um 22.19 Uhr den Notausgang genommen.",
+    "pruefen": false
+  },
+  "R4_PRINT": {
+    "datei": "sprache/R4_PRINT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.87,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Drucker spuckt das Zutrittsprotokoll und das WLAN-Protokoll aus.",
+    "erkannt": "Der Drucker spuckt das Zutrittsprotokoll und das WLAN-Protokoll aus.",
+    "pruefen": false
+  },
+  "R4_DOOR_LOOK": {
+    "datei": "sprache/R4_DOOR_LOOK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 6.93,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Oben im Foyer: die Tür zum Auktionssaal, mit zwei schweren Drehscheiben. Stunden. Minuten.",
+    "erkannt": "Oben im Foyer die Tür zum Auktionssaal mit zwei schweren Drehscheiben. Stunden, Minuten.",
+    "pruefen": false
+  },
+  "R4_DOOR_OPEN": {
+    "datei": "sprache/R4_DOOR_OPEN.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.58,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Riegel fahren zurück. Der Auktionssaal ist offen.",
+    "erkannt": "Die Riegel fahren zurück. Der Auktionssaal ist offen.",
+    "pruefen": false
+  },
+  "R4_OUTRO_01": {
+    "datei": "sprache/R4_OUTRO_01.mp3",
+    "sprecher": "HAN",
+    "dauer": 14.92,
+    "wer": 0.049,
+    "versuche": 1,
+    "untertitel": "Ich hab die Staatsanwältin geweckt. Sie will alles sehen, schwarz auf weiß. Bau deine Beweise im Saal auf. Um halb zehn hol ich alle zusammen: Wolff, Jonas, Elif, Bernd. Und Sander. Wolff hat sie ja selbst gebeten, das Bild heute vorzustellen.",
+    "erkannt": "Ich hab die Staatsanwältin geweckt. Sie will alles sehen, schwarz auf weiß. Bau deine Beweise im Saal auf. Um halb zehn hol ich alle zusammen. Wolf, Jonas, Elif, Bernd und Sander. Wolf hat sie ja selbst gebeten, das Bild heute vorzustellen.",
+    "pruefen": false
+  },
+  "R4_OUTRO_02": {
+    "datei": "sprache/R4_OUTRO_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 9.43,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Noch was: Die Pressestelle hat nur „Todesfall im Auktionshaus“ rausgegeben. Keine Details. Wie er gestorben ist und wo er lag, wissen nur wir. Und wer dabei war.",
+    "erkannt": "Noch was. Die Pressestelle hat nur Todesfall im Auktionshaus rausgegeben. Keine Details. Wie er gestorben ist und wo er lag, wissen nur wir. Und wer dabei war.",
+    "pruefen": false
+  },
+  "R5_INTRO_01": {
+    "datei": "sprache/R5_INTRO_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 16.27,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "05:30 Uhr. Der Auktionssaal. Reihen leerer Stühle, das Pult mit dem Hammer und an der Stirnwand, hinter Panzerglas, die „Nachtfähre“: ein dunkles Boot auf schwarzem Wasser, ein einzelnes Licht am Bug. Vier Millionen Euro für eine Lüge.",
+    "erkannt": "5.30 Uhr. Der Auktionssaal. Reihen leerer Stühle, das Pult mit dem Hammer und an der Stirnwand, hinter Panzerglas, die Nachtfähre. Ein dunkles Boot auf schwarzem Wasser, ein einzelnes Licht am Bug. Vier Millionen Euro für eine Lüge.",
+    "pruefen": false
+  },
+  "R5_GOAL": {
+    "datei": "sprache/R5_GOAL.mp3",
+    "sprecher": "ERZ",
+    "dauer": 2.65,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Überführe die Täterin, bevor der Hammer fällt.",
+    "erkannt": "Überführe die Täterin, bevor der Hammer fällt.",
+    "pruefen": false
+  },
+  "R5_LOOK_BILD": {
+    "datei": "sprache/R5_LOOK_BILD.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.56,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die „Nachtfähre“. Von Nahem sieht man das feine, viel zu gleichmäßige Netz der Risse.",
+    "erkannt": "Die Nachtfähre. Von Nahem sieht man das feine, viel zu gleichmäßige Netz der Risse.",
+    "pruefen": false
+  },
+  "R5_LOOK_PULT": {
+    "datei": "sprache/R5_LOOK_PULT.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.61,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Konrads Auktionspult. Der Hammer liegt bereit, als würde er gleich wieder hereinkommen.",
+    "erkannt": "Konrads Auktionspult. Der Hammer liegt bereit, als würde er gleich wieder hereinkommen.",
+    "pruefen": false
+  },
+  "R5_WAND_TASK": {
+    "datei": "sprache/R5_WAND_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.15,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Beweiswand. Lege dich fest: Wer, warum, womit und wann?",
+    "erkannt": "Die Beweiswand. Lege dich fest. Wer, warum, womit und wann.",
+    "pruefen": false
+  },
+  "R5_W_WOLFF": {
+    "datei": "sprache/R5_W_WOLFF.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.43,
+    "wer": 0.05,
+    "versuche": 1,
+    "untertitel": "Wolff? Der ist um 21:05 mit dem Auto aus der Garage gefahren und nicht zurückgekommen. Steht im Zutrittsprotokoll.",
+    "erkannt": "Wolf? Der ist um 21.05 Uhr mit dem Auto aus der Garage gefahren und nicht zurückgekommen. Steht im Zutrittsprotokoll.",
+    "pruefen": false
+  },
+  "R5_W_JONAS": {
+    "datei": "sprache/R5_W_JONAS.mp3",
+    "sprecher": "HAN",
+    "dauer": 8.49,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Jonas war von 21:40 bis 22:35 draußen, Kamera und Drehkreuz belegen das. Um 22:12 war er nicht im Haus.",
+    "erkannt": "Jonas war von 21.40 Uhr bis 22.35 Uhr draußen. Kamera und Drehkreuz belegen das. Um 22.12 Uhr war er nicht im Haus.",
+    "pruefen": false
+  },
+  "R5_W_ELIF": {
+    "datei": "sprache/R5_W_ELIF.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.08,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Elif hat das Haus um 19:30 verlassen. Und sie hat die Fälschung aufgedeckt, nicht begangen.",
+    "erkannt": "Elif hat das Haus um 19.30 Uhr verlassen. Und sie hat die Fälschung aufgedeckt, nicht begangen.",
+    "pruefen": false
+  },
+  "R5_W_BERND": {
+    "datei": "sprache/R5_W_BERND.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.06,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Bernd hat um 22:12 im Untergeschoss seinen Kontrollpunkt gescannt. Zwei Etagen unter dem Büro.",
+    "erkannt": "Bernd hat um 22.12 Uhr im Untergeschoss seinen Kontrollpunkt gescannt. Zwei Etagen unter dem Büro.",
+    "pruefen": false
+  },
+  "R5_W_MOTIV": {
+    "datei": "sprache/R5_W_MOTIV.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.96,
+    "wer": 0.158,
+    "versuche": 3,
+    "untertitel": "Das Motiv passt nicht zu dem, was wir im Archiv gefunden haben. Denk an Lund Kunst ApS.",
+    "erkannt": "Das Motiv passt nicht zu dem, was wir im Archiv gefunden haben. Denk an Lund Kunst APS.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R5_W_WAFFE": {
+    "datei": "sprache/R5_W_WAFFE.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.93,
+    "wer": 0.2,
+    "versuche": 3,
+    "untertitel": "Schau noch mal in den Kurzbefund: sechzig Grad, sechs Zentimeter.",
+    "erkannt": "Schau nochmal in den Kurzbefund. 60 Grad, 6 Zentimeter.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R5_W_ZEIT": {
+    "datei": "sprache/R5_W_ZEIT.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.33,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Smartwatch hat uns die Uhrzeit verraten, und die stimmt aufs Minütchen.",
+    "erkannt": "Die Smartwatch hat uns die Uhrzeit verraten und die stimmt aufs Minütchen.",
+    "pruefen": false
+  },
+  "R5_W_MISSING_R1": {
+    "datei": "sprache/R5_W_MISSING_R1.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.75,
+    "wer": 0.143,
+    "versuche": 1,
+    "untertitel": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in Konrads Büro.",
+    "erkannt": "Bevor wir loslegen, dir fehlt noch ein Beweisstück. Schau nochmal in Konrads Büro.",
+    "pruefen": false
+  },
+  "R5_W_MISSING_R2": {
+    "datei": "sprache/R5_W_MISSING_R2.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.72,
+    "wer": 0.143,
+    "versuche": 1,
+    "untertitel": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in der Werkstatt.",
+    "erkannt": "Bevor wir loslegen, dir fehlt noch ein Beweisstück. Schau nochmal in der Werkstatt.",
+    "pruefen": false
+  },
+  "R5_W_MISSING_R3": {
+    "datei": "sprache/R5_W_MISSING_R3.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.71,
+    "wer": 0.154,
+    "versuche": 3,
+    "untertitel": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal im Archiv.",
+    "erkannt": "Bevor wir loslegen, dir fehlt noch ein Beweisstück. Schau nochmal im Archiv.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R5_W_MISSING_R4": {
+    "datei": "sprache/R5_W_MISSING_R4.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.18,
+    "wer": 0.143,
+    "versuche": 1,
+    "untertitel": "Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in der Sicherheitszentrale.",
+    "erkannt": "Bevor wir loslegen, dir fehlt noch ein Beweisstück. Schau nochmal in der Sicherheitszentrale.",
+    "pruefen": false
+  },
+  "R5_W_SOLVED": {
+    "datei": "sprache/R5_W_SOLVED.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.52,
+    "wer": 0.043,
+    "versuche": 1,
+    "untertitel": "Sander. Vertuschung. Das Prisma. 22:12. Seh ich genauso. Mach dich frisch und trink 'nen Kaffee. Um halb zehn wird's ernst.",
+    "erkannt": "Sander, Vertuschung, das Prisma, 22.12 Uhr, sehe ich genauso. Mach dich frisch und trink nen Kaffee. Um halb zehn wird's ernst.",
+    "pruefen": false
+  },
+  "R5_C_INTRO": {
+    "datei": "sprache/R5_C_INTRO.mp3",
+    "sprecher": "ERZ",
+    "dauer": 21.22,
+    "wer": 0.021,
+    "versuche": 1,
+    "untertitel": "09:30 Uhr. Durch die hohen Fenster fällt fahles Morgenlicht, der Sturm hat sich gelegt. Im Saal: Viktor Wolff, grau im Gesicht. Jonas, die Hände in den Taschen. Elif Demir mit verweinten Augen. Bernd an der Tür. Und Dr. Miriam Sander im perfekt sitzenden Kostüm, neben der „Nachtfähre“.",
+    "erkannt": "9.30 Uhr. Durch die hohen Fenster fällt fahles Morgenlicht, der Sturm hat sich gelegt. Im Saal, Viktor Wolf, grau im Gesicht. Jonas, die Hände in den Taschen. Elif Demir mit verweinten Augen, Bernd an der Tür. Und Dr. Miriam Sander im perfekt sitzenden Kostüm, neben der Nachtfähre.",
+    "pruefen": false
+  },
+  "R5_C_HAN_01": {
+    "datei": "sprache/R5_C_HAN_01.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.84,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Danke, dass Sie alle gekommen sind. Die Auktion um elf findet nicht statt.",
+    "erkannt": "Danke, dass Sie alle gekommen sind. Die Auktion um elf findet nicht statt.",
+    "pruefen": false
+  },
+  "R5_C_WOL": {
+    "datei": "sprache/R5_C_WOL.mp3",
+    "sprecher": "WOL",
+    "dauer": 1.99,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Was? Das können Sie nicht …",
+    "erkannt": "Was? Das können Sie nicht.",
+    "pruefen": false
+  },
+  "R5_C_HAN_02": {
+    "datei": "sprache/R5_C_HAN_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.2,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Doch. Konrad Albers ist nicht von der Leiter gefallen. Er wurde ermordet. Und hier ist jemand, der Ihnen erklären kann, von wem.",
+    "erkannt": "Doch. Konrad Albers ist nicht von der Leiter gefallen. Er wurde ermordet. Und hier ist jemand, der ihnen erklären kann, von wem.",
+    "pruefen": false
+  },
+  "R5_C_TASK": {
+    "datei": "sprache/R5_C_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.1,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Widerlege jede Behauptung mit dem passenden Beweis.",
+    "erkannt": "Widerlege jede Behauptung mit dem passenden Beweis.",
+    "pruefen": false
+  },
+  "R5_C1": {
+    "datei": "sprache/R5_C1.mp3",
+    "sprecher": "SAN",
+    "dauer": 9.96,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ermordet? Das ist absurd. Und was hat das mit mir zu tun? Ich bin Gutachterin. Die „Nachtfähre“ ist echt, und mein Gutachten ist unangreifbar.",
+    "erkannt": "Ermordet? Das ist absurd. Und was hat das mit mir zu tun? Ich bin Gutachterin, die Nachtfähre ist echt und mein Gutachten ist unangreifbar.",
+    "pruefen": false
+  },
+  "R5_C1_OK": {
+    "datei": "sprache/R5_C1_OK.mp3",
+    "sprecher": "SAN",
+    "dauer": 10.4,
+    "wer": 0.105,
+    "versuche": 1,
+    "untertitel": "Titanweiß? Das … das kann eine spätere Restaurierung sein. Oder … Gut. Dann wurde ich eben getäuscht. Wie alle anderen auch.",
+    "erkannt": "Titan weiß? Das kann eine spätere Restaurierung sein. Oder gut, dann wurde ich eben getäuscht, wie alle anderen auch.",
+    "pruefen": false
+  },
+  "R5_C2": {
+    "datei": "sprache/R5_C2.mp3",
+    "sprecher": "SAN",
+    "dauer": 7.63,
+    "wer": 0.238,
+    "versuche": 3,
+    "untertitel": "Glauben Sie mir, ich bin genauso entsetzt wie Sie. Diese Lund Kunst ApS: Ich kenne diese Leute überhaupt nicht.",
+    "erkannt": "Glauben Sie mir, ich bin genauso entsetzt wie Sie. Diese Lundkunst APS. Ich kenne diese Leute überhaupt nicht.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "R5_C2_OK_01": {
+    "datei": "sprache/R5_C2_OK_01.mp3",
+    "sprecher": "SAN",
+    "dauer": 3.94,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Henrik hat damit nichts zu tun. Lassen Sie ihn aus dem Spiel!",
+    "erkannt": "Henrik hat damit nichts zu tun. Lassen Sie ihn aus dem Spiel.",
+    "pruefen": false
+  },
+  "R5_C2_OK_02": {
+    "datei": "sprache/R5_C2_OK_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.59,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die dänischen Kollegen stehen gerade vor seinem Atelier.",
+    "erkannt": "Die dänischen Kollegen stehen gerade vor seinem Atelier.",
+    "pruefen": false
+  },
+  "R5_C3": {
+    "datei": "sprache/R5_C3.mp3",
+    "sprecher": "SAN",
+    "dauer": 11.43,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Selbst wenn ich bei den Bildern Fehler gemacht habe: Mit Konrads Tod habe ich nichts zu tun. Ich bin um 20:55 gegangen. Das steht auf der Gästeliste, mit meiner Unterschrift.",
+    "erkannt": "Selbst wenn ich bei den Bildern Fehler gemacht habe, mit Konrads Tod habe ich nichts zu tun. Ich bin um 20.55 Uhr gegangen. Das steht auf der Gästeliste mit meiner Unterschrift.",
+    "pruefen": false
+  },
+  "R5_C3_OK": {
+    "datei": "sprache/R5_C3_OK.mp3",
+    "sprecher": "SAN",
+    "dauer": 5.76,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Dann hat das Drehkreuz eben nicht funktioniert. Oder ich habe vergessen, die Karte abzugeben.",
+    "erkannt": "Dann hat das Drehkreuz eben nicht funktioniert. Oder ich habe vergessen, die Karte abzugeben.",
+    "pruefen": false
+  },
+  "R5_C4": {
+    "datei": "sprache/R5_C4.mp3",
+    "sprecher": "SAN",
+    "dauer": 4.4,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Um Viertel nach neun war ich im Hotel. Fragen Sie an der Rezeption.",
+    "erkannt": "Um Viertel nach neun war ich im Hotel, fragen sie an der Rezeption.",
+    "pruefen": false
+  },
+  "R5_C4_OK_01": {
+    "datei": "sprache/R5_C4_OK_01.mp3",
+    "sprecher": "SAN",
+    "dauer": 1.23,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Mein Handy …",
+    "erkannt": "Mein Handy",
+    "pruefen": false
+  },
+  "R5_C4_OK_02": {
+    "datei": "sprache/R5_C4_OK_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.12,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "… war bis 22:21 in diesem Haus eingeloggt. Genau wie das von Konrad Albers, das übrigens seitdem verschwunden ist.",
+    "erkannt": "war bis 22.21 Uhr in diesem Haus eingeloggt. Genau wie das von Konrad Albers, das übrigens seitdem verschwunden ist.",
+    "pruefen": false
+  },
+  "R5_C5": {
+    "datei": "sprache/R5_C5.mp3",
+    "sprecher": "SAN",
+    "dauer": 10.71,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Na schön. Ich war vielleicht noch eine Weile im Haus. Ich habe Unterlagen durchgesehen. Aber in Konrads Büro war ich nicht. Nach dem Empfang habe ich ihn nicht mehr gesehen.",
+    "erkannt": "Na schön, ich war vielleicht noch eine Weile im Haus. Ich habe Unterlagen durchgesehen, aber in Konrads Büro war ich nicht. Nach dem Empfang habe ich ihn nicht mehr gesehen.",
+    "pruefen": false
+  },
+  "R5_C5_OK_01": {
+    "datei": "sprache/R5_C5_OK_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.86,
+    "wer": 0.143,
+    "versuche": 1,
+    "untertitel": "Du legst die Gästekarte G-07 auf den Tisch, mit dem abgerissenen Schlüsselband.",
+    "erkannt": "Du legst die Gästekarte G07 auf den Tisch mit dem abgerissenen Schlüsselband.",
+    "pruefen": false
+  },
+  "R5_C5_OK_02": {
+    "datei": "sprache/R5_C5_OK_02.mp3",
+    "sprecher": "SAN",
+    "dauer": 3.29,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die … die kann sonst wo gelegen haben.",
+    "erkannt": "Die, die kann sonst wo gelegen haben.",
+    "pruefen": false
+  },
+  "R5_C5_OK_03": {
+    "datei": "sprache/R5_C5_OK_03.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.77,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Unter seiner Heizung. Drei Meter von der Stelle, an der er lag.",
+    "erkannt": "Unter seiner Heizung, drei Meter von der Stelle, an der er lag.",
+    "pruefen": false
+  },
+  "R5_C6": {
+    "datei": "sprache/R5_C6.mp3",
+    "sprecher": "SAN",
+    "dauer": 11.74,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Hören Sie auf! Konrad war siebenundsechzig! Er hätte nie allein auf diese alte Bibliotheksleiter steigen dürfen. Es war ein Unfall. Ein schrecklicher, sinnloser Unfall!",
+    "erkannt": "Hören Sie auf, Konrad war 67. Er hätte nie allein auf diese alte Bibliotheksleiter steigen dürfen. Es war ein Unfall, ein schrecklicher, sinnloser Unfall.",
+    "pruefen": false
+  },
+  "R5_C6_TASK": {
+    "datei": "sprache/R5_C6_TASK.mp3",
+    "sprecher": "ERZ",
+    "dauer": 3.46,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Etwas an diesem Satz stimmt nicht. Markiere es.",
+    "erkannt": "Etwas an diesem Satz stimmt nicht. Markiere es.",
+    "pruefen": false
+  },
+  "R5_C6_WRONG_WORD": {
+    "datei": "sprache/R5_C6_WRONG_WORD.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.29,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Nein, das ist es nicht. Was kann sie eigentlich gar nicht wissen?",
+    "erkannt": "Nein, das ist es nicht. Was kann sie eigentlich gar nicht wissen?",
+    "pruefen": false
+  },
+  "R5_C6_OK_01": {
+    "datei": "sprache/R5_C6_OK_01.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.21,
+    "wer": 0.036,
+    "versuche": 1,
+    "untertitel": "Bibliotheksleiter. Interessant. Frau Dr. Sander, woher wissen Sie, dass eine Leiter im Spiel war? Wir haben nur „Todesfall“ gemeldet. Herr Wolff, Herr Albers, haben Sie es ihr erzählt?",
+    "erkannt": "Bibliotheksleiter. Interessant. Frau Dr. Sander, woher wissen Sie, dass eine Leiter im Spiel war? Wir haben nur Todesfall gemeldet. Herr Wolf, Herr Albers, haben Sie es ihr erzählt?",
+    "pruefen": false
+  },
+  "R5_C6_OK_02": {
+    "datei": "sprache/R5_C6_OK_02.mp3",
+    "sprecher": "WOL",
+    "dauer": 1.9,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Nein. Ich … nein.",
+    "erkannt": "Nein, ich... Nein.",
+    "pruefen": false
+  },
+  "R5_C6_OK_03": {
+    "datei": "sprache/R5_C6_OK_03.mp3",
+    "sprecher": "JON",
+    "dauer": 1.81,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ich habe mit niemandem gesprochen.",
+    "erkannt": "Ich habe mit niemandem gesprochen.",
+    "pruefen": false
+  },
+  "R5_C6_OK_04": {
+    "datei": "sprache/R5_C6_OK_04.mp3",
+    "sprecher": "BER",
+    "dauer": 3.11,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ich auch nicht. Mit keiner Menschenseele.",
+    "erkannt": "Ich auch nicht. Mit keiner Menschenseele.",
+    "pruefen": false
+  },
+  "R5_C_WRONG_01": {
+    "datei": "sprache/R5_C_WRONG_01.mp3",
+    "sprecher": "SAN",
+    "dauer": 3.15,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ist das alles? Damit wollen Sie mir einen Mord anhängen?",
+    "erkannt": "Ist das alles? Damit wollen Sie mir einen Mord anhängen?",
+    "pruefen": false
+  },
+  "R5_C_WRONG_02": {
+    "datei": "sprache/R5_C_WRONG_02.mp3",
+    "sprecher": "SAN",
+    "dauer": 1.55,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Das beweist überhaupt nichts.",
+    "erkannt": "Das beweist überhaupt nichts.",
+    "pruefen": false
+  },
+  "R5_C_WRONG_03": {
+    "datei": "sprache/R5_C_WRONG_03.mp3",
+    "sprecher": "SAN",
+    "dauer": 1.85,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Sie greifen nach Strohhalmen.",
+    "erkannt": "Sie greifen nach Strohhalmen.",
+    "pruefen": false
+  },
+  "R5_GEST_01": {
+    "datei": "sprache/R5_GEST_01.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.8,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Es wird sehr still im Saal. Miriam Sander starrt auf die „Nachtfähre“. Als sie spricht, ist ihre Stimme kaum zu hören.",
+    "erkannt": "Es wird sehr still im Saal. Miriam Sander starrt auf die Nachtfähre. Als sie spricht, ist ihre Stimme kaum zu hören.",
+    "pruefen": false
+  },
+  "R5_GEST_02": {
+    "datei": "sprache/R5_GEST_02.mp3",
+    "sprecher": "SAN",
+    "dauer": 11.52,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Er hat mir alles beigebracht. Wie man ein Bild ansieht. Wie man es liest. Und dann stand er da und sagte: „Morgen früh gehe ich zur Polizei.“ Einfach so. Nach allem.",
+    "erkannt": "Er hat mir alles beigebracht. Wie man ein Bild ansieht. Wie man es liest. Und dann stand er da und sagte, morgen früh gehe ich zur Polizei. Einfach so. Nach allem.",
+    "pruefen": false
+  },
+  "R5_GEST_03": {
+    "datei": "sprache/R5_GEST_03.mp3",
+    "sprecher": "SAN",
+    "dauer": 14.36,
+    "wer": 0.025,
+    "versuche": 1,
+    "untertitel": "Ich wollte nur den Bericht. Ich habe mich versteckt und es an der Werkstatt versucht, aber sie war zu. Also bin ich zu ihm. Ich habe ihn angefleht. Ich habe ihm Geld angeboten. Er hat mich nur angesehen. So … enttäuscht.",
+    "erkannt": "Ich wollte nur den Bericht. Ich habe mich versteckt und es an der Werkstatt versucht, aber sie war zu. Also bin ich zu ihm. Ich habe ihn angefläht. Ich habe ihm Geld angeboten. Er hat mich nur angesehen. So enttäuscht.",
+    "pruefen": false
+  },
+  "R5_GEST_04": {
+    "datei": "sprache/R5_GEST_04.mp3",
+    "sprecher": "SAN",
+    "dauer": 12.87,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ich wollte das nicht. Das Prisma stand da, und dann … dann lag er auf dem Boden. Ich habe die Leiter hingeschoben. Ich habe sein Handy genommen und bin durch den Notausgang raus. Ich weiß nicht einmal mehr, wie ich ins Hotel gekommen bin.",
+    "erkannt": "Ich wollte das nicht. Das Prisma stand da und dann, dann lag er auf dem Boden. Ich habe die Leiter hingeschoben. Ich habe sein Handy genommen und bin durch den Notausgang raus. Ich weiß nicht einmal mehr, wie ich ins Hotel gekommen bin.",
+    "pruefen": false
+  },
+  "R5_GEST_05": {
+    "datei": "sprache/R5_GEST_05.mp3",
+    "sprecher": "HAN",
+    "dauer": 9.43,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Miriam Sander, ich nehme Sie fest wegen des dringenden Verdachts des Mordes an Konrad Albers und des gewerbsmäßigen Betrugs. Sie müssen nichts sagen und können jederzeit einen Anwalt hinzuziehen.",
+    "erkannt": "Miriam Sander, ich nehme Sie fest wegen des dringenden Verdachts des Mordes an Konrad Albers und des gewerbsmäßigen Betrugs. Sie müssen nichts sagen und können jederzeit einen Anwalt hinzuziehen.",
+    "pruefen": false
+  },
+  "EPI_01": {
+    "datei": "sprache/EPI_01.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.48,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Weißt du, was wir in ihrer Handtasche gefunden haben? Konrads Handy. Gesperrt. Sie hat es weder entsperren können noch weggeworfen.",
+    "erkannt": "Weißt du, was wir in ihrer Handtasche gefunden haben? Konrads Handy. Gesperrt. Sie hat es weder entsperren können noch weggeworfen.",
+    "pruefen": false
+  },
+  "EPI_02": {
+    "datei": "sprache/EPI_02.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.02,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Und das Hotel hat sich gemeldet. Ihre Zimmerkarte wurde um 22:47 benutzt. Nicht um Viertel nach neun.",
+    "erkannt": "Und das Hotel hat sich gemeldet. Ihre Zimmerkarte wurde um 22.47 Uhr benutzt. Nicht um Viertel nach neun.",
+    "pruefen": false
+  },
+  "EPI_03": {
+    "datei": "sprache/EPI_03.mp3",
+    "sprecher": "ERZ",
+    "dauer": 12.11,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Am Nachmittag durchsucht die dänische Polizei ein Atelier in Kopenhagen. Sie findet zwei halbfertige „Kerbers“, Leinwände mit moderner Grundierung und einen Trockenofen. Henrik Lund wird noch am selben Abend festgenommen.",
+    "erkannt": "Am Nachmittag durchsucht die dänische Polizei ein Atelier in Kopenhagen. Sie findet zwei halbfertige Kerbers, Leinwände mit moderner Grundierung und einen Trockenofen. Henrik Lund wird noch am selben Abend festgenommen.",
+    "pruefen": false
+  },
+  "EPI_04": {
+    "datei": "sprache/EPI_04.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.68,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die „Nachtfähre“ wird beschlagnahmt. Die Käufer von „Hafenkräne“ und „Bildnis M.“ bekommen Post von der Staatsanwaltschaft.",
+    "erkannt": "Die Nachtfähre wird beschlagnahmt. Die Käufer von Hafenkräne und Bildnis M. bekommen Post von der Staatsanwaltschaft.",
+    "pruefen": false
+  },
+  "EPI_05": {
+    "datei": "sprache/EPI_05.mp3",
+    "sprecher": "ERZ",
+    "dauer": 9.77,
+    "wer": 0.038,
+    "versuche": 1,
+    "untertitel": "Viktor Wolff meldet im Januar Insolvenz an. Doch Jonas Albers lehnt das Angebot der Investoren ab und steckt sein eigenes Geld in das Haus seines Vaters.",
+    "erkannt": "Viktor Wolf meldet im Januar Insolvenz an. Doch Jonas Albers lehnt das Angebot der Investoren ab und steckt sein eigenes Geld in das Haus seines Vaters.",
+    "pruefen": false
+  },
+  "EPI_06": {
+    "datei": "sprache/EPI_06.mp3",
+    "sprecher": "ERZ",
+    "dauer": 8.76,
+    "wer": 0.042,
+    "versuche": 1,
+    "untertitel": "Ein Jahr später leitet Elif Demir die neue Prüfstelle für Provenienzforschung bei Albers & Wolff. Kein Bild verlässt das Haus mehr ohne ihre Unterschrift.",
+    "erkannt": "Ein Jahr später leitet Elif Demir die neue Prüfstelle für Provenienzforschung bei Albers und Wolf. Kein Bild verlässt das Haus mehr ohne ihre Unterschrift.",
+    "pruefen": false
+  },
+  "EPI_07": {
+    "datei": "sprache/EPI_07.mp3",
+    "sprecher": "ERZ",
+    "dauer": 11.57,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Auf Konrads Schreibtisch liegt jetzt sein alter Auktionshammer. Jonas hat ihn dort hingelegt, wo früher das gläserne Prisma stand. Der letzte Zuschlag ging nicht an eine Fälschung. Er ging an die Wahrheit.",
+    "erkannt": "Auf Konrads Schreibtisch liegt jetzt sein alter Auktionshammer. Jonas hat ihn dort hingelegt, wo früher das gläserne Prisma stand. Der letzte Zuschlag ging nicht an eine Fälschung. Er ging an die Wahrheit.",
+    "pruefen": false
+  },
+  "EPI_08": {
+    "datei": "sprache/EPI_08.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.12,
+    "wer": 0.091,
+    "versuche": 1,
+    "untertitel": "Gute Arbeit. Wirklich. Komm, ich lad dich auf ein Franzbrötchen ein.",
+    "erkannt": "Gute Arbeit. Wirklich. Komm, ich lade dich auf ein Franzbrötchen ein.",
+    "pruefen": false
+  },
+  "END_3": {
+    "datei": "sprache/END_3.mp3",
+    "sprecher": "ERZ",
+    "dauer": 5.2,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Drei Sterne: Legende der Mordkommission. Ein Fall wie aus dem Lehrbuch.",
+    "erkannt": "Drei Sterne. Legende der Mordkommission. Ein Fall wie aus dem Lehrbuch.",
+    "pruefen": false
+  },
+  "END_2": {
+    "datei": "sprache/END_2.mp3",
+    "sprecher": "ERZ",
+    "dauer": 4.61,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Zwei Sterne: Scharfer Blick. Ein sauber gelöster Fall.",
+    "erkannt": "Zwei Sterne, scharfer Blick, ein sauber gelöster Fall.",
+    "pruefen": false
+  },
+  "END_1": {
+    "datei": "sprache/END_1.mp3",
+    "sprecher": "ERZ",
+    "dauer": 7.68,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein Stern: Spürnase. Der Fall ist gelöst. Beim nächsten Mal vielleicht mit ein paar Anrufen weniger bei Hanne.",
+    "erkannt": "Ein Stern. Spürnase. Der Fall ist gelöst. Beim nächsten Mal vielleicht mit ein paar Anrufen weniger bei Hanne.",
+    "pruefen": false
+  },
+  "H_GEN_EXPLORE": {
+    "datei": "sprache/H_GEN_EXPLORE.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.17,
+    "wer": 0.095,
+    "versuche": 1,
+    "untertitel": "Schau dich erst mal in Ruhe um. Alles, was du untersuchen kannst, leuchtet auf, wenn du darauf zeigst oder es antippst.",
+    "erkannt": "Schau dich erstmal in Ruhe um. Alles, was du untersuchen kannst, leuchtet auf, wenn du darauf zeigst oder es antippst.",
+    "pruefen": false
+  },
+  "H_GEN_3FAIL": {
+    "datei": "sprache/H_GEN_3FAIL.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.35,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Hängst du fest? Ich hätte da einen kleinen Denkanstoß. Ruf mich an, wenn du willst.",
+    "erkannt": "Hängst du fest? Ich hätte da einen kleinen Denkanstoß. Ruf mich an, wenn du willst.",
+    "pruefen": false
+  },
+  "H_GEN_ALLDONE": {
+    "datei": "sprache/H_GEN_ALLDONE.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.06,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Hier hast du alles erledigt. Weiter geht's durch die Tür.",
+    "erkannt": "Hier hast du alles erledigt. Weiter geht's durch die Tür.",
+    "pruefen": false
+  },
+  "H_GEN_COST": {
+    "datei": "sprache/H_GEN_COST.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.7,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein Tipp kostet dich ein paar Punkte, aber keine Würde.",
+    "erkannt": "Ein Tipp kostet dich ein paar Punkte, aber keine Würde.",
+    "pruefen": false
+  },
+  "H_R1P1_1": {
+    "datei": "sprache/H_R1P1_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.04,
+    "wer": 0.077,
+    "versuche": 1,
+    "untertitel": "Die Ärztin hat dir einen Zettel dagelassen. Was steht da über die Wunde?",
+    "erkannt": "Die Ärztin hat ihr einen Zettel dagelassen. Was steht da über die Wunde?",
+    "pruefen": false
+  },
+  "H_R1P1_2": {
+    "datei": "sprache/H_R1P1_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.75,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Sechzig Grad, sechs Zentimeter. Welcher Gegenstand im Raum hat genau so eine Kante? Schau dir die Profile an.",
+    "erkannt": "60 Grad. 6 Zentimeter. Welcher Gegenstand im Raum hat genau so eine Kante? Schau dir die Profile an.",
+    "pruefen": false
+  },
+  "H_R1P1_3": {
+    "datei": "sprache/H_R1P1_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 8.84,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Das Kristallprisma. Ein gleichseitiges Dreieck hat drei Ecken mit sechzig Grad. Öffne den Kurzbefund, wähl „Mit Gegenstand vergleichen“ und dann das Prisma.",
+    "erkannt": "Das Kristallprisma. Ein gleichseitiges Dreieck hat drei Ecken mit 60 Grad. Öffne den Kurzbefund, wähl mit Gegenstand vergleichen und dann das Prisma.",
+    "pruefen": false
+  },
+  "H_R1P2_1": {
+    "datei": "sprache/H_R1P2_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.67,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Smartwatch im Beutel hat die ganze Zeit mitgemessen.",
+    "erkannt": "Die Smartwatch im Beutel hat die ganze Zeit mitgemessen.",
+    "pruefen": false
+  },
+  "H_R1P2_2": {
+    "datei": "sprache/H_R1P2_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.94,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Puls steigt erst an und dann kommt nichts mehr. Ab wann misst die Uhr nichts mehr?",
+    "erkannt": "Der Puls steigt erst an und dann kommt nichts mehr. Ab wann misst die Uhr nichts mehr?",
+    "pruefen": false
+  },
+  "H_R1P2_3": {
+    "datei": "sprache/H_R1P2_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.98,
+    "wer": 0.071,
+    "versuche": 1,
+    "untertitel": "22:12. Trag das in der Fallakte bei „Wann starb Konrad Albers?“ ein.",
+    "erkannt": "22.12 Uhr. Tragt das in der Fallakte bei wann starb Konrad Albers? Ein.",
+    "pruefen": false
+  },
+  "H_R1P3_1": {
+    "datei": "sprache/H_R1P3_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.14,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "„Mein erster Zuschlag.“ Irgendwo im Raum erinnert sich Konrad an seine erste Auktion.",
+    "erkannt": "Mein erster Zuschlag. Irgendwo im Raum erinnert sich Konrad an seine erste Auktion.",
+    "pruefen": false
+  },
+  "H_R1P3_2": {
+    "datei": "sprache/H_R1P3_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.44,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Bei einer Auktion ist der Zuschlag der Preis, bei dem der Hammer fällt. Schau dir die gerahmte Katalogseite an.",
+    "erkannt": "Bei einer Auktion ist der Zuschlag der Preis, bei dem der Hammer fällt. Schau dir die gerahmte Katalogseite an.",
+    "pruefen": false
+  },
+  "H_R1P3_3": {
+    "datei": "sprache/H_R1P3_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.86,
+    "wer": 0.4,
+    "versuche": 3,
+    "untertitel": "Zuschlag: viertausendzweihundert Mark. Die PIN ist 4200.",
+    "erkannt": "Zuschlag 4200 Mark. Die PIN ist 4200.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "H_R1P4_1": {
+    "datei": "sprache/H_R1P4_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.39,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Bei dem Sturm ist es am Fenster ganz schön dunkel. Hast du da unten mal hingeleuchtet?",
+    "erkannt": "Bei dem Sturm ist es am Fenster ganz schön dunkel. Hast du da unten mal hingeleuchtet?",
+    "pruefen": false
+  },
+  "H_R1P4_2": {
+    "datei": "sprache/H_R1P4_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.43,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Unter der Heizkörperverkleidung steckt was. Mit den Fingern kommst du nicht ran, aber vielleicht mit etwas Flachem vom Schreibtisch.",
+    "erkannt": "Unter der Heizkörperverkleidung steckt was. Mit den Fingern kommst du nicht ran, aber vielleicht mit etwas Flachem vom Schreibtisch.",
+    "pruefen": false
+  },
+  "H_R1P4_3": {
+    "datei": "sprache/H_R1P4_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.36,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Erst die Taschenlampe auf den Heizkörper, dann den Brieföffner vom Schreibtisch auf den Spalt.",
+    "erkannt": "Erst die Taschenlampe auf den Heizkörper, dann den Brieföffner vom Schreibtisch auf den Spalt.",
+    "pruefen": false
+  },
+  "H_R1P5_1": {
+    "datei": "sprache/H_R1P5_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.72,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Plakette am Sekretär sagt dir, wie du die Symbole ordnen musst. Und an der Wand hängt eine passende Karte.",
+    "erkannt": "Die Plakette am Sekretär sagt dir, wie du die Symbole ordnen musst. Und an der Wand hängt eine passende Karte.",
+    "pruefen": false
+  },
+  "H_R1P5_2": {
+    "datei": "sprache/H_R1P5_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.46,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Elbe fließt von Hamburg zur Nordsee. Fang in der Stadt an und folge dem Fluss. Was flussaufwärts liegt, gehört nicht dazu.",
+    "erkannt": "Die Elbe fließt von Hamburg zur Nordsee. Fang in der Stadt an und folge dem Fluss. Was flussaufwärts liegt, gehört nicht dazu.",
+    "pruefen": false
+  },
+  "H_R1P5_3": {
+    "datei": "sprache/H_R1P5_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.98,
+    "wer": 0.111,
+    "versuche": 1,
+    "untertitel": "Kirchturm, Leuchtturm, Fähre, Bake. Also Hamburg, Blankenese, Glückstadt, Cuxhaven.",
+    "erkannt": "Kirchturm, Leuchtturm, Fähre, Belg. Also Hamburg, Blankenese, Glückstadt, Cuxhaven.",
+    "pruefen": false
+  },
+  "H_R1P6_1": {
+    "datei": "sprache/H_R1P6_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.08,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Auf dem Schreibtisch fehlt etwas, das da eigentlich hingehört. Folge mal dem Kabel.",
+    "erkannt": "Auf dem Schreibtisch fehlt etwas, das da eigentlich hingehört. Folge mal dem Kabel.",
+    "pruefen": false
+  },
+  "H_R1P6_2": {
+    "datei": "sprache/H_R1P6_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.68,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Am Ladekabel hängt kein Handy. Wo ist es?",
+    "erkannt": "Am Ladekabel hängt kein Handy. Wo ist es?",
+    "pruefen": false
+  },
+  "H_R1P6_3": {
+    "datei": "sprache/H_R1P6_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.84,
+    "wer": 0.077,
+    "versuche": 1,
+    "untertitel": "Untersuch das leere Ladekabel, dann steht es in der Fallakte: Konrads Handy fehlt.",
+    "erkannt": "Untersucht das leere Ladekabel, dann steht es in der Fallakte. Konrads Handy fehlt.",
+    "pruefen": false
+  },
+  "H_R1T_0": {
+    "datei": "sprache/H_R1T_0.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.59,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ohne Konrads Eselsbrücke wird das nichts. Bernd meinte, er hat seine Sachen immer gut versteckt. Schau dir mal den alten Sekretär an.",
+    "erkannt": "Ohne Konrads Eselsbrücke wird das nichts. Bernd meinte, er hat seine Sachen immer gut versteckt. Schau dir mal den alten Sekretär an.",
+    "pruefen": false
+  },
+  "H_R1T_1": {
+    "datei": "sprache/H_R1T_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.71,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Im Notizbuch steht: „Das Jahr, in dem man mich ehrte.“ Wofür hat man ihn geehrt?",
+    "erkannt": "Im Notizbuch steht, das Jahr, in dem man mich ehrte. Wofür hat man ihn geehrt?",
+    "pruefen": false
+  },
+  "H_R1T_2": {
+    "datei": "sprache/H_R1T_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.25,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Glaspreis hat eine Gravur. Dreh ihn in der Inventaransicht um und lies die Jahreszahl. Dann „von hinten gelesen“.",
+    "erkannt": "Der Glaspreis hat eine Gravur. Dreh ihn in der Inventaransicht um und lies die Jahreszahl. Dann von hinten gelesen.",
+    "pruefen": false
+  },
+  "H_R1T_3": {
+    "datei": "sprache/H_R1T_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.47,
+    "wer": 0.571,
+    "versuche": 3,
+    "untertitel": "2015 rückwärts gelesen: 5102.",
+    "erkannt": "2015, rückwärts gelesen, 5102.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "H_R2P1_1": {
+    "datei": "sprache/H_R2P1_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.39,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Aus dem Laborbuch fehlt eine Seite. Aber wer fest aufdrückt, hinterlässt Spuren auf der nächsten.",
+    "erkannt": "Aus dem Laborbuch fehlt eine Seite, aber wer fest aufdrückt, hinterlässt Spuren auf der nächsten.",
+    "pruefen": false
+  },
+  "H_R2P1_2": {
+    "datei": "sprache/H_R2P1_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.16,
+    "wer": 0.5,
+    "versuche": 3,
+    "untertitel": "Alter Detektivtrick: Mit einem weichen Stift flach drüberschraffieren.",
+    "erkannt": "Alter Detektiv-Trick. Mit einem weichen Stift flach drüber schraffieren.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "H_R2P1_3": {
+    "datei": "sprache/H_R2P1_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.27,
+    "wer": 0.083,
+    "versuche": 1,
+    "untertitel": "Nimm den Bleistift aus dem Becher und benutz ihn mit dem Laborbuch.",
+    "erkannt": "Nimm den Bleistift aus dem Becher und benutze ihn mit dem Laborbuch.",
+    "pruefen": false
+  },
+  "H_R2P2_1": {
+    "datei": "sprache/H_R2P2_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.13,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Elif hat zwei Messungen gemacht, 0347 und 0348. Schau dir die Ergebnisse auf dem RFA-Gerät an und dann den Pigmentschrank.",
+    "erkannt": "Elif hat zwei Messungen gemacht. 0, 3, 4, 7 und 0. 3, 4, 8. Schau dir die Ergebnisse auf dem RFA-Gerät an und dann den Pigmentschrank.",
+    "pruefen": false
+  },
+  "H_R2P2_2": {
+    "datei": "sprache/H_R2P2_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 9.78,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Such für jedes gemessene Element das passende Pigment im Schrank. Eine Schicht ist nie älter als ihr jüngstes Pigment. Und pass auf: Zink ohne Barium ist kein Lithopone.",
+    "erkannt": "Such für jedes gemessene Element das passende Pigment im Schrank. Eine Schicht ist nie älter als ihr jüngstes Pigment. Und pass auf, Zink ohne Barium ist kein Lithopone.",
+    "pruefen": false
+  },
+  "H_R2P2_3": {
+    "datei": "sprache/H_R2P2_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 12.98,
+    "wer": 0.0,
+    "versuche": 2,
+    "untertitel": "Für 0347 Titanweiß, seit 1921, also 1921. Für 0348 ist Kobaltblau von 1802 das jüngste Pigment, also 1802.",
+    "erkannt": "Für 0, 3, 4, 7 Titanweiß seit 1921, also 1921. Für 0, 3, 4, 8 ist Kobaltblau von 1802 das jüngste Pigment, also 1802.",
+    "pruefen": false
+  },
+  "H_R2P3_1": {
+    "datei": "sprache/H_R2P3_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.45,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Elifs Karteikarte an der Pinnwand nennt drei Merkmale für echte und künstliche Risse.",
+    "erkannt": "Elifs Karteikarte an der Pinnwand nennt drei Merkmale für echte und künstliche Risse.",
+    "pruefen": false
+  },
+  "H_R2P3_2": {
+    "datei": "sprache/H_R2P3_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.61,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Am deutlichsten ist die Risstiefe. Elif hat sie an jedes Foto geschrieben: „bis Grundierung“ oder „nur Firnis“.",
+    "erkannt": "Am deutlichsten ist die Risstiefe. Elif hat sie an jedes Foto geschrieben, bis Grundierung oder nur Firnis.",
+    "pruefen": false
+  },
+  "H_R2P3_3": {
+    "datei": "sprache/H_R2P3_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.08,
+    "wer": 0.333,
+    "versuche": 3,
+    "untertitel": "Elbstrand-Studie echt. Hafenkräne, Bildnis M. und Nachtfähre künstlich.",
+    "erkannt": "Elbstrandstudie Echt. Hafenkräne, Bildnis M und Nachtfähre künstlich.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "H_R2T_1": {
+    "datei": "sprache/H_R2T_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.78,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "„Elifs Weiß.“ Welches Weiß hat Elif in der Grundierung gefunden?",
+    "erkannt": "Elifs Weiß. Welches Weiß hat Elif in der Grundierung gefunden?",
+    "pruefen": false
+  },
+  "H_R2T_2": {
+    "datei": "sprache/H_R2T_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.1,
+    "wer": 0.118,
+    "versuche": 2,
+    "untertitel": "Titanweiß. „Sein Zeichen“ ist das chemische Symbol, „sein Jahrgang“ das Jahr, seit dem es das Pigment gibt.",
+    "erkannt": "Titanweiß. Sein Zeichen ist das chemische Symbol, sein Jahrgang das Jahr, seitdem es das Pigment gibt.",
+    "pruefen": false
+  },
+  "H_R2T_3": {
+    "datei": "sprache/H_R2T_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 8.59,
+    "wer": 0.308,
+    "versuche": 3,
+    "untertitel": "T, I für Titan, dann 1921. Also TI1921.",
+    "erkannt": "T, I für Titan, dann 1921. Also T, I, 1, 9, 2, 1.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "H_R3P1_1": {
+    "datei": "sprache/H_R3P1_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 8.07,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Konrad hat dir eine Notiz dagelassen: „Mit Brandes-Originalen vergleichen.“ Leg die beiden Briefe nebeneinander und nimm seinen Spickzettel dazu.",
+    "erkannt": "Konrad hat dir eine Notiz dagelassen. Mit Brandes Originalen vergleichen. Leg die beiden Briefe nebeneinander und nimm seinen Spickzettel dazu.",
+    "pruefen": false
+  },
+  "H_R3P1_2": {
+    "datei": "sprache/H_R3P1_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.91,
+    "wer": 0.118,
+    "versuche": 3,
+    "untertitel": "Schau dir die Adresszeile genau an. Und was sagt der Spickzettel über Papier unter UV-Licht?",
+    "erkannt": "Schau dir die Adresszeile genau an. Und was sagt der Spickzettel über Papier unter U-Wau-Licht?",
+    "pruefen": false
+  },
+  "H_R3P1_2B": {
+    "datei": "sprache/H_R3P1_2B.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.74,
+    "wer": 0.143,
+    "versuche": 2,
+    "untertitel": "Die UV-Lampe liegt übrigens noch oben in der Werkstatt. Hol sie dir.",
+    "erkannt": "Die U-Wau-Lampe liegt übrigens noch oben in der Werkstatt. Hol sie dir.",
+    "pruefen": false
+  },
+  "H_R3P1_3": {
+    "datei": "sprache/H_R3P1_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.39,
+    "wer": 0.167,
+    "versuche": 3,
+    "untertitel": "Markier die Postleitzahl 20457 und leuchte den Brief mit der UV-Lampe an.",
+    "erkannt": "Markiere die Postleitzahl 2, 0, 4, 5, 7 und leuchte den Brief mit der U-Wau-Lampe an.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 10.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern einzeln, „U-Wau“ für UV), Inhalt vollständig gesprochen."
+  },
+  "H_R3P2_1": {
+    "datei": "sprache/H_R3P2_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.59,
+    "wer": 0.0,
+    "versuche": 2,
+    "untertitel": "Konrad schreibt: „Konto prüfen! Wo noch?“ Vergleiche die Auszahlungskonten der Verträge.",
+    "erkannt": "Konrad schreibt, Konto prüfen. Wo noch? Vergleiche die Auszahlungskonten der Verträge.",
+    "pruefen": false
+  },
+  "H_R3P2_2": {
+    "datei": "sprache/H_R3P2_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 8.81,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Firmennamen können sich ändern, ein Konto nicht so schnell. Such die IBAN der „Nachtfähre“ in den anderen Verträgen. Vorsicht bei ähnlich klingenden Namen.",
+    "erkannt": "Firmennamen können sich ändern, ein Konto nicht so schnell. Such die IBAN der Nachtfähre in den anderen Verträgen. Vorsicht bei ähnlich klingenden Namen.",
+    "pruefen": false
+  },
+  "H_R3P2_3": {
+    "datei": "sprache/H_R3P2_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.7,
+    "wer": 0.062,
+    "versuche": 1,
+    "untertitel": "Die Verträge 3, 5 und 7: Hafenkräne, Bildnis M. und Nachtfähre. Alle mit derselben dänischen IBAN.",
+    "erkannt": "Die Verträge 3, 5 und 7, Hafenkräne, Bildnis M und Nachtfähre. Alle mit derselben dänischen IBAN.",
+    "pruefen": false
+  },
+  "H_R3P3_1": {
+    "datei": "sprache/H_R3P3_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.63,
+    "wer": 0.214,
+    "versuche": 3,
+    "untertitel": "Wer steckt hinter Lund Kunst ApS? Das Fax aus Dänemark verrät es.",
+    "erkannt": "Wer steckt hinter Lund Kunst APS? Das Fax aus Dänemark verrät es.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "H_R3P3_2": {
+    "datei": "sprache/H_R3P3_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.0,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Der Direktor heißt Henrik Lund. Wo taucht ein Henrik noch auf? Schau ins Bücherregal und in die alten Gästelisten.",
+    "erkannt": "Der Direktor heißt Henrik Lund. Wo taucht ein Henrik noch auf? Schau ins Bücherregal und in die alten Gästelisten.",
+    "pruefen": false
+  },
+  "H_R3P3_3": {
+    "datei": "sprache/H_R3P3_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 12.45,
+    "wer": 0.25,
+    "versuche": 3,
+    "untertitel": "Sander zu Henrik Lund, mit der Gästeliste 2022 oder der Widmung. Henrik Lund zu Lund Kunst ApS, mit dem CVR-Auszug. Lund Kunst ApS zu den Bildern, mit den Einlieferungsverträgen.",
+    "erkannt": "Sander zu Henrik Lund mit der Gästeliste 2022 oder der Widmung. Henrik Lund zu Lund Kunst APS mit dem CWR-Auszug. Lund Kunst APS zu den Bildern mit den Einlieferungsverträgen.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "H_R3T_1": {
+    "datei": "sprache/H_R3T_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.6,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "„Lunds Konto.“ Das hast du gerade gefunden.",
+    "erkannt": "Lunds Konto. Das hast du gerade gefunden.",
+    "pruefen": false
+  },
+  "H_R3T_2": {
+    "datei": "sprache/H_R3T_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.43,
+    "wer": 0.136,
+    "versuche": 2,
+    "untertitel": "Die IBAN von Lund Kunst ApS endet auf 1162 43. Du brauchst die letzten sechs Ziffern.",
+    "erkannt": "Die IBAN von Lund Kunst APS endet auf 1 16243. Du brauchst die letzten sechs Ziffern.",
+    "pruefen": false
+  },
+  "H_R3T_3": {
+    "datei": "sprache/H_R3T_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.05,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "116243.",
+    "erkannt": "1, 1, 6, 2, 4, 3.",
+    "pruefen": false
+  },
+  "H_R4P1_1": {
+    "datei": "sprache/H_R4P1_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.61,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Lies die Aufkleber im Raum. Auf jedem steht, was laufen muss.",
+    "erkannt": "Lies die Aufkleber im Raum. Auf jedem steht, was laufen muss.",
+    "pruefen": false
+  },
+  "H_R4P1_2": {
+    "datei": "sprache/H_R4P1_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 7.29,
+    "wer": 0.118,
+    "versuche": 1,
+    "untertitel": "Notlicht, Server, Serverlüftung und Admin-PC. Und für Bernds Sachen noch Drucker und Kartenleser. Rechne mal zusammen.",
+    "erkannt": "Notlicht, Server, Server-Lüftung und Admin-PC und für Bernds Sachen noch Drucker und Kartenleser. Rechne mal zusammen.",
+    "pruefen": false
+  },
+  "H_R4P1_3": {
+    "datei": "sprache/H_R4P1_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.48,
+    "wer": 0.071,
+    "versuche": 1,
+    "untertitel": "Schalter eins bis sechs an, sieben bis zehn aus. Das ergibt genau zehn Ampere.",
+    "erkannt": "Schalte 1 bis 6 an, 7 bis 10 aus. Das ergibt genau 10 Ampere.",
+    "pruefen": false
+  },
+  "H_R4P2_1": {
+    "datei": "sprache/H_R4P2_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.62,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Du hast doch eine Gästekarte aus Konrads Büro dabei.",
+    "erkannt": "Du hast doch eine Gästekarte aus Konrads Büro dabei.",
+    "pruefen": false
+  },
+  "H_R4P2_2": {
+    "datei": "sprache/H_R4P2_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.53,
+    "wer": 0.125,
+    "versuche": 1,
+    "untertitel": "Hier steht ein Kartenleser. Der verrät dir, wem G-07 gehört. Strom braucht er natürlich.",
+    "erkannt": "Hier steht ein Kartenleser. Der verrät dir, wem G07 gehört. Strom braucht er natürlich.",
+    "pruefen": false
+  },
+  "H_R4P2_3": {
+    "datei": "sprache/H_R4P2_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.74,
+    "wer": 0.222,
+    "versuche": 3,
+    "untertitel": "Leg die Gästekarte G-07 auf den Kartenleser.",
+    "erkannt": "Leg die Gästekarte G07 auf den Kartenleser.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 08.12.2026: Wortlaut vollständig gesprochen, Abweichung nur in der Schreibweise des Codes (G07 statt Geh null sieben)."
+  },
+  "H_R4P3_1": {
+    "datei": "sprache/H_R4P3_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.74,
+    "wer": 0.067,
+    "versuche": 1,
+    "untertitel": "Die Gerätenamen verraten schon einiges. Für den Rest vergleichst du die Uhrzeiten mit dem Zutrittsprotokoll.",
+    "erkannt": "Die Gerätennamen verraten schon einiges. Für den Rest vergleichst du die Uhrzeiten mit dem Zutrittsprotokoll.",
+    "pruefen": false
+  },
+  "H_R4P3_2": {
+    "datei": "sprache/H_R4P3_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.99,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Wer in derselben Minute durchs Drehkreuz geht, in der sich ein Handy aus dem WLAN abmeldet, dem gehört vermutlich das Handy. Das „Pixel 8“ geht um 19:31, Elif um 19:30.",
+    "erkannt": "Wer in derselben Minute durchs Drehkreuz geht, in der sich ein Handy aus dem WLAN abmeldet, dem gehört vermutlich das Handy. Das Pixel 8 geht um 19.31 Uhr, Elif um 19.30 Uhr.",
+    "pruefen": false
+  },
+  "H_R4P3_3": {
+    "datei": "sprache/H_R4P3_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 15.19,
+    "wer": 0.121,
+    "versuche": 2,
+    "untertitel": "Konrad: iPhone von Konrad. Sander: iPhone von Miriam. Jonas: Galaxy-JA. Wolff: VW-iPhone. Elif: Pixel 8. Bernd: KB-Dienst. Und zeitgleich mit Miriams Handy verschwindet das iPhone von Konrad.",
+    "erkannt": "Konrad, iPhone von Konrad. Sander, iPhone von Miriam. Jonas, Galaxy Jot A. Wolf, WOW-iPhone. Elif, Pixel 8. Bernd, KB-Dienst. Und zeitgleich mit Miriams Handy verschwindet das iPhone von Konrad.",
+    "pruefen": false
+  },
+  "H_R4P4_1": {
+    "datei": "sprache/H_R4P4_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.81,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Geh die Personen einzeln durch. Für jede brauchst du einen Beleg: rein, raus oder Kontrollpunkt.",
+    "erkannt": "Geh die Personen einzeln durch. Für jede brauchst du einen Beleg, Rein, Raus oder Kontrollpunkt.",
+    "pruefen": false
+  },
+  "H_R4P4_2": {
+    "datei": "sprache/H_R4P4_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 11.09,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ins Haus kommt man nur durchs Drehkreuz oder die Garage, und beides wird protokolliert. Wer vor 22:12 raus und erst danach wieder rein ist, war nicht da. Bernds Kontrollpunkte zeigen, wo er war.",
+    "erkannt": "Ins Haus kommt man nur durchs Drehkreuz oder die Garage und beides wird protokolliert. Wer vor 22.12 Uhr raus und erst danach wieder rein ist, war nicht da. Bernds Kontrollpunkte zeigen, wo er war.",
+    "pruefen": false
+  },
+  "H_R4P4_3": {
+    "datei": "sprache/H_R4P4_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 14.13,
+    "wer": 0.029,
+    "versuche": 1,
+    "untertitel": "Wolff, Jonas und Elif: außer Haus. Bernd: im Haus, nachweislich woanders. Sander: im Haus, ohne Alibi. Und Sander war es auch um 21:22 an der Werkstatt und um 22:19 am Notausgang.",
+    "erkannt": "Wolf, Jonas und Elif, außer Haus. Bernd, im Haus, nachweislich woanders. Sander, im Haus, ohne Alibi. Und Sander war es auch um 21.22 Uhr an der Werkstatt und um 22.19 Uhr am Notausgang.",
+    "pruefen": false
+  },
+  "H_R4T_1": {
+    "datei": "sprache/H_R4T_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.05,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "„Wie lange mein Haus schläft.“ Von wann bis wann gilt der Tresormodus?",
+    "erkannt": "Wie lange mein Haus schläft. Von wann bis wann gilt der Tresormodus?",
+    "pruefen": false
+  },
+  "H_R4T_2": {
+    "datei": "sprache/H_R4T_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 10.37,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Im Alarmprotokoll steht, wann Konrad ihn eingeschaltet hat: 21:44, nicht 21:48. Enden soll er um neun Uhr morgens. Wie lange ist das?",
+    "erkannt": "Im Alarmprotokoll steht, wann Konrad ihn eingeschaltet hat. 21.44 Uhr, nicht 21.48 Uhr. Enden soll er um 9 Uhr morgens. Wie lange ist das?",
+    "pruefen": false
+  },
+  "H_R4T_3": {
+    "datei": "sprache/H_R4T_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.45,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Elf Stunden und sechzehn Minuten. Stell die Scheiben auf 11 und 16.",
+    "erkannt": "11 Stunden und 16 Minuten. Stell die Scheiben auf 11 und 16.",
+    "pruefen": false
+  },
+  "H_R5P1_1": {
+    "datei": "sprache/H_R5P1_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.23,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Geh deine Fallakte durch: Wer hatte Gelegenheit, und wer ein Motiv?",
+    "erkannt": "Geh deine Fallakte durch. Wer hatte Gelegenheit und wer ein Motiv?",
+    "pruefen": false
+  },
+  "H_R5P1_2": {
+    "datei": "sprache/H_R5P1_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 6.28,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Laut Zeitleiste hatte nur eine Person Gelegenheit. Die Tatwaffe kennst du aus dem Kurzbefund, die Uhrzeit von der Smartwatch.",
+    "erkannt": "Laut Zeitleiste hatte nur eine Person Gelegenheit. Die Tatwaffe kennst du aus dem Kurzbefund, die Uhrzeit von der Smartwatch.",
+    "pruefen": false
+  },
+  "H_R5P1_3": {
+    "datei": "sprache/H_R5P1_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.94,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Dr. Miriam Sander, Vertuschung des Kunstbetrugs, Kristallprisma, 22:12.",
+    "erkannt": "Dr. Miriam Sander, Vertuschung des Kunstbetrugs, Kristallprisma, 22.12 Uhr.",
+    "pruefen": false
+  },
+  "H_R5C1_1": {
+    "datei": "sprache/H_R5C1_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.68,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Womit hast du bewiesen, dass die „Nachtfähre“ nicht von 1913 ist?",
+    "erkannt": "Womit hast du bewiesen, dass die Nachtfähre nicht von 1913 ist?",
+    "pruefen": false
+  },
+  "H_R5C1_2": {
+    "datei": "sprache/H_R5C1_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.5,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Denk an die Werkstatt. Pigmente, Titanweiß.",
+    "erkannt": "Denk an die Werkstatt. Pigmente, Titanweiß.",
+    "pruefen": false
+  },
+  "H_R5C1_3": {
+    "datei": "sprache/H_R5C1_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.13,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Leg den RFA-Befund vor.",
+    "erkannt": "Leg den RFA-Befund vor.",
+    "pruefen": false
+  },
+  "H_R5C2_1": {
+    "datei": "sprache/H_R5C2_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.51,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Sie behauptet, die Firma nicht zu kennen. Aber wen kennt sie sehr gut?",
+    "erkannt": "Sie behauptet, die Firma nicht zu kennen. Aber wen kennt sie sehr gut?",
+    "pruefen": false
+  },
+  "H_R5C2_2": {
+    "datei": "sprache/H_R5C2_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.1,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Denk an die Verbindungskette aus dem Archiv.",
+    "erkannt": "Denk an die Verbindungskette aus dem Archiv.",
+    "pruefen": false
+  },
+  "H_R5C2_3": {
+    "datei": "sprache/H_R5C2_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.02,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Leg das Dossier Sander–Lund vor.",
+    "erkannt": "Leg das Dossier Sander Lund vor.",
+    "pruefen": false
+  },
+  "H_R5C3_1": {
+    "datei": "sprache/H_R5C3_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.17,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Gästeliste ist aus Papier. Was sagt das System?",
+    "erkannt": "Die Gästeliste ist aus Papier. Was sagt das System?",
+    "pruefen": false
+  },
+  "H_R5C3_2": {
+    "datei": "sprache/H_R5C3_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.32,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Das Drehkreuz protokolliert jeden, der geht.",
+    "erkannt": "Das Drehkreuz protokolliert jeden, der geht.",
+    "pruefen": false
+  },
+  "H_R5C3_3": {
+    "datei": "sprache/H_R5C3_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.23,
+    "wer": 0.0,
+    "versuche": 3,
+    "untertitel": "Leg das Zutrittsprotokoll vor.",
+    "erkannt": "Leg das Zutrittsprotokoll vor.",
+    "pruefen": false
+  },
+  "H_R5C4_1": {
+    "datei": "sprache/H_R5C4_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.17,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ab Viertel nach neun im Hotel? Wo war ihr Handy?",
+    "erkannt": "Ab viertel nach neun im Hotel? Wo war ihr Handy?",
+    "pruefen": false
+  },
+  "H_R5C4_2": {
+    "datei": "sprache/H_R5C4_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.43,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Ein Handy meldet sich im WLAN an und ab.",
+    "erkannt": "Ein Handy meldet sich im WLAN an und ab.",
+    "pruefen": false
+  },
+  "H_R5C4_3": {
+    "datei": "sprache/H_R5C4_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 1.85,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Leg das WLAN-Protokoll vor.",
+    "erkannt": "Leg das WLAN-Protokoll vor.",
+    "pruefen": false
+  },
+  "H_R5C5_1": {
+    "datei": "sprache/H_R5C5_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.98,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Nie im Büro? Was hast du unter der Heizung gefunden?",
+    "erkannt": "Nie im Büro? Was hast du unter der Heizung gefunden?",
+    "pruefen": false
+  },
+  "H_R5C5_2": {
+    "datei": "sprache/H_R5C5_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.13,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Die Karte mit dem abgerissenen Band.",
+    "erkannt": "Die Karte mit dem abgerissenen Band.",
+    "pruefen": false
+  },
+  "H_R5C5_3": {
+    "datei": "sprache/H_R5C5_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.32,
+    "wer": 0.286,
+    "versuche": 3,
+    "untertitel": "Leg die Gästekarte G-07 vor.",
+    "erkannt": "Leg die Gästekarte G07 vor.",
+    "pruefen": false,
+    "pruefvermerk": "Manuell geprüft am 07.12.2026: Abweichung nur in der Schreibweise der Erkennung (Ziffern, Abkürzungen, Zusammenschreibung), Inhalt vollständig gesprochen."
+  },
+  "H_R5C6_1": {
+    "datei": "sprache/H_R5C6_1.mp3",
+    "sprecher": "HAN",
+    "dauer": 3.31,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Hör genau hin. Sie weiß etwas, das sie gar nicht wissen kann.",
+    "erkannt": "Hör genau hin. Sie weiß etwas, das sie gar nicht wissen kann.",
+    "pruefen": false
+  },
+  "H_R5C6_2": {
+    "datei": "sprache/H_R5C6_2.mp3",
+    "sprecher": "HAN",
+    "dauer": 4.86,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Was haben wir der Presse gesagt, und was nicht? Und was hat Bernd gesehen, als er Konrad fand?",
+    "erkannt": "Was haben wir der Presse gesagt und was nicht? Und was hat Bernd gesehen, als er Konrad fand?",
+    "pruefen": false
+  },
+  "H_R5C6_3": {
+    "datei": "sprache/H_R5C6_3.mp3",
+    "sprecher": "HAN",
+    "dauer": 2.3,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Markiere das Wort „Bibliotheksleiter“.",
+    "erkannt": "Markiere das Wort Bibliotheksleiter.",
+    "pruefen": false
+  },
+  "H_GEN_ROOMDONE": {
+    "datei": "sprache/H_GEN_ROOMDONE.mp3",
+    "sprecher": "HAN",
+    "dauer": 8.08,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Diesen Raum haben wir schon gelöst. Schau dich ruhig noch einmal um, vielleicht findest du ein Extra. Weiter geht es über den Fallpfad oben rechts.",
+    "erkannt": "Diesen Raum haben wir schon gelöst. Schau dich ruhig noch einmal um, vielleicht findest du ein extra. Weiter geht es über den Fallpfad oben rechts.",
+    "pruefen": false
+  },
+  "H_GEN_ROOMDONE_ALL": {
+    "datei": "sprache/H_GEN_ROOMDONE_ALL.mp3",
+    "sprecher": "HAN",
+    "dauer": 5.92,
+    "wer": 0.0,
+    "versuche": 1,
+    "untertitel": "Diesen Raum haben wir schon gelöst, und gefunden hast du hier auch alles. Weiter geht es über den Fallpfad oben rechts.",
+    "erkannt": "Diesen Raum haben wir schon gelöst und gefunden hast du hier auch alles. Weiter geht es über den Fallpfad oben rechts.",
+    "pruefen": false
+  }
+}

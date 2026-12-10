@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Der letzte Zuschlag – Styleguide</title>
+<!-- Tokens und Bausteine kommen direkt aus dem Spiel, damit der Styleguide nie veraltet (docs/07 Abschnitt 4, Regeln: docs/13 Abschnitt 4). -->
+<link rel="stylesheet" href="../spiel/css/basis.css">
+<link rel="stylesheet" href="../spiel/css/dialoge.css">
+<link rel="stylesheet" href="../spiel/css/raetsel.css">
+<style>
+/* Nur Seitenaufbau des Styleguides */
+html, body { height: auto; overflow: auto; }
+body { margin: 0; background: var(--nacht-900); color: var(--text-hell); font: 700 16px/1.5 var(--schrift); }
+main { max-width: 1240px; margin: 0 auto; padding: 48px 32px 120px; }
+h1 { font-size: var(--t-titel); font-weight: 900; margin: 16px 0 4px; }
+h2 { font-size: var(--t-1); font-weight: 900; margin: 64px 0 var(--a2); }
+h3 { font-size: var(--t-2); font-weight: 900; margin: var(--a6) 0 var(--a3); color: var(--gelb); }
+p.lead { color: var(--text-gedimmt); max-width: 760px; margin: 0; }
+code { font-family: var(--daten); font-size: var(--t-mini); color: var(--text-gedimmt); }
+.papier code { color: var(--papier-tinte-2); }
+.zeile { display: flex; flex-wrap: wrap; gap: var(--a4); align-items: center; }
+.spalten { display: grid; grid-template-columns: 1fr 1fr; gap: var(--a6); align-items: start; }
+.regeln { display: grid; grid-template-columns: 1fr 1fr; gap: var(--a3) var(--a6); margin-top: var(--a4); font-size: var(--t-klein); }
+.regeln li { margin-bottom: 6px; }
+.regeln .nein { color: var(--rot-text); } .regeln .ja { color: var(--gruen-text); }
+.muster { display: flex; flex-direction: column; gap: 6px; width: 140px; font-size: var(--t-mini); }
+.muster b { height: 72px; border-radius: var(--r-innen); background: var(--f); box-shadow: 0 var(--kante) 0 var(--k, var(--f)); }
+.typo { display: flex; flex-direction: column; gap: var(--a3); }
+.typo .z { display: grid; grid-template-columns: 220px 1fr; align-items: baseline; gap: var(--a4); }
+.staffel { display: flex; gap: var(--a5); align-items: flex-end; }
+.staffel > div > div { background: var(--nacht-600); }
+.staffel span { display: block; font-size: var(--t-mini); color: var(--text-gedimmt); margin-top: 6px; }
+.flaeche.demo { padding: var(--a5) var(--a6); }
+.band-demo { position: relative; height: 128px; overflow: hidden; border-radius: var(--r-innen); background: var(--nacht-800); }
+.band-demo .feedback { position: absolute; }
+.icons { display: flex; flex-wrap: wrap; gap: var(--a3); }
+.icons div { width: 96px; display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: var(--t-mini); color: var(--text-gedimmt); }
+.icons svg.i { width: 32px; height: 32px; color: var(--text-hell); }
+.knoten-demo { display: flex; gap: var(--a6); align-items: flex-start; padding: var(--a4) 0 var(--a6); }
+.knoten-demo .k { display: flex; flex-direction: column; align-items: center; gap: 12px; }
+.knoten-demo .kreis { width: 76px; height: 76px; border-radius: 50%; display: grid; place-items: center; }
+.knoten-demo .kreis svg.i { width: 38px; height: 38px; }
+.knoten-demo .gesperrt .kreis { background: var(--nacht-600); color: var(--text-gedimmt); box-shadow: 0 6px 0 var(--nacht-950); }
+.knoten-demo .aktiv .kreis { background: var(--gelb); color: var(--nacht-800); box-shadow: 0 6px 0 var(--gelb-kante); animation: puls 2s ease-in-out infinite; }
+.knoten-demo .geloest .kreis { background: var(--gruen); color: var(--nacht-900); box-shadow: 0 6px 0 var(--gruen-kante); }
+.knoten-demo .name { font-size: var(--t-mini); font-weight: 900; background: rgba(7, 13, 26, .9); border-radius: var(--r-feld); padding: 4px 10px; display: flex; flex-direction: column; align-items: center; }
+.knoten-demo .aktiv .name { background: var(--gelb); color: var(--nacht-900); box-shadow: 0 3px 0 var(--gelb-kante); }
+.knoten-demo .sterne { display: flex; color: var(--gelb); } .knoten-demo .sterne svg.i { width: 16px; height: 16px; } .knoten-demo .sterne .leer { color: var(--nacht-500); }
+.figur-demo { display: grid; grid-template-columns: 120px 1fr; gap: var(--a5); align-items: start; max-width: 600px; }
+.figur-demo .kopf { width: 112px; height: 112px; border-radius: 50%; background: var(--tuerkis); box-shadow: 0 6px 0 var(--tuerkis-kante); display: grid; place-items: center; color: var(--nacht-900); }
+.figur-demo .kopf svg.i { width: 48px; height: 48px; }
+.figur-demo .spalte { display: flex; flex-direction: column; gap: var(--a3); padding-top: var(--a4); }
+/* wie .werte im Bericht: vier Spalten, Zahlen auf einer Grundlinie */
+.werte-demo { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: auto auto auto; column-gap: var(--a3); background: var(--papier); color: var(--tinte); border-radius: var(--r-aussen); padding: var(--a5) var(--a6); box-shadow: 0 6px 0 var(--papier-kante); max-width: 640px; }
+.werte-demo .w { display: grid; grid-row: span 3; grid-template-rows: subgrid; justify-items: center; row-gap: 4px; text-align: center; }
+.werte-demo .scheibchen { width: 36px; height: 36px; }
+.werte-demo b { font-size: var(--t-2); line-height: 1.1; align-self: end; }
+.werte-demo small { font-size: var(--t-mini); color: var(--papier-tinte-2); }
+</style>
+</head>
+<body>
+<!-- ICON-SPRITE:START -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" fill="currentColor"><symbol id="i-inventar" viewBox="0 0 48 48" fill="currentColor"><path d="M18 14v-2a6 6 0 0 1 12 0v2" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path fill-rule="evenodd" d="M17 14h14a9 9 0 0 1 9 9v10a9 9 0 0 1 -9 9h-14a9 9 0 0 1 -9 -9v-10a9 9 0 0 1 9 -9z M19 24h10a3 3 0 0 1 3 3v2a3 3 0 0 1 -3 3h-10a3 3 0 0 1 -3 -3v-2a3 3 0 0 1 3 -3z"/></symbol><symbol id="i-fallakte" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M16 5h18a6 6 0 0 1 6 6v26a6 6 0 0 1 -6 6h-18a6 6 0 0 1 -6 -6v-26a6 6 0 0 1 6 -6z M15.25 9h0.0a1.25 1.25 0 0 1 1.25 1.25v27.5a1.25 1.25 0 0 1 -1.25 1.25h-0.0a1.25 1.25 0 0 1 -1.25 -1.25v-27.5a1.25 1.25 0 0 1 1.25 -1.25z M22 13h11a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-11a2 2 0 0 1 -2 -2v-0a2 2 0 0 1 2 -2z M22 21h11a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-11a2 2 0 0 1 -2 -2v-0a2 2 0 0 1 2 -2z M22 29h6a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2v-0a2 2 0 0 1 2 -2z"/></symbol><symbol id="i-telefon" viewBox="0 0 48 48" fill="currentColor"><path d="M14.5 6.5c1.6-.9 3.6-.4 4.5 1.2l3.4 5.9c.9 1.6.5 3.5-.9 4.5l-2.6 1.9c1.9 4.1 5.2 7.5 9.3 9.4l1.9-2.6c1-1.4 3-1.8 4.5-.9l5.9 3.4c1.6.9 2.1 2.9 1.2 4.5l-2 3.4c-1.2 2.1-3.6 3.3-6 2.8C19.1 37.4 10.6 28.9 8 16.4c-.5-2.4.7-4.8 2.8-6z"/></symbol><symbol id="i-lupe" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M7 21a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z M12.5 21a8.5 8.5 0 1 0 17.0 0a8.5 8.5 0 1 0 -17.0 0z"/><path d="M31.5 31.5L40 40" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-uhr" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M4 24a20 20 0 1 0 40 0a20 20 0 1 0 -40 0z M9.5 24a14.5 14.5 0 1 0 29.0 0a14.5 14.5 0 1 0 -29.0 0z"/><path d="M24 14v10l7 5" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-menue" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M11 10h26a3 3 0 0 1 3 3v0a3 3 0 0 1 -3 3h-26a3 3 0 0 1 -3 -3v-0a3 3 0 0 1 3 -3z M11 21h26a3 3 0 0 1 3 3v0a3 3 0 0 1 -3 3h-26a3 3 0 0 1 -3 -3v-0a3 3 0 0 1 3 -3z M11 32h26a3 3 0 0 1 3 3v0a3 3 0 0 1 -3 3h-26a3 3 0 0 1 -3 -3v-0a3 3 0 0 1 3 -3z"/></symbol><symbol id="i-zurueck" viewBox="0 0 48 48" fill="currentColor"><path d="M29 10L15 24l14 14" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-lautsprecher" viewBox="0 0 48 48" fill="currentColor"><path d="M8 19a3 3 0 0 1 3-3h6l9-8a2 2 0 0 1 3.4 1.5v29a2 2 0 0 1-3.4 1.5l-9-8h-6a3 3 0 0 1-3-3z"/><path d="M34 18a8 8 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M38.5 13a15 15 0 0 1 0 22" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-stern" viewBox="0 0 48 48" fill="currentColor"><path d="M24 7l5 10.5 11.5 1.6-8.3 8 2 11.4L24 33l-10.2 5.5 2-11.4-8.3-8L19 17.5z" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></symbol><symbol id="i-haken" viewBox="0 0 48 48" fill="currentColor"><path d="M11 25l9 9 17-19" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-kreuz" viewBox="0 0 48 48" fill="currentColor"><path d="M13 13l22 22M35 13L13 35" fill="none" stroke="currentColor" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-schloss" viewBox="0 0 48 48" fill="currentColor"><path d="M16 22v-6a8 8 0 0 1 16 0v6" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path fill-rule="evenodd" d="M16 21h16a7 7 0 0 1 7 7v8a7 7 0 0 1 -7 7h-16a7 7 0 0 1 -7 -7v-8a7 7 0 0 1 7 -7z M20.5 30a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0z M24.0 31h0.0a1.5 1.5 0 0 1 1.5 1.5v4.0a1.5 1.5 0 0 1 -1.5 1.5h-0.0a1.5 1.5 0 0 1 -1.5 -1.5v-4.0a1.5 1.5 0 0 1 1.5 -1.5z"/></symbol><symbol id="i-hinweis" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M10 20a14 14 0 1 0 28 0a14 14 0 1 0 -28 0z M20.5 31h7.0a1.5 1.5 0 0 1 1.5 1.5v0.0a1.5 1.5 0 0 1 -1.5 1.5h-7.0a1.5 1.5 0 0 1 -1.5 -1.5v-0.0a1.5 1.5 0 0 1 1.5 -1.5z"/><path fill-rule="evenodd" d="M20.5 34h7.0a2.5 2.5 0 0 1 2.5 2.5v0.0a2.5 2.5 0 0 1 -2.5 2.5h-7.0a2.5 2.5 0 0 1 -2.5 -2.5v-0.0a2.5 2.5 0 0 1 2.5 -2.5z M22 40h4a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-4a2 2 0 0 1 -2 -2v-0a2 2 0 0 1 2 -2z"/></symbol><symbol id="i-raum-buero" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M12.5 39h23.0a2.5 2.5 0 0 1 2.5 2.5v0.0a2.5 2.5 0 0 1 -2.5 2.5h-23.0a2.5 2.5 0 0 1 -2.5 -2.5v-0.0a2.5 2.5 0 0 1 2.5 -2.5z"/><path d="M24 39V27l-8-9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M13 9l14 6-3 7a8 8 0 0 1-14-6z"/><path fill-rule="evenodd" d="M12.5 25a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0z"/></symbol><symbol id="i-raum-werkstatt" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M24 6C13 6 5 14 5 23c0 8 6 13 12 12 3-.5 3-4 6-4 4 0 3 6 8 6 6 0 12-6 12-14C43 13 35 6 24 6z M12 19a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z M20 14a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z M29 16a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z M32 25a3 3 0 1 0 6 0a3 3 0 1 0 -6 0z"/></symbol><symbol id="i-raum-archiv" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M15 5h18a5 5 0 0 1 5 5v28a5 5 0 0 1 -5 5h-18a5 5 0 0 1 -5 -5v-28a5 5 0 0 1 5 -5z M16 9h16a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2v-5a2 2 0 0 1 2 -2z M22.5 11.5h3.0a1.5 1.5 0 0 1 1.5 1.5v0.0a1.5 1.5 0 0 1 -1.5 1.5h-3.0a1.5 1.5 0 0 1 -1.5 -1.5v-0.0a1.5 1.5 0 0 1 1.5 -1.5z M16 21h16a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2v-5a2 2 0 0 1 2 -2z M22.5 23.5h3.0a1.5 1.5 0 0 1 1.5 1.5v0.0a1.5 1.5 0 0 1 -1.5 1.5h-3.0a1.5 1.5 0 0 1 -1.5 -1.5v-0.0a1.5 1.5 0 0 1 1.5 -1.5z M16 33h16a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2v-2a2 2 0 0 1 2 -2z"/></symbol><symbol id="i-raum-zentrale" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M10 8h28a5 5 0 0 1 5 5v16a5 5 0 0 1 -5 5h-28a5 5 0 0 1 -5 -5v-16a5 5 0 0 1 5 -5z M11 12h26a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-26a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2z M19.5 21a4.5 4.5 0 1 0 9.0 0a4.5 4.5 0 1 0 -9.0 0z"/><path fill-rule="evenodd" d="M22 34h4a1 1 0 0 1 1 1v3a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-3a1 1 0 0 1 1 -1z M16 38h16a2 2 0 0 1 2 2v0a2 2 0 0 1 -2 2h-16a2 2 0 0 1 -2 -2v-0a2 2 0 0 1 2 -2z"/></symbol><symbol id="i-raum-saal" viewBox="0 0 48 48" fill="currentColor"><g transform="rotate(-38 24 24)"><path fill-rule="evenodd" d="M15 7h16a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-16a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4z"/><path fill-rule="evenodd" d="M23.0 17h0.0a2.5 2.5 0 0 1 2.5 2.5v18.0a2.5 2.5 0 0 1 -2.5 2.5h-0.0a2.5 2.5 0 0 1 -2.5 -2.5v-18.0a2.5 2.5 0 0 1 2.5 -2.5z"/></g><path fill-rule="evenodd" d="M29.5 38h10.0a2.5 2.5 0 0 1 2.5 2.5v0.0a2.5 2.5 0 0 1 -2.5 2.5h-10.0a2.5 2.5 0 0 1 -2.5 -2.5v-0.0a2.5 2.5 0 0 1 2.5 -2.5z"/></symbol><symbol id="i-sym-kirchturm" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M24 3l6 15H18z"/><path fill-rule="evenodd" d="M19 18h10a2 2 0 0 1 2 2v19a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-19a2 2 0 0 1 2 -2z M20.5 25a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0z"/><path fill-rule="evenodd" d="M14 38h20a2 2 0 0 1 2 2v2a2 2 0 0 1 -2 2h-20a2 2 0 0 1 -2 -2v-2a2 2 0 0 1 2 -2z"/></symbol><symbol id="i-sym-leuchtturm" viewBox="0 0 48 48" fill="currentColor"><path d="M17 8l7-5 7 5z"/><path fill-rule="evenodd" d="M20 8h8a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-8a2 2 0 0 1 -2 -2v-3a2 2 0 0 1 2 -2z M22 10h4a1 1 0 0 1 1 1v1a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1v-1a1 1 0 0 1 1 -1z"/><path fill-rule="evenodd" d="M19 16h10l3 27H16z M18.4 22h11.2l.6 5H17.8z"/><path d="M14 11.5H8M40 11.5h-6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-sym-faehre" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M17 20h14a3 3 0 0 1 3 3v4a3 3 0 0 1 -3 3h-14a3 3 0 0 1 -3 -3v-4a3 3 0 0 1 3 -3z M17 25a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z M22 25a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z M27 25a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z"/><path fill-rule="evenodd" d="M28.5 12h2.0a1.5 1.5 0 0 1 1.5 1.5v5.0a1.5 1.5 0 0 1 -1.5 1.5h-2.0a1.5 1.5 0 0 1 -1.5 -1.5v-5.0a1.5 1.5 0 0 1 1.5 -1.5z"/><path d="M5 30h38l-5 9H10z"/><path d="M6 44c3-2.5 6-2.5 9 0s6 2.5 9 0 6-2.5 9 0 6 2.5 9 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-sym-bake" viewBox="0 0 48 48" fill="currentColor"><path d="M14 43l10-22 10 22M17.5 35h13M20.5 28h7" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/><path fill-rule="evenodd" d="M24 10h0a2 2 0 0 1 2 2v29a2 2 0 0 1 -2 2h-0a2 2 0 0 1 -2 -2v-29a2 2 0 0 1 2 -2z"/><path fill-rule="evenodd" d="M17 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0z"/></symbol><symbol id="i-sym-windmuehle" viewBox="0 0 48 48" fill="currentColor"><path fill-rule="evenodd" d="M19 22h10l4 22H15z M23.5 35h1a2 2 0 0 1 2 2v5a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-5a2 2 0 0 1 2 -2z"/><g transform="rotate(45 24 18)"><path fill-rule="evenodd" d="M23.5 1h1a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2z"/></g><g transform="rotate(135 24 18)"><path fill-rule="evenodd" d="M23.5 1h1a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2z"/></g><g transform="rotate(225 24 18)"><path fill-rule="evenodd" d="M23.5 1h1a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2z"/></g><g transform="rotate(315 24 18)"><path fill-rule="evenodd" d="M23.5 1h1a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2z"/></g><path fill-rule="evenodd" d="M20 18a4 4 0 1 0 8 0a4 4 0 1 0 -8 0z"/></symbol><symbol id="i-sym-moewe" viewBox="0 0 48 48" fill="currentColor"><path d="M5 24c5-8 11-8 15 0 4-8 10-8 15 0" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 36c2.5-4 5.5-4 7.5 0 2-4 5-4 7.5 0" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol><symbol id="i-drehen" viewBox="0 0 48 48" fill="currentColor"><path d="M37 27a13 13 0 1 1-3.6-12.4" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M36.5 6.5v10h-10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></symbol></svg>
+<!-- ICON-SPRITE:END -->
+
+<main>
+  <img src="../media/icons/logo.svg" alt="Der letzte Zuschlag" width="330">
+  <h1>Styleguide</h1>
+  <p class="lead">Ein Krimi in der Speicherstadt mit eigener, spielerischer Identität: dicke 3D-Knöpfe, ein Pfad aus runden Stationen, Rückmeldung von unten, eine Begleitfigur mit Sprechblase. Diese Seite lädt die echten Stylesheets des Spiels (<code>spiel/css/basis.css</code>, <code>dialoge.css</code>).</p>
+
+  <h2>Regeln</h2>
+  <ul class="regeln">
+    <li class="ja">Eine Fläche pro Ansicht, Inhalte stehen frei darauf.</li>
+    <li class="nein">Keine Karten in Karten, keine Seitenstriche.</li>
+    <li class="ja">Eine Primäraktion (gelb), alles andere leiser.</li>
+    <li class="nein">Keine hellen Zier- oder Auswahlrahmen (außer Tastaturfokus).</li>
+    <li class="ja">Ein Fokusring für alles: 3 px gelb mit 6 px Abstand, auf Papier dunkelblau; nur bei Tastaturbedienung.</li>
+    <li class="nein">Keine Hex-Farben außerhalb von <code>:root</code> (außer Spielwelt), keine Schrift kleiner als <code>--t-mini</code>.</li>
+    <li class="ja">Tiefe nur über die feste Unterkante derselben Farbe.</li>
+    <li class="nein">Keine weichen Schatten, keine Verläufe als Füllung.</li>
+    <li class="ja">Überschriften in normaler Schreibung, GROSS nur auf Knöpfen.</li>
+    <li class="nein">Keine GROSS-Etiketten mit „·“, keine gleichen Kennzahl-Kacheln.</li>
+  </ul>
+
+  <h2>Farben</h2>
+  <h3>Nacht</h3>
+  <div class="zeile" id="farben-nacht"></div>
+  <h3>Akzente: Fläche, Unterkante, Text auf Dunkel, tiefe Stufe</h3>
+  <div class="zeile" id="farben-akzent"></div>
+  <h3>Papier</h3>
+  <div class="zeile" id="farben-papier"></div>
+
+  <h2>Typografie</h2>
+  <p class="lead">Die Tokens wachsen mit der Einstellung „Große Schrift“ (<code>--text-faktor: 1.2</code>), Titel und <code>--t-1</code> nur um 10 %. <button class="knopf zweit klein" id="gross-umschalten" style="margin:8px 0 0">Große Schrift umschalten</button></p>
+  <div class="typo">
+    <div class="z"><code>--t-titel · 40 · 900</code><span style="font-size:var(--t-titel);font-weight:900">Fall Albers</span></div>
+    <div class="z"><code>--t-1 · 28 · 900</code><span style="font-size:var(--t-1);font-weight:900">Konrads Büro</span></div>
+    <div class="z"><code>--t-2 · 20 · 900</code><span style="font-size:var(--t-2);font-weight:900">Was wir jetzt wissen</span></div>
+    <div class="z"><code>--t-text · 17 · 700</code><span style="font-size:var(--t-text)">Hast du dir den Schreibtisch schon genauer angesehen?</span></div>
+    <div class="z"><code>--t-klein · 15 · 800</code><span style="font-size:var(--t-klein);font-weight:800">Kurzbefund der Rechtsmedizin</span></div>
+    <div class="z"><code>--t-mini · 13 · 800</code><span style="font-size:var(--t-mini);font-weight:800;color:var(--text-gedimmt)">Spürsinn-Punkte</span></div>
+    <div class="z"><code>Schreibmaschine</code><span style="font-family:var(--schreibmaschine)">Hamburg, den 3. Mai 1938. Sehr verehrte gnädige Frau …</span></div>
+    <div class="z"><code>Handschrift</code><span style="font-family:var(--hand);font-size:26px;color:var(--violett-text)">Mein erster Zuschlag! K.</span></div>
+    <div class="z"><code>Daten</code><span style="font-family:var(--daten);font-weight:500">21:44:07 · TRESORMODUS AKTIV · G-07</span></div>
+  </div>
+
+  <h2>Form und Abstand</h2>
+  <div class="spalten">
+    <div>
+      <h3>Radius-Staffel</h3>
+      <div class="staffel">
+        <div><div style="width:120px;height:80px;border-radius:var(--r-aussen)"></div><span>außen 24</span></div>
+        <div><div style="width:96px;height:64px;border-radius:var(--r-innen)"></div><span>innen 16</span></div>
+        <div><div style="width:72px;height:48px;border-radius:var(--r-feld)"></div><span>Feld 12</span></div>
+        <div><div style="width:56px;height:28px;border-radius:var(--r-mini)"></div><span>Chip, Marke 8</span></div>
+      </div>
+    </div>
+    <div>
+      <h3>Abstände (4er-Raster)</h3>
+      <div class="staffel">
+        <div><div style="width:4px;height:48px"></div><span>4</span></div><div><div style="width:8px;height:48px"></div><span>8</span></div>
+        <div><div style="width:12px;height:48px"></div><span>12</span></div><div><div style="width:16px;height:48px"></div><span>16</span></div>
+        <div><div style="width:24px;height:48px"></div><span>24</span></div><div><div style="width:32px;height:48px"></div><span>32</span></div>
+        <div><div style="width:48px;height:48px"></div><span>48</span></div>
+      </div>
+    </div>
+  </div>
+
+  <h2>Knöpfe</h2>
+  <h3>Primär, Sekundär, Text</h3>
+  <div class="zeile">
+    <button class="knopf">Prüfen</button>
+    <button class="knopf zweit"><svg class="i"><use href="#i-fallakte"/></svg>Kurzbefund</button>
+    <button class="knopf zweit symbol-tuerkis klein"><svg class="i"><use href="#i-telefon"/></svg>Hanne anrufen</button>
+    <button class="knopf zweit symbol-violett"><svg class="i"><use href="#i-fallakte"/></svg>Fallakte</button>
+    <button class="textknopf"><svg class="i"><use href="#i-menue"/></svg>Menü</button>
+    <button class="textknopf rot"><svg class="i"><use href="#i-telefon"/></svg>Auflegen</button>
+    <button class="knopf" disabled>Prüfen</button>
+  </div>
+  <h3>Farbvarianten (nur mit Bedeutung)</h3>
+  <div class="zeile">
+    <button class="knopf gruen">Weiter</button>
+    <button class="knopf rot">Nochmal</button>
+    <button class="knopf tuerkis">Denkanstoß</button>
+    <button class="knopf violett">UV-Lampe anlegen</button>
+    <button class="knopf zweit rund" aria-label="Menü"><svg class="i"><use href="#i-menue"/></svg></button>
+    <button class="knopf tuerkis rund" aria-label="Hanne anrufen"><svg class="i"><use href="#i-telefon"/></svg></button>
+  </div>
+
+  <h2>Auswahl, Reiter, Fortschritt</h2>
+  <div class="spalten">
+    <div>
+      <h3>Wählbar (<code>.waehlbar</code>)</h3>
+      <div class="zeile" id="waehlbar">
+        <button class="waehlbar" style="padding:8px 14px" aria-pressed="false">Viktor Wolff</button>
+        <button class="waehlbar" style="padding:8px 14px" aria-pressed="true">Dr. Miriam Sander</button>
+        <button class="waehlbar" style="padding:8px 14px" aria-pressed="false">Jonas Albers</button>
+      </div>
+      <h3>Reiter</h3>
+      <div class="reiter" id="reiter"><button class="an">Zutritt</button><button>Alarm</button><button>Wächter</button><button>WLAN</button></div>
+      <h3>Wählbare Chips (<code>.chip-wahl</code>, Radius 8)</h3>
+      <div class="chips"><button class="waehlbar chip-wahl an">außer Haus</button><button class="waehlbar chip-wahl">im Haus, nachweislich woanders</button><button class="waehlbar chip-wahl">im Haus, ohne Alibi</button></div>
+    </div>
+    <div>
+      <h3>Fortschrittsbalken (<code>.balken</code>)</h3>
+      <div style="display:flex;align-items:center;gap:12px;max-width:420px"><div class="balken" style="flex:1"><i style="width:66%"></i></div><b>4/6 Spuren</b></div>
+      <div style="display:flex;align-items:center;gap:12px;max-width:420px;margin-top:12px"><div class="balken" style="flex:1"><i class="leer" style="width:0"></i></div><b>0/6 Spuren</b></div>
+      <p style="font-size:var(--t-mini);color:var(--text-gedimmt);margin-top:6px">Die leere Spur (<code>--spur</code>) hebt sich auch bei 0 mit mindestens 3:1 ab.</p>
+      <h3>Scheibchen</h3>
+      <div class="zeile">
+        <span class="scheibchen"><svg class="i"><use href="#i-lupe"/></svg></span>
+        <span class="scheibchen" style="--f:var(--gruen);--k:var(--gruen-kante)"><svg class="i"><use href="#i-haken"/></svg></span>
+        <span class="scheibchen" style="--f:var(--rot);--k:var(--rot-kante)"><svg class="i"><use href="#i-kreuz"/></svg></span>
+        <span class="scheibchen" style="--f:var(--tuerkis);--k:var(--tuerkis-kante)"><svg class="i"><use href="#i-uhr"/></svg></span>
+        <span class="scheibchen" style="--f:var(--violett);--k:var(--violett-kante)"><svg class="i"><use href="#i-stern"/></svg></span>
+      </div>
+    </div>
+  </div>
+
+  <h2>Fläche und Sprechblase</h2>
+  <div class="spalten">
+    <div class="flaeche demo">
+      <div style="font-size:var(--t-1);font-weight:900">Codeschloss Werkstatt</div>
+      <p style="margin:var(--a3) 0 var(--a5)">Die Aufgabe steht als Fließtext auf der Fläche, ohne eigenen Kasten.</p>
+      <div style="display:flex;justify-content:space-between;align-items:end">
+        <button class="knopf zweit klein"><svg class="i"><use href="#i-fallakte"/></svg>Notizbuch</button>
+        <button class="knopf">Prüfen</button>
+      </div>
+    </div>
+    <div class="figur-demo">
+      <div class="kopf"><svg class="i"><use href="#i-telefon"/></svg></div>
+      <div class="spalte">
+        <div class="blase" style="font-weight:900">Es geht um: Womit wurde Konrad erschlagen?</div>
+        <div class="blase"><b style="color:var(--tuerkis-tinte)">Denkanstoß:</b> Die Ärztin hat dir einen Zettel dagelassen.</div>
+        <button class="knopf tuerkis stufe"><span>Konkreter Hinweis</span><small>−25</small></button>
+        <button class="knopf gesperrt stufe" disabled><svg class="i"><use href="#i-schloss"/></svg><span>Lösung</span><small>−50</small></button>
+      </div>
+    </div>
+  </div>
+
+  <h2>Formularelemente</h2>
+  <p class="lead">Echte Eingabeelemente im Stil des Systems: Tastatur und Beschriftung bleiben die des Browsers.</p>
+  <div class="spalten">
+    <div class="flaeche demo">
+      <label class="einstellung"><span>Lautstärke Sprache</span><input class="regler" type="range" min="0" max="100" value="80" style="--wert:80%" oninput="this.style.setProperty('--wert', this.value + '%')"></label>
+      <label class="einstellung"><span>Ton aus</span><input class="umschalter" id="sg-ton" type="checkbox" role="switch"></label>
+      <label class="einstellung"><span>Untertitel</span><input class="umschalter" id="sg-ut" type="checkbox" role="switch" checked></label>
+      <fieldset class="einstellung"><legend>Textgröße</legend><div class="segmente">
+        <label class="segment"><input type="radio" name="sg-tg" checked><span>Normal</span></label>
+        <label class="segment"><input type="radio" name="sg-tg"><span>Groß</span></label></div></fieldset>
+    </div>
+    <div class="flaeche demo">
+      <h3 style="margin-top:0">Auswahlliste (<code>.auswahl-feld</code>)</h3>
+      <span class="auswahl-feld" style="max-width:280px"><select aria-label="Person"><option>– Person wählen –</option><option>Viktor Wolff</option><option>Dr. Miriam Sander</option></select><svg class="i pfeil"><use href="#i-zurueck"/></svg></span>
+      <h3>Überlauf-Marke (<code>.mehr-marke</code>)</h3>
+      <div class="dokument-leiste aktionszeile" style="margin:0"><button class="knopf zweit"><svg class="i"><use href="#i-lautsprecher"/></svg>Anhören</button><div class="mehr-marke in-zeile"><svg class="i pfeil"><use href="#i-zurueck"/></svg><span>Nach unten scrollen</span></div><button class="knopf primaer">Mit Gegenstand vergleichen</button></div>
+    </div>
+  </div>
+
+  <h2>Tastaturfokus</h2>
+  <p class="lead">Mit Tab durch diese Knöpfe gehen: auf Nacht gelb, auf Papier dunkelblau. Nach einem Mausklick bleibt der Ring aus.</p>
+  <div class="spalten">
+    <div class="zeile"><button class="knopf">Prüfen</button><button class="knopf zweit">Kurzbefund</button><button class="textknopf">Menü</button></div>
+    <div class="papier" style="display:flex;gap:16px;align-items:center"><span>Papier:</span><button class="wort">Abwehrverletzungen</button><button class="knopf zweit klein">Lesen</button></div>
+  </div>
+
+  <h2>Rückmeldungsband</h2>
+  <div class="zeile" style="margin-bottom:12px"><button class="knopf zweit klein" data-fb="gut">Richtig zeigen</button><button class="knopf zweit klein" data-fb="schlecht">Falsch zeigen</button></div>
+  <div class="band-demo">
+    <div class="feedback gut offen" id="fb-gut"><div class="feedback-innen">
+      <div class="figur"><span class="portraet" style="display:block"></span><span class="scheibchen kreis gruen"><svg class="i"><use href="#i-haken"/></svg></span></div>
+      <div class="txt"><b>Richtig erkannt!</b><span>Sechzig Grad, sechs Zentimeter. Das Prisma passt genau.</span></div>
+      <button class="knopf gruen">Weiter</button></div></div>
+    <div class="feedback schlecht" id="fb-schlecht"><div class="feedback-innen">
+      <div class="figur"><span class="portraet" style="display:block"></span><span class="scheibchen kreis rot"><svg class="i"><use href="#i-kreuz"/></svg></span></div>
+      <div class="txt"><b>Das passt noch nicht.</b><span>Falsche PIN.</span></div>
+      <button class="knopf rot">Nochmal</button></div></div>
+  </div>
+
+  <h2>Fallpfad-Stationen</h2>
+  <div class="knoten-demo">
+    <div class="k geloest"><span class="kreis"><svg class="i"><use href="#i-haken"/></svg></span><span class="name">Konrads Büro<span class="sterne"><svg class="i"><use href="#i-stern"/></svg><svg class="i"><use href="#i-stern"/></svg><svg class="i leer"><use href="#i-stern"/></svg></span></span></div>
+    <div class="k aktiv"><span class="kreis"><svg class="i"><use href="#i-raum-archiv"/></svg></span><span class="name">Archiv</span></div>
+    <div class="k gesperrt"><span class="kreis"><svg class="i"><use href="#i-schloss"/></svg></span><span class="name">Sicherheitszentrale</span></div>
+  </div>
+
+  <h2>Kennzahlen als ein Block</h2>
+  <div class="werte-demo">
+    <div class="w"><span class="scheibchen"><svg class="i"><use href="#i-lupe"/></svg></span><b>2.515</b><small>Spürsinn-Punkte</small></div>
+    <div class="w"><span class="scheibchen" style="--f:var(--tuerkis);--k:var(--tuerkis-kante)"><svg class="i"><use href="#i-uhr"/></svg></span><b>74 min</b><small>Spielzeit</small></div>
+    <div class="w"><span class="scheibchen" style="--f:var(--tuerkis);--k:var(--tuerkis-kante)"><svg class="i"><use href="#i-telefon"/></svg></span><b>1</b><small>Hinweise genutzt</small></div>
+    <div class="w"><span class="scheibchen" style="--f:var(--violett);--k:var(--violett-kante)"><svg class="i"><use href="#i-stern"/></svg></span><b>3/6</b><small>Optionale Spuren</small></div>
+  </div>
+
+  <h2>Sprecher-Chips</h2>
+  <div class="zeile" id="chips"></div>
+
+  <h2>Smartphone und Tablet</h2>
+  <p class="lead">Aufbau je Geräteklasse: docs/07 Abschnitt 8.12, Technik: docs/10 Abschnitt 13. Die Formate stehen als Klasse auf <code>&lt;html&gt;</code>: <code>.format-breit</code> (Tablet quer), <code>.format-kompakt</code> (Telefon quer, dazu <code>.niedrig</code> mit Safari-Leisten) und <code>.format-hoch</code> (Tablet hoch). Regeln dafür stehen nur in <code>spiel/css/mobil.css</code>.</p>
+  <ul class="regeln">
+    <li class="ja">Wirksam (nach Skalierung) mindestens 14 px Fließtext und 12 px Beschriftung.</li>
+    <li class="nein">Inhalte nicht einfach verkleinern: Kompakte Formate bekommen einen eigenen Aufbau.</li>
+    <li class="ja">Touch-Ziele mindestens 44 × 44 wirksame Pixel (<code>--ziel</code>). Dichte Spielwelt-Elemente mindestens 24 px mit Abstand.</li>
+    <li class="nein">Keine Information nur per Hover. Hover-Stile nur in <code>@media (hover: hover)</code>.</li>
+    <li class="ja">Große Dialoge am Telefon als Vollbild-Blatt mit fester Knopfleiste unten.</li>
+    <li class="nein">Kein Bedienelement unter Notch, Dynamic Island oder Home-Leiste (<code>env(safe-area-inset-*)</code>).</li>
+    <li class="ja">Gewählter Gegenstand mit Touch: „In der Hand: …“ und ein beschrifteter Knopf „Ablegen“.</li>
+    <li class="nein">Keine Systemtastatur, wo das Tastenfeld des Spiels genügt (<code>inputmode="none"</code>).</li>
+    <li class="ja">Texte für Touch sagen „Tippe“ und „antippen“, nicht „Klicke“ oder „Leertaste“.</li>
+    <li class="nein">Kein <code>user-scalable=no</code>: Zoomen mit zwei Fingern bleibt erlaubt.</li>
+    <li class="ja">Alle Tasten eines Tastenfelds ohne Scrollen antippbar, auch bei 874 × 292 (niedrig: 6 Spalten bzw. eine Tastatur mit 10 Spalten).</li>
+    <li class="nein">Runde Knöpfe (<code>.rund</code>) nicht durch Regeln für eckige Knöpfe zum Oval strecken.</li>
+    <li class="ja">Wörter zum Markieren und Umschalter-Zeilen sind mit Touch mindestens 44 px hoch.</li>
+    <li class="nein">Kein Bedienelement über der Mitte eines Hotspots.</li>
+  </ul>
+
+  <h2>Icons</h2>
+  <div class="icons" id="icons"></div>
+</main>
+
+<script>
+// Eingabeart wie im Spiel (ui/dom.js): nach Maus oder Touch kein Fokusring
+document.documentElement.classList.add("eingabe-zeiger");
+document.addEventListener("keydown", () => document.documentElement.classList.remove("eingabe-zeiger"), true);
+document.addEventListener("pointerdown", () => document.documentElement.classList.add("eingabe-zeiger"), true);
+const farben = {
+  "farben-nacht": [["Nacht 950","#070D1A"],["Nacht 900","#0B1324"],["Nacht 800","#14213D"],["Nacht 700 · Fläche","#1E2F52"],["Nacht 600","#2A3F69"],["Nacht 550 · Hover","#33497A"],["Nacht 500","#3B5285"],["Text hell","#F4F6FB"],["Text gedimmt","#B4C0DA"],["Spur (Balken, Regler)","rgba(244,246,251,.38)"]],
+  "farben-akzent": [["Laternen-Gelb","#FFB020","#C98500","#FFE2A6"],["Signal-Grün","#3DCC7A","#239551","#6BE39E","#143D2B"],["Backstein-Rot","#E5533D","#A8341F","#FF8F7A","#45191C"],["Fleet-Türkis","#2EC4C9","#1A8E92","","#12464A"],["Beweis-Violett","#9B7BFF","#6E4FDB","#C4B2FF","#2B2152"]],
+  "farben-papier": [["Papier","#F7F1E3","#D9CBA8"],["Papier alt","#EADFC4"],["Tinte","#22252B"],["Tinte 2","#5E5035"],["Tinte blau","#2B4C9B"],["Grün-Tinte","#1C6A3B"],["Rot-Tinte","#8E2A17"],["Türkis-Tinte","#0E6A6E"]]
+};
+for (const [id, liste] of Object.entries(farben)) {
+  document.getElementById(id).innerHTML = liste.map(([n, f, k, t, tief]) =>
+    `<div class="muster"><b style="--f:${f};--k:${k || f}"></b><span>${n}</span><code>${[f, k, t, tief].filter(Boolean).join(" · ")}</code></div>`).join("");
+}
+document.getElementById("icons").innerHTML = [...document.querySelectorAll("symbol")].map((s) =>
+  `<div><svg class="i"><use href="#${s.id}"/></svg><span>${s.id.slice(2)}</span></div>`).join("");
+const sprecher = [["Erzähler","#A9B6D3"],["Hanne","#2EC4C9"],["Bernd","#FFB020"],["Wolff","#7FA7FF"],["Jonas","#3DCC7A"],["Elif","#FF8FB1"],["Sander","#9B7BFF"],["Konrad","#E5533D"]];
+document.getElementById("chips").innerHTML = sprecher.map(([n, c]) => `<span class="chip" style="--c:${c}">${n}</span>`).join("");
+document.querySelectorAll("#waehlbar .waehlbar").forEach((b) => b.onclick = () => {
+  document.querySelectorAll("#waehlbar .waehlbar").forEach((x) => x.setAttribute("aria-pressed", x === b ? "true" : "false"));
+});
+document.querySelectorAll("#reiter button").forEach((b) => b.onclick = () => {
+  document.querySelectorAll("#reiter button").forEach((x) => x.classList.toggle("an", x === b));
+});
+document.getElementById("gross-umschalten").onclick = () => document.body.classList.toggle("text-gross");
+document.querySelectorAll("[data-fb]").forEach((b) => b.onclick = () => {
+  document.querySelectorAll(".band-demo .feedback").forEach((f) => f.classList.toggle("offen", f.id === "fb-" + b.dataset.fb));
+});
+</script>
+</body>
+</html>

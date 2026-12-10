@@ -1,0 +1,1782 @@
+{
+"DOOR_NOT_YET":{
+"sprecher":"HAN",
+"dauer":5.25,
+"text":"Moment noch. Bevor du weitergehst, sollten wir hier alle Spuren sichern. Schau mal auf den Zähler."
+},
+"DOOR_WRONG":{
+"sprecher":"ERZ",
+"dauer":3.0,
+"text":"Das Display blinkt rot. Falscher Code."
+},
+"END_1":{
+"sprecher":"ERZ",
+"dauer":7.68,
+"text":"Ein Stern: Spürnase. Der Fall ist gelöst. Beim nächsten Mal vielleicht mit ein paar Anrufen weniger bei Hanne."
+},
+"END_2":{
+"sprecher":"ERZ",
+"dauer":4.61,
+"text":"Zwei Sterne: Scharfer Blick. Ein sauber gelöster Fall."
+},
+"END_3":{
+"sprecher":"ERZ",
+"dauer":5.2,
+"text":"Drei Sterne: Legende der Mordkommission. Ein Fall wie aus dem Lehrbuch."
+},
+"EPI_01":{
+"sprecher":"HAN",
+"dauer":6.48,
+"text":"Weißt du, was wir in ihrer Handtasche gefunden haben? Konrads Handy. Gesperrt. Sie hat es weder entsperren können noch weggeworfen."
+},
+"EPI_02":{
+"sprecher":"HAN",
+"dauer":7.02,
+"text":"Und das Hotel hat sich gemeldet. Ihre Zimmerkarte wurde um 22:47 benutzt. Nicht um Viertel nach neun."
+},
+"EPI_03":{
+"sprecher":"ERZ",
+"dauer":12.11,
+"text":"Am Nachmittag durchsucht die dänische Polizei ein Atelier in Kopenhagen. Sie findet zwei halbfertige „Kerbers“, Leinwände mit moderner Grundierung und einen Trockenofen. Henrik Lund wird noch am selben Abend festgenommen."
+},
+"EPI_04":{
+"sprecher":"ERZ",
+"dauer":7.68,
+"text":"Die „Nachtfähre“ wird beschlagnahmt. Die Käufer von „Hafenkräne“ und „Bildnis M.“ bekommen Post von der Staatsanwaltschaft."
+},
+"EPI_05":{
+"sprecher":"ERZ",
+"dauer":9.77,
+"text":"Viktor Wolff meldet im Januar Insolvenz an. Doch Jonas Albers lehnt das Angebot der Investoren ab und steckt sein eigenes Geld in das Haus seines Vaters."
+},
+"EPI_06":{
+"sprecher":"ERZ",
+"dauer":8.76,
+"text":"Ein Jahr später leitet Elif Demir die neue Prüfstelle für Provenienzforschung bei Albers & Wolff. Kein Bild verlässt das Haus mehr ohne ihre Unterschrift."
+},
+"EPI_07":{
+"sprecher":"ERZ",
+"dauer":11.57,
+"text":"Auf Konrads Schreibtisch liegt jetzt sein alter Auktionshammer. Jonas hat ihn dort hingelegt, wo früher das gläserne Prisma stand. Der letzte Zuschlag ging nicht an eine Fälschung. Er ging an die Wahrheit."
+},
+"EPI_08":{
+"sprecher":"HAN",
+"dauer":4.12,
+"text":"Gute Arbeit. Wirklich. Komm, ich lad dich auf ein Franzbrötchen ein."
+},
+"H_GEN_3FAIL":{
+"sprecher":"HAN",
+"dauer":5.35,
+"text":"Hängst du fest? Ich hätte da einen kleinen Denkanstoß. Ruf mich an, wenn du willst."
+},
+"H_GEN_ALLDONE":{
+"sprecher":"HAN",
+"dauer":3.06,
+"text":"Hier hast du alles erledigt. Weiter geht's durch die Tür."
+},
+"H_GEN_COST":{
+"sprecher":"HAN",
+"dauer":2.7,
+"text":"Ein Tipp kostet dich ein paar Punkte, aber keine Würde."
+},
+"H_GEN_EXPLORE":{
+"sprecher":"HAN",
+"dauer":6.17,
+"text":"Schau dich erst mal in Ruhe um. Alles, was du untersuchen kannst, leuchtet auf, wenn du darauf zeigst oder es antippst."
+},
+"H_GEN_ROOMDONE":{
+"sprecher":"HAN",
+"dauer":8.08,
+"text":"Diesen Raum haben wir schon gelöst. Schau dich ruhig noch einmal um, vielleicht findest du ein Extra. Weiter geht es über den Fallpfad oben rechts."
+},
+"H_GEN_ROOMDONE_ALL":{
+"sprecher":"HAN",
+"dauer":5.92,
+"text":"Diesen Raum haben wir schon gelöst, und gefunden hast du hier auch alles. Weiter geht es über den Fallpfad oben rechts."
+},
+"H_R1P1_1":{
+"sprecher":"HAN",
+"dauer":4.04,
+"text":"Die Ärztin hat dir einen Zettel dagelassen. Was steht da über die Wunde?"
+},
+"H_R1P1_2":{
+"sprecher":"HAN",
+"dauer":6.75,
+"text":"Sechzig Grad, sechs Zentimeter. Welcher Gegenstand im Raum hat genau so eine Kante? Schau dir die Profile an."
+},
+"H_R1P1_3":{
+"sprecher":"HAN",
+"dauer":8.84,
+"text":"Das Kristallprisma. Ein gleichseitiges Dreieck hat drei Ecken mit sechzig Grad. Öffne den Kurzbefund, wähl „Mit Gegenstand vergleichen“ und dann das Prisma."
+},
+"H_R1P2_1":{
+"sprecher":"HAN",
+"dauer":2.67,
+"text":"Die Smartwatch im Beutel hat die ganze Zeit mitgemessen."
+},
+"H_R1P2_2":{
+"sprecher":"HAN",
+"dauer":4.94,
+"text":"Der Puls steigt erst an und dann kommt nichts mehr. Ab wann misst die Uhr nichts mehr?"
+},
+"H_R1P2_3":{
+"sprecher":"HAN",
+"dauer":5.98,
+"text":"22:12. Trag das in der Fallakte bei „Wann starb Konrad Albers?“ ein."
+},
+"H_R1P3_1":{
+"sprecher":"HAN",
+"dauer":5.14,
+"text":"„Mein erster Zuschlag.“ Irgendwo im Raum erinnert sich Konrad an seine erste Auktion."
+},
+"H_R1P3_2":{
+"sprecher":"HAN",
+"dauer":5.44,
+"text":"Bei einer Auktion ist der Zuschlag der Preis, bei dem der Hammer fällt. Schau dir die gerahmte Katalogseite an."
+},
+"H_R1P3_3":{
+"sprecher":"HAN",
+"dauer":5.86,
+"text":"Zuschlag: viertausendzweihundert Mark. Die PIN ist 4200."
+},
+"H_R1P4_1":{
+"sprecher":"HAN",
+"dauer":4.39,
+"text":"Bei dem Sturm ist es am Fenster ganz schön dunkel. Hast du da unten mal hingeleuchtet?"
+},
+"H_R1P4_2":{
+"sprecher":"HAN",
+"dauer":6.43,
+"text":"Unter der Heizkörperverkleidung steckt was. Mit den Fingern kommst du nicht ran, aber vielleicht mit etwas Flachem vom Schreibtisch."
+},
+"H_R1P4_3":{
+"sprecher":"HAN",
+"dauer":4.36,
+"text":"Erst die Taschenlampe auf den Heizkörper, dann den Brieföffner vom Schreibtisch auf den Spalt."
+},
+"H_R1P5_1":{
+"sprecher":"HAN",
+"dauer":5.72,
+"text":"Die Plakette am Sekretär sagt dir, wie du die Symbole ordnen musst. Und an der Wand hängt eine passende Karte."
+},
+"H_R1P5_2":{
+"sprecher":"HAN",
+"dauer":7.46,
+"text":"Die Elbe fließt von Hamburg zur Nordsee. Fang in der Stadt an und folge dem Fluss. Was flussaufwärts liegt, gehört nicht dazu."
+},
+"H_R1P5_3":{
+"sprecher":"HAN",
+"dauer":5.98,
+"text":"Kirchturm, Leuchtturm, Fähre, Bake. Also Hamburg, Blankenese, Glückstadt, Cuxhaven."
+},
+"H_R1P6_1":{
+"sprecher":"HAN",
+"dauer":4.08,
+"text":"Auf dem Schreibtisch fehlt etwas, das da eigentlich hingehört. Folge mal dem Kabel."
+},
+"H_R1P6_2":{
+"sprecher":"HAN",
+"dauer":2.68,
+"text":"Am Ladekabel hängt kein Handy. Wo ist es?"
+},
+"H_R1P6_3":{
+"sprecher":"HAN",
+"dauer":4.84,
+"text":"Untersuch das leere Ladekabel, dann steht es in der Fallakte: Konrads Handy fehlt."
+},
+"H_R1T_0":{
+"sprecher":"HAN",
+"dauer":7.59,
+"text":"Ohne Konrads Eselsbrücke wird das nichts. Bernd meinte, er hat seine Sachen immer gut versteckt. Schau dir mal den alten Sekretär an."
+},
+"H_R1T_1":{
+"sprecher":"HAN",
+"dauer":4.71,
+"text":"Im Notizbuch steht: „Das Jahr, in dem man mich ehrte.“ Wofür hat man ihn geehrt?"
+},
+"H_R1T_2":{
+"sprecher":"HAN",
+"dauer":7.25,
+"text":"Der Glaspreis hat eine Gravur. Dreh ihn in der Inventaransicht um und lies die Jahreszahl. Dann „von hinten gelesen“."
+},
+"H_R1T_3":{
+"sprecher":"HAN",
+"dauer":4.47,
+"text":"2015 rückwärts gelesen: 5102."
+},
+"H_R2P1_1":{
+"sprecher":"HAN",
+"dauer":5.39,
+"text":"Aus dem Laborbuch fehlt eine Seite. Aber wer fest aufdrückt, hinterlässt Spuren auf der nächsten."
+},
+"H_R2P1_2":{
+"sprecher":"HAN",
+"dauer":4.16,
+"text":"Alter Detektivtrick: Mit einem weichen Stift flach drüberschraffieren."
+},
+"H_R2P1_3":{
+"sprecher":"HAN",
+"dauer":3.27,
+"text":"Nimm den Bleistift aus dem Becher und benutz ihn mit dem Laborbuch."
+},
+"H_R2P2_1":{
+"sprecher":"HAN",
+"dauer":10.13,
+"text":"Elif hat zwei Messungen gemacht, 0347 und 0348. Schau dir die Ergebnisse auf dem RFA-Gerät an und dann den Pigmentschrank."
+},
+"H_R2P2_2":{
+"sprecher":"HAN",
+"dauer":9.78,
+"text":"Such für jedes gemessene Element das passende Pigment im Schrank. Eine Schicht ist nie älter als ihr jüngstes Pigment. Und pass auf: Zink ohne Barium ist kein Lithopone."
+},
+"H_R2P2_3":{
+"sprecher":"HAN",
+"dauer":12.98,
+"text":"Für 0347 Titanweiß, seit 1921, also 1921. Für 0348 ist Kobaltblau von 1802 das jüngste Pigment, also 1802."
+},
+"H_R2P3_1":{
+"sprecher":"HAN",
+"dauer":5.45,
+"text":"Elifs Karteikarte an der Pinnwand nennt drei Merkmale für echte und künstliche Risse."
+},
+"H_R2P3_2":{
+"sprecher":"HAN",
+"dauer":5.61,
+"text":"Am deutlichsten ist die Risstiefe. Elif hat sie an jedes Foto geschrieben: „bis Grundierung“ oder „nur Firnis“."
+},
+"H_R2P3_3":{
+"sprecher":"HAN",
+"dauer":4.08,
+"text":"Elbstrand-Studie echt. Hafenkräne, Bildnis M. und Nachtfähre künstlich."
+},
+"H_R2T_1":{
+"sprecher":"HAN",
+"dauer":3.78,
+"text":"„Elifs Weiß.“ Welches Weiß hat Elif in der Grundierung gefunden?"
+},
+"H_R2T_2":{
+"sprecher":"HAN",
+"dauer":7.1,
+"text":"Titanweiß. „Sein Zeichen“ ist das chemische Symbol, „sein Jahrgang“ das Jahr, seit dem es das Pigment gibt."
+},
+"H_R2T_3":{
+"sprecher":"HAN",
+"dauer":8.59,
+"text":"T, I für Titan, dann 1921. Also TI1921."
+},
+"H_R3P1_1":{
+"sprecher":"HAN",
+"dauer":8.07,
+"text":"Konrad hat dir eine Notiz dagelassen: „Mit Brandes-Originalen vergleichen.“ Leg die beiden Briefe nebeneinander und nimm seinen Spickzettel dazu."
+},
+"H_R3P1_2":{
+"sprecher":"HAN",
+"dauer":4.91,
+"text":"Schau dir die Adresszeile genau an. Und was sagt der Spickzettel über Papier unter UV-Licht?"
+},
+"H_R3P1_2B":{
+"sprecher":"HAN",
+"dauer":3.74,
+"text":"Die UV-Lampe liegt übrigens noch oben in der Werkstatt. Hol sie dir."
+},
+"H_R3P1_3":{
+"sprecher":"HAN",
+"dauer":6.39,
+"text":"Markier die Postleitzahl 20457 und leuchte den Brief mit der UV-Lampe an."
+},
+"H_R3P2_1":{
+"sprecher":"HAN",
+"dauer":5.59,
+"text":"Konrad schreibt: „Konto prüfen! Wo noch?“ Vergleiche die Auszahlungskonten der Verträge."
+},
+"H_R3P2_2":{
+"sprecher":"HAN",
+"dauer":8.81,
+"text":"Firmennamen können sich ändern, ein Konto nicht so schnell. Such die IBAN der „Nachtfähre“ in den anderen Verträgen. Vorsicht bei ähnlich klingenden Namen."
+},
+"H_R3P2_3":{
+"sprecher":"HAN",
+"dauer":6.7,
+"text":"Die Verträge 3, 5 und 7: Hafenkräne, Bildnis M. und Nachtfähre. Alle mit derselben dänischen IBAN."
+},
+"H_R3P3_1":{
+"sprecher":"HAN",
+"dauer":4.63,
+"text":"Wer steckt hinter Lund Kunst ApS? Das Fax aus Dänemark verrät es."
+},
+"H_R3P3_2":{
+"sprecher":"HAN",
+"dauer":6.0,
+"text":"Der Direktor heißt Henrik Lund. Wo taucht ein Henrik noch auf? Schau ins Bücherregal und in die alten Gästelisten."
+},
+"H_R3P3_3":{
+"sprecher":"HAN",
+"dauer":12.45,
+"text":"Sander zu Henrik Lund, mit der Gästeliste 2022 oder der Widmung. Henrik Lund zu Lund Kunst ApS, mit dem CVR-Auszug. Lund Kunst ApS zu den Bildern, mit den Einlieferungsverträgen."
+},
+"H_R3T_1":{
+"sprecher":"HAN",
+"dauer":2.6,
+"text":"„Lunds Konto.“ Das hast du gerade gefunden."
+},
+"H_R3T_2":{
+"sprecher":"HAN",
+"dauer":7.43,
+"text":"Die IBAN von Lund Kunst ApS endet auf 1162 43. Du brauchst die letzten sechs Ziffern."
+},
+"H_R3T_3":{
+"sprecher":"HAN",
+"dauer":4.05,
+"text":"116243."
+},
+"H_R4P1_1":{
+"sprecher":"HAN",
+"dauer":3.61,
+"text":"Lies die Aufkleber im Raum. Auf jedem steht, was laufen muss."
+},
+"H_R4P1_2":{
+"sprecher":"HAN",
+"dauer":7.29,
+"text":"Notlicht, Server, Serverlüftung und Admin-PC. Und für Bernds Sachen noch Drucker und Kartenleser. Rechne mal zusammen."
+},
+"H_R4P1_3":{
+"sprecher":"HAN",
+"dauer":4.48,
+"text":"Schalter eins bis sechs an, sieben bis zehn aus. Das ergibt genau zehn Ampere."
+},
+"H_R4P2_1":{
+"sprecher":"HAN",
+"dauer":2.62,
+"text":"Du hast doch eine Gästekarte aus Konrads Büro dabei."
+},
+"H_R4P2_2":{
+"sprecher":"HAN",
+"dauer":5.53,
+"text":"Hier steht ein Kartenleser. Der verrät dir, wem G-07 gehört. Strom braucht er natürlich."
+},
+"H_R4P2_3":{
+"sprecher":"HAN",
+"dauer":2.74,
+"text":"Leg die Gästekarte G-07 auf den Kartenleser."
+},
+"H_R4P3_1":{
+"sprecher":"HAN",
+"dauer":5.74,
+"text":"Die Gerätenamen verraten schon einiges. Für den Rest vergleichst du die Uhrzeiten mit dem Zutrittsprotokoll."
+},
+"H_R4P3_2":{
+"sprecher":"HAN",
+"dauer":10.99,
+"text":"Wer in derselben Minute durchs Drehkreuz geht, in der sich ein Handy aus dem WLAN abmeldet, dem gehört vermutlich das Handy. Das „Pixel 8“ geht um 19:31, Elif um 19:30."
+},
+"H_R4P3_3":{
+"sprecher":"HAN",
+"dauer":15.19,
+"text":"Konrad: iPhone von Konrad. Sander: iPhone von Miriam. Jonas: Galaxy-JA. Wolff: VW-iPhone. Elif: Pixel 8. Bernd: KB-Dienst. Und zeitgleich mit Miriams Handy verschwindet das iPhone von Konrad."
+},
+"H_R4P4_1":{
+"sprecher":"HAN",
+"dauer":5.81,
+"text":"Geh die Personen einzeln durch. Für jede brauchst du einen Beleg: rein, raus oder Kontrollpunkt."
+},
+"H_R4P4_2":{
+"sprecher":"HAN",
+"dauer":11.09,
+"text":"Ins Haus kommt man nur durchs Drehkreuz oder die Garage, und beides wird protokolliert. Wer vor 22:12 raus und erst danach wieder rein ist, war nicht da. Bernds Kontrollpunkte zeigen, wo er war."
+},
+"H_R4P4_3":{
+"sprecher":"HAN",
+"dauer":14.13,
+"text":"Wolff, Jonas und Elif: außer Haus. Bernd: im Haus, nachweislich woanders. Sander: im Haus, ohne Alibi. Und Sander war es auch um 21:22 an der Werkstatt und um 22:19 am Notausgang."
+},
+"H_R4T_1":{
+"sprecher":"HAN",
+"dauer":4.05,
+"text":"„Wie lange mein Haus schläft.“ Von wann bis wann gilt der Tresormodus?"
+},
+"H_R4T_2":{
+"sprecher":"HAN",
+"dauer":10.37,
+"text":"Im Alarmprotokoll steht, wann Konrad ihn eingeschaltet hat: 21:44, nicht 21:48. Enden soll er um neun Uhr morgens. Wie lange ist das?"
+},
+"H_R4T_3":{
+"sprecher":"HAN",
+"dauer":4.45,
+"text":"Elf Stunden und sechzehn Minuten. Stell die Scheiben auf 11 und 16."
+},
+"H_R5C1_1":{
+"sprecher":"HAN",
+"dauer":3.68,
+"text":"Womit hast du bewiesen, dass die „Nachtfähre“ nicht von 1913 ist?"
+},
+"H_R5C1_2":{
+"sprecher":"HAN",
+"dauer":3.5,
+"text":"Denk an die Werkstatt. Pigmente, Titanweiß."
+},
+"H_R5C1_3":{
+"sprecher":"HAN",
+"dauer":2.13,
+"text":"Leg den RFA-Befund vor."
+},
+"H_R5C2_1":{
+"sprecher":"HAN",
+"dauer":3.51,
+"text":"Sie behauptet, die Firma nicht zu kennen. Aber wen kennt sie sehr gut?"
+},
+"H_R5C2_2":{
+"sprecher":"HAN",
+"dauer":2.1,
+"text":"Denk an die Verbindungskette aus dem Archiv."
+},
+"H_R5C2_3":{
+"sprecher":"HAN",
+"dauer":2.02,
+"text":"Leg das Dossier Sander–Lund vor."
+},
+"H_R5C3_1":{
+"sprecher":"HAN",
+"dauer":3.17,
+"text":"Die Gästeliste ist aus Papier. Was sagt das System?"
+},
+"H_R5C3_2":{
+"sprecher":"HAN",
+"dauer":2.32,
+"text":"Das Drehkreuz protokolliert jeden, der geht."
+},
+"H_R5C3_3":{
+"sprecher":"HAN",
+"dauer":2.23,
+"text":"Leg das Zutrittsprotokoll vor."
+},
+"H_R5C4_1":{
+"sprecher":"HAN",
+"dauer":3.17,
+"text":"Ab Viertel nach neun im Hotel? Wo war ihr Handy?"
+},
+"H_R5C4_2":{
+"sprecher":"HAN",
+"dauer":2.43,
+"text":"Ein Handy meldet sich im WLAN an und ab."
+},
+"H_R5C4_3":{
+"sprecher":"HAN",
+"dauer":1.85,
+"text":"Leg das WLAN-Protokoll vor."
+},
+"H_R5C5_1":{
+"sprecher":"HAN",
+"dauer":2.98,
+"text":"Nie im Büro? Was hast du unter der Heizung gefunden?"
+},
+"H_R5C5_2":{
+"sprecher":"HAN",
+"dauer":2.13,
+"text":"Die Karte mit dem abgerissenen Band."
+},
+"H_R5C5_3":{
+"sprecher":"HAN",
+"dauer":2.32,
+"text":"Leg die Gästekarte G-07 vor."
+},
+"H_R5C6_1":{
+"sprecher":"HAN",
+"dauer":3.31,
+"text":"Hör genau hin. Sie weiß etwas, das sie gar nicht wissen kann."
+},
+"H_R5C6_2":{
+"sprecher":"HAN",
+"dauer":4.86,
+"text":"Was haben wir der Presse gesagt, und was nicht? Und was hat Bernd gesehen, als er Konrad fand?"
+},
+"H_R5C6_3":{
+"sprecher":"HAN",
+"dauer":2.3,
+"text":"Markiere das Wort „Bibliotheksleiter“."
+},
+"H_R5P1_1":{
+"sprecher":"HAN",
+"dauer":4.23,
+"text":"Geh deine Fallakte durch: Wer hatte Gelegenheit, und wer ein Motiv?"
+},
+"H_R5P1_2":{
+"sprecher":"HAN",
+"dauer":6.28,
+"text":"Laut Zeitleiste hatte nur eine Person Gelegenheit. Die Tatwaffe kennst du aus dem Kurzbefund, die Uhrzeit von der Smartwatch."
+},
+"H_R5P1_3":{
+"sprecher":"HAN",
+"dauer":5.94,
+"text":"Dr. Miriam Sander, Vertuschung des Kunstbetrugs, Kristallprisma, 22:12."
+},
+"PRO_01":{
+"sprecher":"ERZ",
+"dauer":11.64,
+"text":"Hamburg, eine Freitagnacht im Dezember. Der Sturm drückt das Wasser in die Fleete der Speicherstadt, und der Regen trommelt auf die alten Backsteindächer. Es ist 23:05 Uhr, als dein Diensthandy klingelt."
+},
+"PRO_02":{
+"sprecher":"HAN",
+"dauer":9.88,
+"text":"Moin. Tut mir leid, dass ich dich aus der Rufbereitschaft hole. Wir haben einen Toten in der Speicherstadt. Konrad Albers, siebenundsechzig, Chef vom Auktionshaus Albers & Wolff."
+},
+"PRO_03":{
+"sprecher":"HAN",
+"dauer":9.17,
+"text":"Der Nachtwächter hat ihn um 22:41 in seinem Büro gefunden. Sieht aus wie ein Sturz von der Bücherleiter. Sieht aus. Mir gefällt die Sache trotzdem nicht."
+},
+"PRO_04":{
+"sprecher":"HAN",
+"dauer":10.05,
+"text":"Morgen um elf wollte Albers ein Gemälde für vier Millionen versteigern. Und ausgerechnet heute Nacht stirbt er. Fahr bitte hin und schau dir das an. Ich halte dir vom Präsidium aus den Rücken."
+},
+"PRO_05":{
+"sprecher":"ERZ",
+"dauer":9.41,
+"text":"Eine halbe Stunde später. Der Backsteinspeicher ragt dunkel über das Fleet. Im Foyer wartet ein Mann in Wachdienstjacke, die Mütze in den Händen."
+},
+"PRO_06":{
+"sprecher":"BER",
+"dauer":10.27,
+"text":"Kowalski, Bernd. Ich bin hier der Nachtwächter. Neunzehn Jahre schon. Ich hab ihn gefunden, den Herrn Albers. Auf meiner Runde, kurz nach halb elf."
+},
+"PRO_07":{
+"sprecher":"BER",
+"dauer":13.66,
+"text":"Er lag vor dem Bücherregal, die Leiter daneben. Ich hab sofort den Notruf gewählt. Ihre Kollegen von der Spurensicherung haben schon Fotos gemacht. Die Ärztin hat ihn mitgenommen und Ihnen einen Zettel dagelassen."
+},
+"PRO_08":{
+"sprecher":"BER",
+"dauer":13.2,
+"text":"Und dann ist da noch was. Der Chef hat heute Abend den Tresormodus angemacht. Werkstatt, Archiv, Sicherheitszentrale, Auktionssaal: alles zu. Neue Codes. Die kannte nur er."
+},
+"PRO_09":{
+"sprecher":"BER",
+"dauer":9.51,
+"text":"Aufmachen kann den Modus nur, wer ihn eingeschaltet hat. Oder man hat die Codes. Von allein gehen die Türen erst morgen früh um neun wieder auf."
+},
+"PRO_10":{
+"sprecher":"BER",
+"dauer":13.67,
+"text":"Aufgeschrieben hat der Chef seine Codes nie. Seit dem Einbruch 2011 nicht mehr. Der hat sich immer nur so Eselsbrücken notiert, die keiner verstanden hat. Wir haben uns oft drüber lustig gemacht. Jetzt ist das nicht mehr lustig."
+},
+"PRO_11":{
+"sprecher":"BER",
+"dauer":10.49,
+"text":"Ach, und das sollten Sie wissen: Um Viertel nach neun hab ich gehört, wie er sich mit seinem Sohn gestritten hat. Laut. „Du ruinierst alles!“, hat Jonas gerufen."
+},
+"PRO_12":{
+"sprecher":"BER",
+"dauer":18.52,
+"text":"Um 22:19 ging der Alarm am Notausgang Ost. Ich hab nachgesehen: Tür zu, niemand da. Die Tür spinnt bei Sturm, das war diese Woche schon zweimal so. Und um 22:35 war Jonas noch mal kurz da und hat seinen Laptop geholt."
+},
+"PRO_13":{
+"sprecher":"HAN",
+"dauer":12.83,
+"text":"Ich hab mit der Staatsanwältin telefoniert. Wenn das kein Unfall war, brauchen wir Beweise, bevor um neun die Türen aufgehen und um elf der Hammer fällt. Die Stahltüren aufbrechen? Das dauert Stunden und macht jede Spur kaputt."
+},
+"PRO_14":{
+"sprecher":"HAN",
+"dauer":8.37,
+"text":"Albers hat seine Codes also als Rätsel notiert. Na, dann woll'n wir mal. Wenn du nicht weiterkommst, ruf mich an. Ich hab hier Kaffee und viel Geduld."
+},
+"PRO_15":{
+"sprecher":"ERZ",
+"dauer":7.42,
+"text":"Bernd führt dich in den zweiten Stock. Vor der Bürotür bleibt er stehen. „Da geh ich nicht noch mal rein“, sagt er leise."
+},
+"R1_ALERTS":{
+"sprecher":"ERZ",
+"dauer":12.5,
+"text":"Zwei Systemmeldungen. Erstens: „21:22 Uhr, Codeschloss Werkstatt, drei Fehlversuche.“ Zweitens: „Tresormodus aktiv. Ende: Samstag, 9 Uhr.“"
+},
+"R1_DOOR_NOBOOK":{
+"sprecher":"ERZ",
+"dauer":4.46,
+"text":"Ein Codeschloss. Ohne Konrads Eselsbrücke wäre das reines Raten."
+},
+"R1_DOOR_OPEN":{
+"sprecher":"ERZ",
+"dauer":5.07,
+"text":"Ein grünes Licht, ein schweres Klacken. Die Tür zur Werkstatt ist offen."
+},
+"R1_EMAIL":{
+"sprecher":"KON",
+"dauer":32.03,
+"text":"An das LKA Hamburg, Dezernat Kunstdelikte. Betreff: Verdacht auf Kunstfälschung, Los 47. Sehr geehrte Damen und Herren, ich muss Ihnen einen schwerwiegenden Verdacht melden. Das Gemälde „Nachtfähre“ von Johannes Kerber, das wir morgen versteigern wollen, ist nach einer Analyse meiner Restauratorin mit großer Wahrscheinlichkeit eine Fälschung. Ich habe Grund zu der Annahme, dass es nicht die erste ist. Ich bitte um einen Termin morgen früh. Bitte behandeln Sie die Sache vertraulich. Ich weiß noch nicht, wem in meinem Haus ich trauen kann, und"
+},
+"R1_EMAIL_META":{
+"sprecher":"ERZ",
+"dauer":7.24,
+"text":"Der Entwurf bricht mitten im Satz ab. Zuletzt gespeichert um 22:04 Uhr. Abgeschickt wurde er nie."
+},
+"R1_FOUND_G07":{
+"sprecher":"ERZ",
+"dauer":9.08,
+"text":"Eine Gästekarte mit der Nummer G-07. Am Clip hängt ein abgerissenes Stück Schlüsselband. Jemand muss sie bei einer heftigen Bewegung verloren haben."
+},
+"R1_FOUND_HANDY":{
+"sprecher":"BER",
+"dauer":6.03,
+"text":"Sein Handy? Das hatte er immer dabei. Immer. Das müsste hier liegen."
+},
+"R1_G07_BER":{
+"sprecher":"BER",
+"dauer":9.95,
+"text":"Gästekarten kriegen die Besucher am Empfang. Wer welche Nummer hatte, steht nur im System, unten in der Sicherheitszentrale. Und die ist ja jetzt zu."
+},
+"R1_GOAL":{
+"sprecher":"ERZ",
+"dauer":4.57,
+"text":"Finde heraus, ob Konrad Albers verunglückt ist oder ermordet wurde."
+},
+"R1_INTRO_01":{
+"sprecher":"ERZ",
+"dauer":13.12,
+"text":"23:40 Uhr. Konrad Albers' Büro. Dunkles Holz, Bücher bis unter die Decke, und hinter den Sprossenfenstern heult der Sturm. Nummerierte Marker der Spurensicherung stehen vor dem Regal auf dem Teppich."
+},
+"R1_LOOK_BRIEFOEFFNER":{
+"sprecher":"ERZ",
+"dauer":3.8,
+"text":"Ein flacher Brieföffner aus Messing. Schmal und lang."
+},
+"R1_LOOK_BUCH":{
+"sprecher":"ERZ",
+"dauer":9.47,
+"text":"Ein Bildband über Hamburger Kaufmannshäuser. Er liegt aufgeschlagen auf dem Boden, als wäre er Konrad aus der Hand gefallen. Der Buchrücken ist weich gerundet."
+},
+"R1_LOOK_FENSTER":{
+"sprecher":"ERZ",
+"dauer":6.11,
+"text":"Regen peitscht gegen die Scheiben. Unten auf dem Fleet schaukeln die Barkassen an ihren Leinen."
+},
+"R1_LOOK_FOTO2015":{
+"sprecher":"ERZ",
+"dauer":9.65,
+"text":"Ein Pressefoto von 2015. Konrad Albers strahlt in die Kamera und hält ein gläsernes Prisma hoch. Die Gravur zeigt nach vorn."
+},
+"R1_LOOK_HEIZUNG_DUNKEL":{
+"sprecher":"ERZ",
+"dauer":5.62,
+"text":"Unter der Heizkörperverkleidung ist ein schmaler, dunkler Spalt. Man sieht nichts."
+},
+"R1_LOOK_HEIZUNG_LICHT":{
+"sprecher":"ERZ",
+"dauer":7.22,
+"text":"Im Licht der Taschenlampe glänzt etwas: eine Plastikkarte, tief im Spalt. Mit den Fingern kommst du da nicht ran."
+},
+"R1_LOOK_KABEL":{
+"sprecher":"ERZ",
+"dauer":4.6,
+"text":"Ein Ladekabel, das zum Schreibtisch führt. Am Ende hängt nichts."
+},
+"R1_LOOK_KANTE":{
+"sprecher":"ERZ",
+"dauer":5.09,
+"text":"Die Kante des Schreibtischs ist sauber abgerundet. Daran schneidet man sich nicht einmal."
+},
+"R1_LOOK_KARTE":{
+"sprecher":"ERZ",
+"dauer":18.24,
+"text":"Eine alte, kunstvoll gezeichnete Elbkarte. Kleine Bilder markieren die Orte am Fluss: eine Windmühle bei Lauenburg, der Kirchturm des Michel in Hamburg, ein Leuchtturm in Blankenese, eine Fähre bei Glückstadt und die Kugelbake in Cuxhaven, kurz bevor die Elbe in die Nordsee mündet."
+},
+"R1_LOOK_KATALOG":{
+"sprecher":"ERZ",
+"dauer":24.32,
+"text":"Eine gerahmte Katalogseite: Auktionshaus Albers, erste Auktion, 14. Oktober 1989. Los 1: Johannes Kerber, „Möwen über dem Fleet“, Holzschnitt von 1911. Schätzung dreitausend bis viertausend Mark. Zuschlag: viertausendzweihundert Mark. Darunter in blauer Tinte: „Mein erster Hammerschlag! K.“"
+},
+"R1_LOOK_KURZBEFUND":{
+"sprecher":"ERZ",
+"dauer":20.16,
+"text":"Ein Zettel der Rechtsmedizin, Dr. Lena Okafor: „Einzelne Verletzung am Hinterkopf. Abdruck einer geraden, scharfen Kante, Eckwinkel etwa sechzig Grad, Kantenlänge etwa sechs Zentimeter. Hände und Knie unverletzt. Keine typischen Verletzungen, wie man sie sich beim Abstützen nach einem Sturz zuzieht.“"
+},
+"R1_LOOK_LEITER":{
+"sprecher":"ERZ",
+"dauer":5.43,
+"text":"Eine Rollleiter aus Eiche. Die Holme sind rechteckig, die Kanten gerade und rechtwinklig."
+},
+"R1_LOOK_MARKER":{
+"sprecher":"ERZ",
+"dauer":4.66,
+"text":"Vier gelbe Marker der Spurensicherung. Hier lag Konrad Albers."
+},
+"R1_LOOK_PC":{
+"sprecher":"ERZ",
+"dauer":6.06,
+"text":"Der Bildschirm ist gesperrt. „PIN eingeben. Hinweis: Mein erster Zuschlag.“"
+},
+"R1_LOOK_PRISMA":{
+"sprecher":"ERZ",
+"dauer":12.48,
+"text":"Ein schweres Glasprisma, dreieckig, mit etwa sechs Zentimetern Kantenlänge. Eine Auszeichnung. Die Gravur zeigt zur Wand. Merkwürdig, auf dem Foto an der Wand steht sie nach vorn."
+},
+"R1_LOOK_PRISMA_GRAVUR":{
+"sprecher":"ERZ",
+"dauer":7.55,
+"text":"Die Gravur: „Hamburger Kunsthandelspreis 2015. Konrad Albers. Für Verdienste um den Hamburger Kunsthandel.“"
+},
+"R1_LOOK_SCHREIBTISCH":{
+"sprecher":"ERZ",
+"dauer":7.67,
+"text":"Ein schwerer Eichenschreibtisch. Die Schubladen stehen offen, Papiere liegen durcheinander. Hat hier jemand etwas gesucht?"
+},
+"R1_LOOK_SEKRETAER":{
+"sprecher":"ERZ",
+"dauer":11.51,
+"text":"Ein antiker Sekretär mit Einlegearbeiten. In der Mitte sitzt eine Messingrosette mit vier drehbaren Feldern. Darunter eine kleine Plakette: „Wie die Elbe fließt, von der Stadt zum Meer.“"
+},
+"R1_LOOK_UHR":{
+"sprecher":"ERZ",
+"dauer":8.38,
+"text":"Konrads Smartwatch, verpackt in einem Asservatenbeutel der Spurensicherung. Das Display zeigt noch die Herzfrequenz der letzten halben Stunde."
+},
+"R1_NOTIZ_01":{
+"sprecher":"KON",
+"dauer":5.14,
+"text":"Neue Codes. Freitag, 21 Uhr 48. Nur für mich."
+},
+"R1_NOTIZ_02":{
+"sprecher":"KON",
+"dauer":4.84,
+"text":"Werkstatt: Das Jahr, in dem man mich ehrte, von hinten gelesen."
+},
+"R1_NOTIZ_03":{
+"sprecher":"KON",
+"dauer":5.64,
+"text":"Archiv: Elifs Weiß. Erst sein Zeichen, dann sein Jahrgang."
+},
+"R1_NOTIZ_04":{
+"sprecher":"KON",
+"dauer":3.81,
+"text":"Zentrale: Lunds Konto. Die letzten sechs."
+},
+"R1_NOTIZ_05":{
+"sprecher":"KON",
+"dauer":5.35,
+"text":"Saal: Wie lange mein Haus schläft. Erst die Stunden, dann die Minuten."
+},
+"R1_NOTIZ_06":{
+"sprecher":"KON",
+"dauer":7.32,
+"text":"Werkstatt, 21 Uhr 22. Drei Fehlversuche. Wer? V.? J.?"
+},
+"R1_NOTIZ_07":{
+"sprecher":"KON",
+"dauer":3.25,
+"text":"Falls mir etwas zustößt: Folgen Sie den Brücken."
+},
+"R1_NOTIZ_HAN":{
+"sprecher":"HAN",
+"dauer":10.5,
+"text":"„Folgen Sie den Brücken.“ Er hat geahnt, dass ihm etwas passieren könnte. V. und J. sind wohl Viktor Wolff und Jonas. Der Partner und der Sohn. Behalten wir im Kopf."
+},
+"R1_OPT_FOTO":{
+"sprecher":"ERZ",
+"dauer":14.28,
+"text":"Ganz hinten in einer Schublade liegt ein Foto: Konrad, jünger, neben einer jungen Frau mit Notizblock. Auf der Rückseite steht: „Für Konrad, der mir das Sehen beigebracht hat. Miriam, Praktikum 2011.“"
+},
+"R1_OUTRO":{
+"sprecher":"HAN",
+"dauer":14.39,
+"text":"Gute Arbeit. Kein Unfall, sondern Mord, um 22:12. Konrad wollte eine Fälschung melden, sein Handy ist weg, und irgendwer hat eine Gästekarte verloren. Ich hab inzwischen mit Viktor Wolff gesprochen, dem Partner. Hör dir das mal an."
+},
+"R1_P1_SOLVED_01":{
+"sprecher":"ERZ",
+"dauer":5.74,
+"text":"Ein gleichseitiges Dreieck. Sechzig Grad, sechs Zentimeter. Das Prisma passt genau."
+},
+"R1_P1_SOLVED_02":{
+"sprecher":"HAN",
+"dauer":6.61,
+"text":"Dann war das kein Sturz. Jemand hat ihn mit seinem eigenen Preis erschlagen und das Ding danach zurückgestellt. Verkehrt herum."
+},
+"R1_P1_TASK":{
+"sprecher":"ERZ",
+"dauer":4.75,
+"text":"Womit wurde diese Wunde verursacht? Vergleiche den Befund mit den Gegenständen im Raum."
+},
+"R1_P1_WRONG_BUCH":{
+"sprecher":"ERZ",
+"dauer":3.41,
+"text":"Ein Buchrücken ist weich gerundet. Das passt nicht."
+},
+"R1_P1_WRONG_KANTE":{
+"sprecher":"ERZ",
+"dauer":4.88,
+"text":"Die Schreibtischkante ist abgerundet. Sie hinterlässt keinen scharfen Abdruck."
+},
+"R1_P1_WRONG_LEITER":{
+"sprecher":"ERZ",
+"dauer":4.75,
+"text":"Die Holme der Leiter sind rechtwinklig. Im Befund steht sechzig Grad."
+},
+"R1_P2_SOLVED_01":{
+"sprecher":"ERZ",
+"dauer":3.64,
+"text":"22:12 Uhr. Ab dann misst die Uhr nichts mehr."
+},
+"R1_P2_SOLVED_02":{
+"sprecher":"HAN",
+"dauer":10.53,
+"text":"Und davor sieben Minuten lang steigender Puls, von zweiundsiebzig auf hundertachtundzwanzig. Wer von der Leiter fällt, regt sich nicht sieben Minuten vorher auf. Der hat mit jemandem gestritten."
+},
+"R1_P2_TASK":{
+"sprecher":"ERZ",
+"dauer":3.47,
+"text":"Die Fallakte fragt: Wann starb Konrad Albers?"
+},
+"R1_P2_WRONG":{
+"sprecher":"ERZ",
+"dauer":3.65,
+"text":"Sieh dir die Kurve noch einmal genau an. Wann bricht sie ab?"
+},
+"R1_P3_HAN":{
+"sprecher":"HAN",
+"dauer":9.17,
+"text":"Eine Fälschung. Da steckt irgendwo dein Motiv. Und um 21:22 wollte jemand in die Werkstatt, der den Code nicht kannte. Interessant."
+},
+"R1_P3_SOLVED":{
+"sprecher":"ERZ",
+"dauer":8.5,
+"text":"Der Bildschirm entsperrt sich. Ein E-Mail-Programm ist geöffnet, darin ein Entwurf. Dazu zwei Meldungen der Sicherheitsanlage."
+},
+"R1_P3_WRONG":{
+"sprecher":"ERZ",
+"dauer":1.19,
+"text":"Falsche PIN."
+},
+"R1_P4_NEEDLIGHT":{
+"sprecher":"ERZ",
+"dauer":3.31,
+"text":"Zu dunkel. Da müsste man hineinleuchten."
+},
+"R1_P4_NEEDTOOL":{
+"sprecher":"ERZ",
+"dauer":4.05,
+"text":"Die Karte steckt zu tief. Du brauchst etwas Flaches und Langes."
+},
+"R1_P5_SOLVED":{
+"sprecher":"ERZ",
+"dauer":6.73,
+"text":"Mit einem leisen Klicken springt eine verborgene Lade auf. Darin liegt ein abgegriffenes Notizbuch aus Leder."
+},
+"R1_P5_WRONG":{
+"sprecher":"ERZ",
+"dauer":3.65,
+"text":"Die Rosette rührt sich nicht. Die Reihenfolge stimmt noch nicht."
+},
+"R2_DOOR_OPEN":{
+"sprecher":"ERZ",
+"dauer":3.6,
+"text":"Das Schloss gibt nach. Der Weg ins Archiv ist frei."
+},
+"R2_ELIF_01":{
+"sprecher":"ELI",
+"dauer":9.73,
+"text":"Hallo, hier ist Elif Demir. Ich hab gerade mein Handy angemacht und die Nachrichten von der Polizei gesehen. Ist das wahr? Herr Albers ist … Oh Gott."
+},
+"R2_ELIF_02":{
+"sprecher":"ELI",
+"dauer":12.94,
+"text":"Ich hatte das Handy aus, weil ich Angst hatte. Ich hab die „Nachtfähre“ untersucht. In der Grundierung ist Titanweiß, das Bild ist gefälscht. Herr Albers hat mich um halb acht nach Hause geschickt und gesagt, ich soll mit niemandem reden."
+},
+"R2_ELIF_03":{
+"sprecher":"ELI",
+"dauer":23.93,
+"text":"Die alten Zustandsfotos von „Hafenkräne“ und „Bildnis M.“ hab ich am Dienstag rausgesucht. Dasselbe Rissmuster. Damals ist mir das nicht aufgefallen, ich hab ja nur Schäden dokumentiert. Die Seite aus dem Laborbuch hab ich mitgenommen. Ich wollte, dass es einen Beweis gibt, falls … Ich weiß auch nicht. Und dann ist da noch eine Nachricht von ihm auf meiner Mailbox, von 21:47. Ich schick sie Ihnen."
+},
+"R2_ELIF_HAN":{
+"sprecher":"HAN",
+"dauer":6.53,
+"text":"Um 21:47 lebt er noch und hat Angst um seine Beweise. Und er traut seinem eigenen Partner nicht."
+},
+"R2_ELIF_INTRO":{
+"sprecher":"ERZ",
+"dauer":5.33,
+"text":"Dein Handy vibriert. 02:10 Uhr. Eine Sprachnachricht, von Hanne weitergeleitet."
+},
+"R2_GOAL":{
+"sprecher":"ERZ",
+"dauer":3.11,
+"text":"Finde heraus, was Konrad über die „Nachtfähre“ wusste."
+},
+"R2_INTRO_01":{
+"sprecher":"ERZ",
+"dauer":15.59,
+"text":"01:00 Uhr. Die Werkstatt unter dem Dach. Regen läuft über die Oberlichter, es riecht nach Terpentin und Firnis. Pinsel in Gläsern, eine abgedeckte Leinwand auf der Staffelei, an der Wand ein Schrank voller Farbpigmente. Hier arbeitet Elif Demir."
+},
+"R2_KONRAD_MAILBOX":{
+"sprecher":"KON",
+"dauer":12.45,
+"text":"Elif, hier ist Albers. Jemand wollte vorhin in die Werkstatt, ohne den Code. Ich habe alles verschlossen. Sagen Sie niemandem etwas, auch Viktor nicht. Morgen früh klären wir das. Gute Nacht, Elif."
+},
+"R2_KRITERIEN":{
+"sprecher":"ELI",
+"dauer":20.2,
+"text":"Echtes Alterscraquelé: ein unregelmäßiges Netz, die Schollen verschieden groß. Die Risse reichen bis in die Grundierung, die Kanten wölben sich leicht auf. Künstliches Craquelé, aus Ofen und Rollen: auffallend gleichmäßig. Risse nur im Firnis. Und meistens mit dunkler Tusche eingefärbt, damit sie alt aussehen."
+},
+"R2_LABOR":{
+"sprecher":"ELI",
+"dauer":33.4,
+"text":"Freitag, 17 Uhr 05. Los 47, „Nachtfähre“. Probe 47-A, Grundierung, Rand unten links: Messung 0347. Probe 47-B, Malschicht, Himmel: Messung 0348. Ergebnis 0347: Titan! Das kann nicht sein. 17 Uhr 30: K. informiert. Er sagt: zu niemandem ein Wort. Nachtrag: Dr. Sander hat am 18. November meine Laboruntersuchung abgelehnt. „Nicht nötig, die Fotos genügen.“"
+},
+"R2_LOOK_BLEISTIFT":{
+"sprecher":"ERZ",
+"dauer":4.91,
+"text":"Ein weicher Bleistift, 6B. Ideal zum Schraffieren."
+},
+"R2_LOOK_LABORBUCH":{
+"sprecher":"ERZ",
+"dauer":6.11,
+"text":"Die letzte beschriebene Seite fehlt. Aber auf der nächsten kann man die Eindrücke des Kugelschreibers noch erahnen."
+},
+"R2_LOOK_OBERLICHT":{
+"sprecher":"ERZ",
+"dauer":5.23,
+"text":"Über dir trommelt der Regen auf das Glas. Irgendwo da draußen ist die Elbe."
+},
+"R2_LOOK_PINNWAND":{
+"sprecher":"ERZ",
+"dauer":7.37,
+"text":"Vier Mikroskop-Aufnahmen von Rissbildern. Darunter eine Karteikarte: „Craquelé, echt oder künstlich?“"
+},
+"R2_LOOK_RFA":{
+"sprecher":"ERZ",
+"dauer":11.37,
+"text":"Ein RFA-Handgerät, ein Röntgenfluoreszenz-Analysator. Es zeigt an, welche chemischen Elemente in einer Farbschicht stecken. Auf dem Display steht eine Liste mit Messnummern, ohne Namen."
+},
+"R2_LOOK_SCHRANK":{
+"sprecher":"ERZ",
+"dauer":12.44,
+"text":"Der Pigmentschrank. Jedes Glas hat ein Etikett mit Namen, chemischen Elementen und dem Jahr, seit dem es das Pigment zu kaufen gibt. An der Tür klebt ein Zettel in Elifs Handschrift."
+},
+"R2_LOOK_STAFFELEI":{
+"sprecher":"ERZ",
+"dauer":8.39,
+"text":"Unter dem Tuch: ein kleines Stillleben mit Äpfeln, halb gereinigt. Elifs aktuelle Arbeit. Mit dem Fall hat es nichts zu tun."
+},
+"R2_LOOK_UV":{
+"sprecher":"ERZ",
+"dauer":7.6,
+"text":"Eine UV-Lampe. Damit sieht man, was dem bloßen Auge verborgen bleibt: Retuschen, Firnis, besondere Papiere."
+},
+"R2_LOOK_WERKBANK":{
+"sprecher":"ERZ",
+"dauer":6.48,
+"text":"Elifs Werkbank. Alles ordentlich, bis auf das Laborbuch, aus dem eine Seite herausgerissen wurde."
+},
+"R2_OPT_VISITENKARTE":{
+"sprecher":"ERZ",
+"dauer":12.3,
+"text":"Eine Visitenkarte, halb verdeckt: „Henrik Lund, Maler und Konservator, København.“ Auf der Rückseite hat Elif notiert: „Hat 2022 ‚Bildnis M.‘ persönlich angeliefert.“"
+},
+"R2_OUTRO":{
+"sprecher":"HAN",
+"dauer":9.52,
+"text":"Das Bild ist gefälscht, und vermutlich zwei weitere auch. Ich hab inzwischen Dr. Sander erreicht, die Gutachterin. Im Hotel. Ich hab sie aus dem Bett geklingelt."
+},
+"R2_P1_HAN":{
+"sprecher":"HAN",
+"dauer":8.9,
+"text":"Die Gutachterin wollte das Bild nicht im Labor sehen? Bei vier Millionen? Das ist entweder sehr selbstbewusst. Oder sehr dumm. Oder etwas ganz anderes."
+},
+"R2_P1_SOLVED":{
+"sprecher":"ERZ",
+"dauer":5.55,
+"text":"Du schraffierst vorsichtig über das Papier. Weiße Linien tauchen aus dem Grau auf."
+},
+"R2_P2_NOID":{
+"sprecher":"ERZ",
+"dauer":6.31,
+"text":"Welche Messungen gehören zur „Nachtfähre“? Ohne Elifs Notizen ist das nur eine Liste von Nummern."
+},
+"R2_P2_SOLVED_01":{
+"sprecher":"ERZ",
+"dauer":10.47,
+"text":"Der kleine Drucker surrt: „Befund Los 47. Grundierung frühestens 1921. Eine Entstehung im Jahr 1913 ist ausgeschlossen.“"
+},
+"R2_P2_SOLVED_02":{
+"sprecher":"HAN",
+"dauer":13.24,
+"text":"Die Farben obendrauf hätte es 1913 schon gegeben. Aber darunter steckt Titanweiß, und das gibt's erst seit 1921. Der Fälscher hat sauber gemalt, aber auf einem modernen Untergrund. Die „Nachtfähre“ ist falsch."
+},
+"R2_P2_TASK":{
+"sprecher":"ERZ",
+"dauer":9.07,
+"text":"Der Datierungsassistent fragt: Was ist das frühestmögliche Entstehungsjahr für Messung 0347 und für Messung 0348?"
+},
+"R2_P2_WRONG":{
+"sprecher":"ERZ",
+"dauer":4.45,
+"text":"Der Assistent widerspricht: Das passt nicht zu allen gemessenen Elementen."
+},
+"R2_P3_SOLVED_01":{
+"sprecher":"ERZ",
+"dauer":9.12,
+"text":"Drei der vier Bilder zeigen dasselbe künstliche Rissmuster: „Hafenkräne“ von 2019, „Bildnis M.“ von 2022 und die „Nachtfähre“."
+},
+"R2_P3_SOLVED_02":{
+"sprecher":"HAN",
+"dauer":9.23,
+"text":"Drei Kerbers, ein Fälscher? Dann hat das Haus schon zweimal Fälschungen verkauft. „Nicht die erste“, hat Konrad in seiner Mail geschrieben. Er hat es geahnt."
+},
+"R2_P3_WRONG":{
+"sprecher":"ERZ",
+"dauer":3.89,
+"text":"Noch nicht ganz. Prüfe jedes Foto an allen drei Kriterien."
+},
+"R2_REGEL":{
+"sprecher":"ELI",
+"dauer":3.82,
+"text":"Regel: Eine Farbschicht ist nie älter als ihr jüngstes Pigment."
+},
+"R2_TAKE_UV":{
+"sprecher":"HAN",
+"dauer":2.44,
+"text":"Die nimm mal mit. Sowas kann man immer brauchen."
+},
+"R3_CVR":{
+"sprecher":"ERZ",
+"dauer":13.41,
+"text":"Lund Kunst ApS. Früherer Name: Nordisk Kunstforvaltning ApS, umbenannt im Juni 2021. Direktor: Henrik Lund. Zweck: Handel mit Kunst und Antiquitäten."
+},
+"R3_DOOR_OPEN":{
+"sprecher":"ERZ",
+"dauer":5.46,
+"text":"Sechs Ziffern, ein Summen. Die Sicherheitszentrale im Untergeschoss ist offen."
+},
+"R3_GOAL":{
+"sprecher":"ERZ",
+"dauer":5.2,
+"text":"Finde heraus, woher die „Nachtfähre“ angeblich stammt und wer daran verdient."
+},
+"R3_INTRO_01":{
+"sprecher":"ERZ",
+"dauer":14.13,
+"text":"02:30 Uhr. Das Archiv. Neonröhren flackern über endlosen Rollregalen. Auf dem Leuchttisch liegt eine aufgeschlagene Akte: „Los 47, Provenienz“. Konrad hat hier angefangen zu suchen. Du machst weiter."
+},
+"R3_LOOK_BRIEF":{
+"sprecher":"ERZ",
+"dauer":11.94,
+"text":"Ein Brief der Kunsthandlung Carl Brandes vom 3. Mai 1938. Er soll belegen, dass die „Nachtfähre“ damals an eine dänische Sammlerin verkauft wurde: Ingrid Lund aus Kopenhagen."
+},
+"R3_LOOK_CVR":{
+"sprecher":"ERZ",
+"dauer":12.62,
+"text":"Ein Fax aus Dänemark, gestern um 16:40 eingegangen: ein Auszug aus dem dänischen Unternehmensregister. Konrad hat am Rand übersetzt: „tidligere navn heißt früherer Name“."
+},
+"R3_LOOK_GAESTE2022":{
+"sprecher":"ERZ",
+"dauer":11.05,
+"text":"Die Gästeliste der Vorbesichtigung von 2022, als „Bildnis M.“ versteigert wurde. Eine Zeile fällt auf: „Dr. Miriam Sander, Begleitung: Henrik Lund.“"
+},
+"R3_LOOK_GUTACHTEN":{
+"sprecher":"ERZ",
+"dauer":8.71,
+"text":"Dr. Sanders Gutachten, vier Seiten voller Begeisterung. Der letzte Satz: „Ein Hauptwerk, dessen Echtheit außer Zweifel steht.“"
+},
+"R3_LOOK_LEUCHTTISCH":{
+"sprecher":"ERZ",
+"dauer":15.09,
+"text":"Die Provenienzakte von Los 47: ein Brief von 1938, Dr. Sanders Gutachten und der Einlieferungsvertrag. Auf dem Brief klebt Konrads Haftnotiz: „Mit Brandes-Originalen vergleichen! Register B.“"
+},
+"R3_LOOK_REGISTER_B":{
+"sprecher":"ERZ",
+"dauer":7.74,
+"text":"Im Hängeregister B liegt ein echter Brief der Kunsthandlung Brandes von 1937, vergilbt und brüchig."
+},
+"R3_LOOK_REGISTER_E":{
+"sprecher":"ERZ",
+"dauer":4.99,
+"text":"Hängeregister „Einlieferungen Kerber“: acht Verträge aus den letzten zehn Jahren."
+},
+"R3_LOOK_SPICKZETTEL":{
+"sprecher":"ERZ",
+"dauer":5.44,
+"text":"An der Wand hängt Konrads Spickzettel: „Datierungshilfen Provenienzforschung“."
+},
+"R3_LOOK_VERTRAG7":{
+"sprecher":"ERZ",
+"dauer":6.37,
+"text":"Auf dem Vertrag der „Nachtfähre“ klebt eine Haftnotiz von Konrad: „Konto prüfen! Wo noch?“"
+},
+"R3_LOOK_WERKVERZEICHNIS":{
+"sprecher":"ERZ",
+"dauer":11.39,
+"text":"„Johannes Kerber, Werkverzeichnis“, von Dr. Miriam Sander, 2016. Auf der ersten Seite eine Widmung: „Für Henrik. Ohne dich gäbe es dieses Buch nicht.“"
+},
+"R3_OPT_BANK":{
+"sprecher":"ERZ",
+"dauer":13.92,
+"text":"Ein Schreiben der Elbe-Kreditbank an Viktor Wolff: Ein Darlehen über 2,1 Millionen Euro ist am 31. Dezember fällig. Mit Bleistift darauf: „Rückruf Frau Krüger, Freitag 20:45. Verlängerung?!“"
+},
+"R3_OPT_BANK_HAN":{
+"sprecher":"HAN",
+"dauer":7.46,
+"text":"Darum hat Wolff gelogen. Um Viertel vor neun saß er nicht im Auto, sondern am Telefon mit seiner Bank. Peinlich, aber kein Mord."
+},
+"R3_OPT_EINBRUCH":{
+"sprecher":"ERZ",
+"dauer":10.48,
+"text":"Eine Anzeige von 2011: Einbruch ins Auktionshaus, die Täter kannten den Tresorcode. Daneben Konrads Notiz: „Nie wieder Codes auf Papier.“"
+},
+"R3_OPT_EINBRUCH_HAN":{
+"sprecher":"HAN",
+"dauer":1.61,
+"text":"Daher also die Eselsbrücken."
+},
+"R3_OPT_INVEST":{
+"sprecher":"ERZ",
+"dauer":12.14,
+"text":"Ein Angebot der NordInvest Kunst GmbH an Jonas Albers: sechs Millionen Euro für einundfünfzig Prozent des Auktionshauses. Quer darüber in Konrads Handschrift: „NIEMALS.“"
+},
+"R3_OPT_INVEST_HAN":{
+"sprecher":"HAN",
+"dauer":4.24,
+"text":"Daher der Streit. Der Sohn wollte verkaufen, der Vater nicht."
+},
+"R3_OUTRO":{
+"sprecher":"HAN",
+"dauer":5.45,
+"text":"Wir haben ein Motiv. Jetzt brauchen wir die Gelegenheit. Ich hab noch mal mit Jonas Albers gesprochen."
+},
+"R3_P1_DATUM":{
+"sprecher":"ERZ",
+"dauer":2.01,
+"text":"Das Datum allein verrät nichts."
+},
+"R3_P1_FERNRUF":{
+"sprecher":"ERZ",
+"dauer":4.61,
+"text":"„Fernruf“ sagte man 1938 tatsächlich. Das passt."
+},
+"R3_P1_FRU":{
+"sprecher":"ERZ",
+"dauer":3.69,
+"text":"„Fru“ ist die dänische Anrede für eine Frau. Passt."
+},
+"R3_P1_NOUV":{
+"sprecher":"ERZ",
+"dauer":4.49,
+"text":"Mit bloßem Auge sieht das Papier alt aus. Aber das muss nichts heißen."
+},
+"R3_P1_PLZ":{
+"sprecher":"ERZ",
+"dauer":11.92,
+"text":"„20457 Hamburg“. Fünfstellige Postleitzahlen gibt es erst seit 1993. Auf dem echten Brief von 1937 steht „Hamburg 11“."
+},
+"R3_P1_RM":{
+"sprecher":"ERZ",
+"dauer":3.74,
+"text":"Reichsmark. 1938 völlig korrekt."
+},
+"R3_P1_SOLVED":{
+"sprecher":"HAN",
+"dauer":10.83,
+"text":"Eine Postleitzahl von 1993 und Papier aus der Nachkriegszeit auf einem Brief von 1938. Die ganze Herkunftsgeschichte ist erfunden. Wer erfindet so etwas? Und für wen?"
+},
+"R3_P1_TASK":{
+"sprecher":"ERZ",
+"dauer":5.75,
+"text":"Finde zwei Beweise dafür, dass dieser Brief nicht aus dem Jahr 1938 stammen kann."
+},
+"R3_P1_UNTERSCHRIFT":{
+"sprecher":"ERZ",
+"dauer":5.77,
+"text":"Die Unterschrift sieht der auf dem echten Brief zum Verwechseln ähnlich. Damit lässt sich nichts beweisen."
+},
+"R3_P1_UV_FAKE":{
+"sprecher":"ERZ",
+"dauer":12.32,
+"text":"Unter dem UV-Licht leuchtet der angebliche Brief von 1938 hell bläulich-weiß. Optische Aufheller. Dieses Papier wurde nach 1950 hergestellt."
+},
+"R3_P1_UV_REAL":{
+"sprecher":"ERZ",
+"dauer":7.89,
+"text":"Der echte Brief von 1937 bleibt unter UV-Licht matt und gelblich. So sieht altes Papier aus."
+},
+"R3_P2_SOLVED_01":{
+"sprecher":"ERZ",
+"dauer":14.72,
+"text":"Drei Verträge, ein Konto. „Hafenkräne“ 2019, damals noch über eine Firma namens Nordisk Kunstforvaltning. „Bildnis M.“ 2022 und die „Nachtfähre“, beide über Lund Kunst ApS."
+},
+"R3_P2_SOLVED_02":{
+"sprecher":"HAN",
+"dauer":5.18,
+"text":"Genau die drei mit dem künstlichen Craquelé. Jetzt brauchen wir nur noch das Gesicht hinter dem Konto."
+},
+"R3_P2_TASK":{
+"sprecher":"ERZ",
+"dauer":4.76,
+"text":"Welche drei Einlieferungen stammen aus derselben Quelle wie die „Nachtfähre“?"
+},
+"R3_P2_WRONG":{
+"sprecher":"ERZ",
+"dauer":5.32,
+"text":"Das passt noch nicht. Namen kann man ändern. Was ändert sich nicht so leicht?"
+},
+"R3_P3_SOLVED":{
+"sprecher":"HAN",
+"dauer":17.12,
+"text":"Sander bestätigt die Bilder als echt, ihr Lebensgefährte liefert sie ein, und das Geld landet auf seinem Konto. 1,2 Millionen, 2,4 Millionen, und morgen sollten noch mal vier dazukommen. Wenn die „Nachtfähre“ auffliegt, fliegt alles auf. Das ist ein Motiv. Ein verdammt gutes."
+},
+"R3_P3_TASK":{
+"sprecher":"ERZ",
+"dauer":6.16,
+"text":"Verbinde Dr. Miriam Sander mit den drei gefälschten Bildern. Wähle für jede Verbindung einen Beweis."
+},
+"R3_P3_WRONG":{
+"sprecher":"ERZ",
+"dauer":2.53,
+"text":"Diese Verbindung lässt sich so nicht belegen."
+},
+"R3_SPICK":{
+"sprecher":"KON",
+"dauer":36.37,
+"text":"Postleitzahlen: vor 1941 keine. 1941 zweistellige Leitgebiete. 1962 vierstellig, zum Beispiel 2000 Hamburg. Seit dem 1. Juli 1993 fünfstellig. Papier: optische Aufheller ab etwa 1950. Unter UV-Licht leuchtet modernes Papier hell bläulich-weiß, altes Papier bleibt matt. Reichsmark: 1924 bis 1948. „Fernruf“ heißt Telefon und war bis in die Fünfzigerjahre gebräuchlich."
+},
+"R4_BERND_PHONE":{
+"sprecher":"BER",
+"dauer":18.85,
+"text":"Hallo? Hier Kowalski, oben aus der Loge. Bei mir ist auch alles dunkel. Die Zentrale hat eine Notstromanlage, aber die schafft nicht alles. Wenn Sie was ausdrucken wollen, brauchen Sie den Drucker. Und für die Kartenabfrage das Lesegerät. Gucken Sie mal auf die Aufkleber, da steht drauf, was nicht ausgehen darf."
+},
+"R4_DOOR_LOOK":{
+"sprecher":"ERZ",
+"dauer":6.93,
+"text":"Oben im Foyer: die Tür zum Auktionssaal, mit zwei schweren Drehscheiben. Stunden. Minuten."
+},
+"R4_DOOR_OPEN":{
+"sprecher":"ERZ",
+"dauer":3.58,
+"text":"Die Riegel fahren zurück. Der Auktionssaal ist offen."
+},
+"R4_GOAL":{
+"sprecher":"ERZ",
+"dauer":4.07,
+"text":"Finde heraus, wer um 22:12 im Haus war."
+},
+"R4_INTRO_01":{
+"sprecher":"ERZ",
+"dauer":9.01,
+"text":"04:00 Uhr. Die Sicherheitszentrale im Untergeschoss. Eine Wand aus Monitoren, ein Serverschrank voller blinkender Lämpchen, das Brummen der Lüftung."
+},
+"R4_INTRO_02":{
+"sprecher":"ERZ",
+"dauer":11.97,
+"text":"Kaum fällt die Tür hinter dir ins Schloss, flackert das Licht und erlischt. Stromausfall. Der Sturm. Nur ein grünes Notlicht glimmt, und irgendwo piept eine Notstromanlage."
+},
+"R4_LOOK_LESER":{
+"sprecher":"ERZ",
+"dauer":3.12,
+"text":"Ein Lesegerät für Ausweis- und Gästekarten."
+},
+"R4_LOOK_MONITORE":{
+"sprecher":"ERZ",
+"dauer":7.45,
+"text":"Die Monitorwand. Im Normalbetrieb zeigt sie jede Kamera im Haus. Die Aufnahmen selbst liegen auf dem Server."
+},
+"R4_LOOK_NOPOWER":{
+"sprecher":"ERZ",
+"dauer":2.12,
+"text":"Ohne Strom tut sich hier gar nichts."
+},
+"R4_LOOK_NOTLICHT":{
+"sprecher":"ERZ",
+"dauer":6.18,
+"text":"Das grüne Notlicht über der Tür. Ein Schild: „Notbeleuchtung darf nicht abgeschaltet werden!“"
+},
+"R4_LOOK_PC":{
+"sprecher":"ERZ",
+"dauer":7.53,
+"text":"Der Admin-PC. Er zeigt vier Protokolle: Zutritt, Alarme, Wächter und WLAN."
+},
+"R4_LOOK_SERVER":{
+"sprecher":"ERZ",
+"dauer":6.15,
+"text":"Der Serverschrank. Ein gelber Aufkleber: „Betrieb nur mit Serverlüftung, Kreis 3!“"
+},
+"R4_LOOK_SICHERUNG":{
+"sprecher":"ERZ",
+"dauer":8.5,
+"text":"Das Sicherungsfeld der Notstromanlage. Zehn Schalter, jeder mit einer Ampere-Angabe. Die Anzeige steht auf null von zehn Ampere."
+},
+"R4_LOOK_USV":{
+"sprecher":"ERZ",
+"dauer":9.44,
+"text":"Die Notstromanlage. Ein Aufkleber: „Notbetrieb maximal 10 Ampere. Für den Protokollabruf erforderlich: Server, Admin-PC.“"
+},
+"R4_OPT_WACHBUCH":{
+"sprecher":"ERZ",
+"dauer":10.53,
+"text":"Eine Kopie aus Bernds Wachbuch: „Montag 23:10, Notausgang Ost, Alarm. Sturm, Tür zu. Mittwoch 02:40, dito.“"
+},
+"R4_OPT_WACHBUCH_HAN":{
+"sprecher":"HAN",
+"dauer":3.06,
+"text":"Bernd hat also nicht geflunkert. Die Tür spinnt wirklich."
+},
+"R4_OUTRO_01":{
+"sprecher":"HAN",
+"dauer":14.92,
+"text":"Ich hab die Staatsanwältin geweckt. Sie will alles sehen, schwarz auf weiß. Bau deine Beweise im Saal auf. Um halb zehn hol ich alle zusammen: Wolff, Jonas, Elif, Bernd. Und Sander. Wolff hat sie ja selbst gebeten, das Bild heute vorzustellen."
+},
+"R4_OUTRO_02":{
+"sprecher":"HAN",
+"dauer":9.43,
+"text":"Noch was: Die Pressestelle hat nur „Todesfall im Auktionshaus“ rausgegeben. Keine Details. Wie er gestorben ist und wo er lag, wissen nur wir. Und wer dabei war."
+},
+"R4_P1_HOT":{
+"sprecher":"ERZ",
+"dauer":6.56,
+"text":"Der Server meldet: „Temperatur kritisch, Notabschaltung.“ Er braucht seine Lüftung."
+},
+"R4_P1_MISSING":{
+"sprecher":"ERZ",
+"dauer":5.78,
+"text":"Der Strom reicht, aber etwas Wichtiges läuft noch nicht. Lies die Aufkleber noch einmal."
+},
+"R4_P1_NOLIGHT":{
+"sprecher":"ERZ",
+"dauer":8.43,
+"text":"Das Notlicht geht aus, und ein Warnton heult los. Das Schild war eindeutig: Die Notbeleuchtung muss an bleiben."
+},
+"R4_P1_OVERLOAD":{
+"sprecher":"ERZ",
+"dauer":7.1,
+"text":"Ein schriller Ton: Überlast! Die Notstromanlage schaltet ab. Zurücksetzen und neu verteilen."
+},
+"R4_P1_SOLVED":{
+"sprecher":"ERZ",
+"dauer":7.06,
+"text":"Genau zehn Ampere. Der Server fährt hoch, der Admin-PC leuchtet auf, der Drucker rattert sich warm."
+},
+"R4_P2_SOLVED_01":{
+"sprecher":"ERZ",
+"dauer":13.89,
+"text":"Das Lesegerät piept. „G-07. Ausgegeben um 17:52 an Dr. Miriam Sander. Drehkreuz Eingang: 17:52. Drehkreuz Ausgang: keiner. Rückgabe: keine.“"
+},
+"R4_P2_SOLVED_02":{
+"sprecher":"HAN",
+"dauer":10.49,
+"text":"Moment. Sander sagt, sie hätte sich um 20:55 ausgetragen. Auf der Papierliste, ja. Aber durchs Drehkreuz ist sie nie gegangen. Und ihre Karte lag im Büro des Toten."
+},
+"R4_P3_B_TASK":{
+"sprecher":"ERZ",
+"dauer":4.3,
+"text":"Welches Gerät hat das Haus zur selben Zeit verlassen wie „iPhone von Miriam“?"
+},
+"R4_P3_SOLVED":{
+"sprecher":"HAN",
+"dauer":10.91,
+"text":"Sanders Handy war bis 22:21 im WLAN des Hauses. Ab Viertel nach neun im Hotel? Von wegen. Und Konrads Handy ist in derselben Minute verschwunden. Sie hat es mitgenommen."
+},
+"R4_P3_TASK":{
+"sprecher":"ERZ",
+"dauer":3.47,
+"text":"Ordne die Handys im WLAN-Protokoll den Personen zu."
+},
+"R4_P3_WRONG":{
+"sprecher":"ERZ",
+"dauer":3.04,
+"text":"Vergleiche die Uhrzeiten mit dem Zutrittsprotokoll."
+},
+"R4_P4_SOLVED_01":{
+"sprecher":"ERZ",
+"dauer":2.68,
+"text":"Alle Alibis halten. Bis auf eines."
+},
+"R4_P4_SOLVED_02":{
+"sprecher":"HAN",
+"dauer":28.56,
+"text":"Wolff ist um 21:05 aus der Garage gefahren. Jonas stand von 21:40 bis 22:35 draußen. Elif war seit halb acht weg. Bernd hat um 22:12 im Keller seinen Kontrollpunkt gescannt. Nur eine Person war die ganze Zeit im Haus, ohne Alibi: Miriam Sander. Sie hat sich versteckt, um 21:22 versucht, in die Werkstatt zu kommen, um 22:12 Konrad erschlagen und um 22:19 den Notausgang genommen."
+},
+"R4_P4_TASK":{
+"sprecher":"ERZ",
+"dauer":11.53,
+"text":"Die Zeitleiste. Wo war jede Person um 22:12? Und wer war um 21:22 an der Werkstatt und um 22:19 am Notausgang?"
+},
+"R4_P4_WRONG":{
+"sprecher":"ERZ",
+"dauer":3.91,
+"text":"Mindestens eine Angabe lässt sich mit den Protokollen nicht belegen."
+},
+"R4_PRINT":{
+"sprecher":"ERZ",
+"dauer":4.87,
+"text":"Der Drucker spuckt das Zutrittsprotokoll und das WLAN-Protokoll aus."
+},
+"R5_C1":{
+"sprecher":"SAN",
+"dauer":9.96,
+"text":"Ermordet? Das ist absurd. Und was hat das mit mir zu tun? Ich bin Gutachterin. Die „Nachtfähre“ ist echt, und mein Gutachten ist unangreifbar."
+},
+"R5_C1_OK":{
+"sprecher":"SAN",
+"dauer":10.4,
+"text":"Titanweiß? Das … das kann eine spätere Restaurierung sein. Oder … Gut. Dann wurde ich eben getäuscht. Wie alle anderen auch."
+},
+"R5_C2":{
+"sprecher":"SAN",
+"dauer":7.63,
+"text":"Glauben Sie mir, ich bin genauso entsetzt wie Sie. Diese Lund Kunst ApS: Ich kenne diese Leute überhaupt nicht."
+},
+"R5_C2_OK_01":{
+"sprecher":"SAN",
+"dauer":3.94,
+"text":"Henrik hat damit nichts zu tun. Lassen Sie ihn aus dem Spiel!"
+},
+"R5_C2_OK_02":{
+"sprecher":"HAN",
+"dauer":2.59,
+"text":"Die dänischen Kollegen stehen gerade vor seinem Atelier."
+},
+"R5_C3":{
+"sprecher":"SAN",
+"dauer":11.43,
+"text":"Selbst wenn ich bei den Bildern Fehler gemacht habe: Mit Konrads Tod habe ich nichts zu tun. Ich bin um 20:55 gegangen. Das steht auf der Gästeliste, mit meiner Unterschrift."
+},
+"R5_C3_OK":{
+"sprecher":"SAN",
+"dauer":5.76,
+"text":"Dann hat das Drehkreuz eben nicht funktioniert. Oder ich habe vergessen, die Karte abzugeben."
+},
+"R5_C4":{
+"sprecher":"SAN",
+"dauer":4.4,
+"text":"Um Viertel nach neun war ich im Hotel. Fragen Sie an der Rezeption."
+},
+"R5_C4_OK_01":{
+"sprecher":"SAN",
+"dauer":1.23,
+"text":"Mein Handy …"
+},
+"R5_C4_OK_02":{
+"sprecher":"HAN",
+"dauer":7.12,
+"text":"… war bis 22:21 in diesem Haus eingeloggt. Genau wie das von Konrad Albers, das übrigens seitdem verschwunden ist."
+},
+"R5_C5":{
+"sprecher":"SAN",
+"dauer":10.71,
+"text":"Na schön. Ich war vielleicht noch eine Weile im Haus. Ich habe Unterlagen durchgesehen. Aber in Konrads Büro war ich nicht. Nach dem Empfang habe ich ihn nicht mehr gesehen."
+},
+"R5_C5_OK_01":{
+"sprecher":"ERZ",
+"dauer":4.86,
+"text":"Du legst die Gästekarte G-07 auf den Tisch, mit dem abgerissenen Schlüsselband."
+},
+"R5_C5_OK_02":{
+"sprecher":"SAN",
+"dauer":3.29,
+"text":"Die … die kann sonst wo gelegen haben."
+},
+"R5_C5_OK_03":{
+"sprecher":"HAN",
+"dauer":3.77,
+"text":"Unter seiner Heizung. Drei Meter von der Stelle, an der er lag."
+},
+"R5_C6":{
+"sprecher":"SAN",
+"dauer":11.74,
+"text":"Hören Sie auf! Konrad war siebenundsechzig! Er hätte nie allein auf diese alte Bibliotheksleiter steigen dürfen. Es war ein Unfall. Ein schrecklicher, sinnloser Unfall!"
+},
+"R5_C6_OK_01":{
+"sprecher":"HAN",
+"dauer":10.21,
+"text":"Bibliotheksleiter. Interessant. Frau Dr. Sander, woher wissen Sie, dass eine Leiter im Spiel war? Wir haben nur „Todesfall“ gemeldet. Herr Wolff, Herr Albers, haben Sie es ihr erzählt?"
+},
+"R5_C6_OK_02":{
+"sprecher":"WOL",
+"dauer":1.9,
+"text":"Nein. Ich … nein."
+},
+"R5_C6_OK_03":{
+"sprecher":"JON",
+"dauer":1.81,
+"text":"Ich habe mit niemandem gesprochen."
+},
+"R5_C6_OK_04":{
+"sprecher":"BER",
+"dauer":3.11,
+"text":"Ich auch nicht. Mit keiner Menschenseele."
+},
+"R5_C6_TASK":{
+"sprecher":"ERZ",
+"dauer":3.46,
+"text":"Etwas an diesem Satz stimmt nicht. Markiere es."
+},
+"R5_C6_WRONG_WORD":{
+"sprecher":"ERZ",
+"dauer":4.29,
+"text":"Nein, das ist es nicht. Was kann sie eigentlich gar nicht wissen?"
+},
+"R5_C_HAN_01":{
+"sprecher":"HAN",
+"dauer":3.84,
+"text":"Danke, dass Sie alle gekommen sind. Die Auktion um elf findet nicht statt."
+},
+"R5_C_HAN_02":{
+"sprecher":"HAN",
+"dauer":7.2,
+"text":"Doch. Konrad Albers ist nicht von der Leiter gefallen. Er wurde ermordet. Und hier ist jemand, der Ihnen erklären kann, von wem."
+},
+"R5_C_INTRO":{
+"sprecher":"ERZ",
+"dauer":21.22,
+"text":"09:30 Uhr. Durch die hohen Fenster fällt fahles Morgenlicht, der Sturm hat sich gelegt. Im Saal: Viktor Wolff, grau im Gesicht. Jonas, die Hände in den Taschen. Elif Demir mit verweinten Augen. Bernd an der Tür. Und Dr. Miriam Sander im perfekt sitzenden Kostüm, neben der „Nachtfähre“."
+},
+"R5_C_TASK":{
+"sprecher":"ERZ",
+"dauer":3.1,
+"text":"Widerlege jede Behauptung mit dem passenden Beweis."
+},
+"R5_C_WOL":{
+"sprecher":"WOL",
+"dauer":1.99,
+"text":"Was? Das können Sie nicht …"
+},
+"R5_C_WRONG_01":{
+"sprecher":"SAN",
+"dauer":3.15,
+"text":"Ist das alles? Damit wollen Sie mir einen Mord anhängen?"
+},
+"R5_C_WRONG_02":{
+"sprecher":"SAN",
+"dauer":1.55,
+"text":"Das beweist überhaupt nichts."
+},
+"R5_C_WRONG_03":{
+"sprecher":"SAN",
+"dauer":1.85,
+"text":"Sie greifen nach Strohhalmen."
+},
+"R5_GEST_01":{
+"sprecher":"ERZ",
+"dauer":7.8,
+"text":"Es wird sehr still im Saal. Miriam Sander starrt auf die „Nachtfähre“. Als sie spricht, ist ihre Stimme kaum zu hören."
+},
+"R5_GEST_02":{
+"sprecher":"SAN",
+"dauer":11.52,
+"text":"Er hat mir alles beigebracht. Wie man ein Bild ansieht. Wie man es liest. Und dann stand er da und sagte: „Morgen früh gehe ich zur Polizei.“ Einfach so. Nach allem."
+},
+"R5_GEST_03":{
+"sprecher":"SAN",
+"dauer":14.36,
+"text":"Ich wollte nur den Bericht. Ich habe mich versteckt und es an der Werkstatt versucht, aber sie war zu. Also bin ich zu ihm. Ich habe ihn angefleht. Ich habe ihm Geld angeboten. Er hat mich nur angesehen. So … enttäuscht."
+},
+"R5_GEST_04":{
+"sprecher":"SAN",
+"dauer":12.87,
+"text":"Ich wollte das nicht. Das Prisma stand da, und dann … dann lag er auf dem Boden. Ich habe die Leiter hingeschoben. Ich habe sein Handy genommen und bin durch den Notausgang raus. Ich weiß nicht einmal mehr, wie ich ins Hotel gekommen bin."
+},
+"R5_GEST_05":{
+"sprecher":"HAN",
+"dauer":9.43,
+"text":"Miriam Sander, ich nehme Sie fest wegen des dringenden Verdachts des Mordes an Konrad Albers und des gewerbsmäßigen Betrugs. Sie müssen nichts sagen und können jederzeit einen Anwalt hinzuziehen."
+},
+"R5_GOAL":{
+"sprecher":"ERZ",
+"dauer":2.65,
+"text":"Überführe die Täterin, bevor der Hammer fällt."
+},
+"R5_INTRO_01":{
+"sprecher":"ERZ",
+"dauer":16.27,
+"text":"05:30 Uhr. Der Auktionssaal. Reihen leerer Stühle, das Pult mit dem Hammer und an der Stirnwand, hinter Panzerglas, die „Nachtfähre“: ein dunkles Boot auf schwarzem Wasser, ein einzelnes Licht am Bug. Vier Millionen Euro für eine Lüge."
+},
+"R5_LOOK_BILD":{
+"sprecher":"ERZ",
+"dauer":5.56,
+"text":"Die „Nachtfähre“. Von Nahem sieht man das feine, viel zu gleichmäßige Netz der Risse."
+},
+"R5_LOOK_PULT":{
+"sprecher":"ERZ",
+"dauer":5.61,
+"text":"Konrads Auktionspult. Der Hammer liegt bereit, als würde er gleich wieder hereinkommen."
+},
+"R5_WAND_TASK":{
+"sprecher":"ERZ",
+"dauer":5.15,
+"text":"Die Beweiswand. Lege dich fest: Wer, warum, womit und wann?"
+},
+"R5_W_BERND":{
+"sprecher":"HAN",
+"dauer":7.06,
+"text":"Bernd hat um 22:12 im Untergeschoss seinen Kontrollpunkt gescannt. Zwei Etagen unter dem Büro."
+},
+"R5_W_ELIF":{
+"sprecher":"HAN",
+"dauer":5.08,
+"text":"Elif hat das Haus um 19:30 verlassen. Und sie hat die Fälschung aufgedeckt, nicht begangen."
+},
+"R5_W_JONAS":{
+"sprecher":"HAN",
+"dauer":8.49,
+"text":"Jonas war von 21:40 bis 22:35 draußen, Kamera und Drehkreuz belegen das. Um 22:12 war er nicht im Haus."
+},
+"R5_W_MISSING_R1":{
+"sprecher":"HAN",
+"dauer":4.75,
+"text":"Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in Konrads Büro."
+},
+"R5_W_MISSING_R2":{
+"sprecher":"HAN",
+"dauer":4.72,
+"text":"Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in der Werkstatt."
+},
+"R5_W_MISSING_R3":{
+"sprecher":"HAN",
+"dauer":4.71,
+"text":"Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal im Archiv."
+},
+"R5_W_MISSING_R4":{
+"sprecher":"HAN",
+"dauer":5.18,
+"text":"Bevor wir loslegen: Dir fehlt noch ein Beweisstück. Schau noch mal in der Sicherheitszentrale."
+},
+"R5_W_MOTIV":{
+"sprecher":"HAN",
+"dauer":4.96,
+"text":"Das Motiv passt nicht zu dem, was wir im Archiv gefunden haben. Denk an Lund Kunst ApS."
+},
+"R5_W_SOLVED":{
+"sprecher":"HAN",
+"dauer":10.52,
+"text":"Sander. Vertuschung. Das Prisma. 22:12. Seh ich genauso. Mach dich frisch und trink 'nen Kaffee. Um halb zehn wird's ernst."
+},
+"R5_W_WAFFE":{
+"sprecher":"HAN",
+"dauer":3.93,
+"text":"Schau noch mal in den Kurzbefund: sechzig Grad, sechs Zentimeter."
+},
+"R5_W_WOLFF":{
+"sprecher":"HAN",
+"dauer":7.43,
+"text":"Wolff? Der ist um 21:05 mit dem Auto aus der Garage gefahren und nicht zurückgekommen. Steht im Zutrittsprotokoll."
+},
+"R5_W_ZEIT":{
+"sprecher":"HAN",
+"dauer":3.33,
+"text":"Die Smartwatch hat uns die Uhrzeit verraten, und die stimmt aufs Minütchen."
+},
+"TITLE_01":{
+"sprecher":"ERZ",
+"dauer":4.44,
+"text":"Der letzte Zuschlag. Ein Kriminalfall in der Speicherstadt."
+},
+"ZW1_01":{
+"sprecher":"HAN",
+"dauer":3.24,
+"text":"Herr Wolff, wann haben Sie das Haus gestern Abend verlassen?"
+},
+"ZW1_02":{
+"sprecher":"WOL",
+"dauer":5.02,
+"text":"Gegen Viertel vor neun. Direkt nach der Vorbesichtigung. Ich war erschöpft."
+},
+"ZW1_03":{
+"sprecher":"HAN",
+"dauer":2.99,
+"text":"Wussten Sie, dass Ihr Partner Zweifel an der „Nachtfähre“ hatte?"
+},
+"ZW1_04":{
+"sprecher":"WOL",
+"dauer":12.6,
+"text":"Zweifel? Konrad hatte immer Zweifel. Das Bild hat ein Gutachten von Dr. Sander, der besten Kerber-Kennerin, die es gibt. Die Auktion findet statt. Konrad hätte gewollt, dass das Haus weiterlebt."
+},
+"ZW1_05":{
+"sprecher":"HAN",
+"dauer":2.93,
+"text":"Und wie steht es um das Haus? Finanziell, meine ich."
+},
+"ZW1_06":{
+"sprecher":"WOL",
+"dauer":2.58,
+"text":"Das tut hier nichts zur Sache. Sind wir fertig?"
+},
+"ZW1_07":{
+"sprecher":"HAN",
+"dauer":5.51,
+"text":"Der Mann schwitzt, und das liegt nicht an der Heizung. Merk dir: Er sagt, er sei um Viertel vor neun gegangen."
+},
+"ZW2_01":{
+"sprecher":"HAN",
+"dauer":4.92,
+"text":"Frau Dr. Sander, Sie waren gestern Abend bei der Vorbesichtigung. Wann sind Sie gegangen?"
+},
+"ZW2_02":{
+"sprecher":"SAN",
+"dauer":9.12,
+"text":"Gegen fünf vor neun. Ich habe mich ganz ordentlich auf der Gästeliste ausgetragen. Dann bin ich zu Fuß ins Hotel. Um Viertel nach neun war ich auf meinem Zimmer."
+},
+"ZW2_03":{
+"sprecher":"HAN",
+"dauer":3.05,
+"text":"Herr Albers hatte Zweifel an der Echtheit der „Nachtfähre“."
+},
+"ZW2_04":{
+"sprecher":"SAN",
+"dauer":8.48,
+"text":"Konrad hatte bei jedem großen Bild Lampenfieber. Mein Gutachten ist unangreifbar. Ich kenne Kerbers Werk wie kein anderer Mensch."
+},
+"ZW2_05":{
+"sprecher":"HAN",
+"dauer":1.96,
+"text":"Sie standen sich nahe, Sie und Herr Albers?"
+},
+"ZW2_06":{
+"sprecher":"SAN",
+"dauer":8.39,
+"text":"Er war mein Mentor. Mein erster Lehrer. Es ist furchtbar. Wirklich furchtbar. Brauchen Sie noch etwas? Ich bin sehr müde."
+},
+"ZW2_07":{
+"sprecher":"HAN",
+"dauer":5.29,
+"text":"Abgang 20:55, ab 21:15 im Hotel. Notier dir das."
+},
+"ZW3_01":{
+"sprecher":"HAN",
+"dauer":3.37,
+"text":"Herr Albers, Sie haben sich gestern Abend mit Ihrem Vater gestritten."
+},
+"ZW3_02":{
+"sprecher":"JON",
+"dauer":15.49,
+"text":"Ja. Okay? Ja. Es ging um das Angebot von NordInvest. Das Haus ist pleite. Viktor weiß das, ich weiß das. Nur Papa wollte es nicht wahrhaben. Ich hab „Du ruinierst alles“ gesagt. Das war das Letzte, was ich zu ihm gesagt hab."
+},
+"ZW3_03":{
+"sprecher":"HAN",
+"dauer":1.12,
+"text":"Wann sind Sie gegangen?"
+},
+"ZW3_04":{
+"sprecher":"JON",
+"dauer":2.64,
+"text":"Kurz nach halb zehn. Ich bin direkt nach Hause."
+},
+"ZW3_05":{
+"sprecher":"HAN",
+"dauer":4.53,
+"text":"Der Nachtwächter sagt, Sie waren um 22:35 noch einmal im Haus."
+},
+"ZW3_06":{
+"sprecher":"JON",
+"dauer":10.35,
+"text":"Ja. Mein Laptop. Ich hatte ihn in meinem Büro vergessen. Ich war drei Minuten drin und bin nicht hochgegangen. Hätte ich doch nur … Ich hab's nicht gesagt, weil ich wusste, wie das aussieht."
+},
+"ZW3_07":{
+"sprecher":"HAN",
+"dauer":4.14,
+"text":"Noch etwas. Ist Ihnen bei der Vorbesichtigung etwas aufgefallen?"
+},
+"ZW3_08":{
+"sprecher":"JON",
+"dauer":12.34,
+"text":"Papa hat Dr. Sander gegen acht beiseitegenommen. Ich hab nur Fetzen gehört. „Frau Demir hat die Farbschichten untersucht.“ Und: „Morgen um neun, in meinem Büro, mit meinem Anwalt.“ Sie war danach ziemlich blass."
+},
+"ZW3_09":{
+"sprecher":"HAN",
+"dauer":3.31,
+"text":"Sander wusste also, dass Konrad Bescheid wusste. Spannend."
+}
+}

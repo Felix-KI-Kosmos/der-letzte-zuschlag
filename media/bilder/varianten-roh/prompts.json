@@ -1,0 +1,76 @@
+[
+  {
+    "id": "R1_SCHREIBTISCH_OHNE_BRIEFOEFFNER",
+    "grundbild": "R1_SCHREIBTISCH",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the brass letter opener that lies diagonally on the desk in the centre-right, between the folded blank paper and the white charging cable, including its cast shadow and highlights. Where it was, continue the desk surface seamlessly: same reddish-brown wood, same grain direction and lines, same inlaid border line, same warm amber lamp-light falloff and cel-shading steps. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (lamp, prism, monitor, evidence bag with smartwatch, folded paper including its right corner, cable, drawers, plant, books, rug), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R1_SCHREIBTISCH_OHNE_PRISMA",
+    "grundbild": "R1_SCHREIBTISCH",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the upright triangular crystal prism with violet edges standing on the desk in the upper middle, right of the green banker's lamp and left of the monitor, including its cast shadow, reflections and any light it throws onto the desk. Where it was, continue the desk surface seamlessly: same reddish-brown wood and grain, same warm amber pool of lamp light with the same soft falloff and cel-shading steps. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (lamp and light cone, monitor, evidence bag, folded paper, letter opener, cable, drawers, plant, books, rug), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R2_WERKBANK_OHNE_UVLAMPE",
+    "grundbild": "R2_WERKBANK",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the hand-held UV lamp (dark navy body, teal grip, small orange button, glowing violet lens) lying on the workbench in the lower left, left of the open notebook, including its cast shadow and violet glow. Where it was, continue the workbench seamlessly: same warm orange-brown wooden planks with the same joints, grain lines and knots in the same direction, same front edge of the bench, same lighting and cel-shading. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (open notebook with red cover and torn page edge, pen cup with all three pencils, magnifying lamp, shelf with jars, rainy window, cotton swabs, brushes), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R2_WERKBANK_OHNE_BLEISTIFT",
+    "grundbild": "R2_WERKBANK",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove ONE pencil from the ceramic pen cup on the left – the leftmost pencil, the yellow one with the pink eraser and teal metal ferrule. The cup then holds only the two remaining pencils (yellow in the middle, red on the right), which stay exactly as they are. Where the removed pencil was, show what is behind it: the dark navy wall and, lower down, the inside rim of the cup, matching surrounding colours, lighting and cel-shading exactly. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (pen cup with teal pattern, the two remaining pencils, window, magnifying lamp, notebook, UV lamp, shelf, cotton swabs, brushes), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R2_PINNWAND_OHNE_VISITENKARTE",
+    "grundbild": "R2_PINNWAND",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the small blank business card in the lower right of the cork board, right of the large index card, including its cast shadow. Keep the purple push pin that held it exactly in place, now stuck directly into the bare cork with its own small shadow. Where the card was, continue the cork seamlessly: same warm orange-brown cork colour, same scattered small dark cork dots, same lighting gradient and cel-shading, same orange frame edge below. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (brick wall, clamp lamp and its light, four photo frames with pins, large index card with orange pin, frame), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R1_MAIN_OHNE_PRISMA",
+    "grundbild": "R1_MAIN",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the small triangular crystal prism on its dark navy base that stands on the large desk in the centre, right of the computer monitor and left of the purple letter tray. Remove the prism and its base completely, including shadow and reflections. Where it was, show what is behind it: the green desk mat with its dashed yellow stitching, and above the desk edge the red leather armchair and the wooden radiator under the window, all continuing seamlessly with the same colours, lighting and cel-shading. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (desk, monitor, lamp, papers, letter tray, chair, window, shelves, ladder, globe, secretary desk, door, rug, evidence markers), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R2_MAIN_OHNE_UVLAMPE",
+    "grundbild": "R2_MAIN",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the UV flashlight (dark navy body, round violet lens with white LED dots) lying on the wooden table in the centre-left, right of the pen cup, including its cast shadow and violet glow. Where it was, continue the scene seamlessly: the warm wooden tabletop with its grain and front edge, and behind it the brick wall and the wooden post, with the same colours, lamp light and cel-shading. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (pigment cabinet, wall lamps, purple book, pen cup with three pencils, pinboard, scanner device on the stool, covered easel, roof beams, skylights), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R2_MAIN_OHNE_BLEISTIFT",
+    "grundbild": "R2_MAIN",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove ONE pencil from the small cream pen cup on the wooden table – the leftmost pencil, the yellow one. The cup then holds only the two remaining pencils (the purple one in the middle and the yellow one on the right), which stay exactly as they are. Where the removed pencil was, show the brick wall behind it and the inside rim of the cup, matching surrounding colours, lighting and cel-shading exactly. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (cup, remaining pencils, UV flashlight, purple book, table, cabinet, lamps, pinboard, scanner, easel, beams, skylights), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R3_FAX_OHNE_CVR",
+    "grundbild": "R3_FAX",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the curled sheet of fax paper sticking up out of the fax machine, including its shadow. The paper slot on top of the fax machine stays visible and empty. Where the paper was, show what is behind it: the dark navy wall and the underside of the wooden shelf, and at the bottom the top of the cream fax machine with its empty dark paper slot, all continuing seamlessly with the same colours, lighting and cel-shading. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (fax machine with handset, buttons and cord, shelf with plant and books, window with rain, purple paper trays with stacks, desk), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R3_MAIN_OHNE_CVR",
+    "grundbild": "R3_MAIN",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the small sheet of paper sticking up out of the fax machine on the side table at the right, including its shadow. The fax machine stays, with an empty paper slot. Where the paper was, show the red brick wall behind it with the same bricks, mortar lines, colours, lighting and cel-shading, and the top of the fax machine. The patch must be invisible. Everything else stays completely identical: same framing, camera angle, size 1536x1024, every object in exactly the same position, size, shape and colour (fax machine, paper tray, pinned note on the wall, filing cabinets, archive shelves with boxes, light table with purple folder, bookshelf, windows, ceiling lamps, pipes), same lighting, line weight, colours and detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, letters, numbers, logos or watermark."
+  },
+  {
+    "id": "R3_LEUCHTTISCH_OHNE_PROVENIENZ",
+    "grundbild": "R3_LEUCHTTISCH",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the old yellowed, torn-edged letter lying in the LEFT half of the open brown leather folder on the light table. The brown leather pocket at the bottom of the left half stays exactly as it is, now empty.\n\nWhere the letter was, show the inside of the left folder half: the same smooth brown leather with the same dashed stitching, soft light and cel-shading as the rest of the folder. The patch must be invisible.\n\nEverything else stays completely identical and untouched: same framing, camera angle, image size 1536x1024, every object in exactly the same position, size, shape and colour, same lighting, same line weight, same colours, same level of detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, no letters, no numbers, no logos, no watermark.",
+    "basis_sha256": "e6e4bd2a0f47897ac08b7e25c45fb5c8fe6bc38110b62aa48a04aa68f3f5ed92"
+  },
+  {
+    "id": "R2_RFA_OHNE_AUSDRUCK",
+    "grundbild": "R2_RFA",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the curled strip of white paper that sticks out of the small cream receipt printer on the right of the desk. The printer stays, its dark paper slot now empty.\n\nWhere the paper was, show the beige plaster wall behind it with the same diagonal warm light and, at the bottom, the empty dark printer slot. The patch must be invisible.\n\nEverything else stays completely identical and untouched: same framing, camera angle, image size 1536x1024, every object in exactly the same position, size, shape and colour, same lighting, same line weight, same colours, same level of detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, no letters, no numbers, no logos, no watermark.",
+    "basis_sha256": "3ff36ee955bf715b83ea5077b709790cf2542bb710b27ba28fba79f62cc41ced"
+  },
+  {
+    "id": "R4_MAIN_DARK_OHNE_AUSDRUCK",
+    "grundbild": "R4_MAIN_DARK",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the cream sheet of paper lying in the output tray at the front of the grey printer on the small desk. The grey sheet standing in the paper feeder on top of the printer stays.\n\nWhere the sheet was, show the empty dark output opening of the printer and the same dim grey desk top, matching the dark, unlit scene. The patch must be invisible.\n\nEverything else stays completely identical and untouched: same framing, camera angle, image size 1536x1024, every object in exactly the same position, size, shape and colour, same lighting, same line weight, same colours, same level of detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, no letters, no numbers, no logos, no watermark.",
+    "basis_sha256": "d311567bee5b52e36bfa53e54b3761a33cb89de44bf0aa12d151a0a2c2efc05a"
+  },
+  {
+    "id": "R4_MAIN_POWER_OHNE_AUSDRUCK",
+    "grundbild": "R4_MAIN_POWER",
+    "prompt": "Image edit. Reproduce the attached image EXACTLY, pixel for pixel, with one single change: remove the cream sheet of paper lying in the output tray at the front of the grey printer on the small desk (the printer with the green light). The grey sheet standing in the paper feeder on top of the printer stays.\n\nWhere the sheet was, show the empty dark output opening of the printer and the same desk top with the same blue monitor glow. The patch must be invisible.\n\nEverything else stays completely identical and untouched: same framing, camera angle, image size 1536x1024, every object in exactly the same position, size, shape and colour, same lighting, same line weight, same colours, same level of detail. Do not add anything. Do not redraw, restyle, sharpen, recolour, crop, zoom or shift the image. No text, no letters, no numbers, no logos, no watermark.",
+    "basis_sha256": "27d4b6efc4eaad35145403d2cea6be84fc1e13e52697042947972c42c838835f"
+  }
+]

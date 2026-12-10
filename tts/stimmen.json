@@ -1,0 +1,42 @@
+{
+  "ERZ": {
+    "name": "Erzähler",
+    "beschreibung": "Male narrator, about 45 years old, deep smooth baritone, calm and atmospheric like a German crime audiobook narrator, clear standard German pronunciation, measured pace, warm and slightly mysterious.",
+    "referenzsatz": "Der Regen trommelt auf die alten Dächer der Speicherstadt. Irgendwo schlägt eine Turmuhr, und über dem dunklen Wasser liegt ein schwerer, kalter Nebel."
+  },
+  "HAN": {
+    "name": "Hanne Voss",
+    "beschreibung": "Female, 58 years old, warm and slightly husky alto voice, an experienced Northern German police detective from Hamburg, calm, reassuring, dry humor, relaxed conversational pace.",
+    "referenzsatz": "Na, dann woll'n wir mal. Ich hab hier Kaffee, einen Stapel Akten und jede Menge Geduld. Ruf mich einfach an, wenn du nicht weiterkommst."
+  },
+  "BER": {
+    "name": "Bernd Kowalski",
+    "beschreibung": "Male, 61 years old, gruff and slightly rough low voice, a simple honest night watchman from Hamburg, a bit shy and hesitant, speaks slowly with short pauses.",
+    "referenzsatz": "Ich mach hier seit neunzehn Jahren die Nachtschicht. Jede Stunde eine Runde, durch alle Etagen, bei jedem Wetter. Da kennt man jedes Geräusch im Haus."
+  },
+  "WOL": {
+    "name": "Viktor Wolff",
+    "beschreibung": "Male, 54 years old, polished businessman, clear tenor-baritone, tense and nervous, slightly arrogant and defensive, speaks fast and clipped.",
+    "referenzsatz": "Hören Sie, ich habe wirklich keine Zeit für so etwas. Das Haus muss weiterlaufen, die Kunden warten, und morgen ist die wichtigste Auktion des Jahres."
+  },
+  "JON": {
+    "name": "Jonas Albers",
+    "beschreibung": "Male, 31 years old, younger mid-range voice, tired and emotional, a little defiant but sad, natural casual German.",
+    "referenzsatz": "Ich weiß, wie das aussieht. Aber ich hab meinen Vater geliebt, auch wenn wir uns ständig gestritten haben. Das war einfach so bei uns."
+  },
+  "ELI": {
+    "name": "Elif Demir",
+    "beschreibung": "Female, 38 years old, soft and clear mezzo-soprano voice, gentle and precise art restorer, slightly anxious, standard German.",
+    "referenzsatz": "Ich arbeite seit fast zehn Jahren in dieser Werkstatt. Jedes Bild erzählt mir etwas, wenn ich genau hinsehe. Man muss nur Geduld haben."
+  },
+  "SAN": {
+    "name": "Dr. Miriam Sander",
+    "beschreibung": "Female, 46 years old, elegant and cultured art historian, controlled, cool and precise, low-mid pitch, articulate academic tone with a hint of arrogance.",
+    "referenzsatz": "Ein Bild ist mehr als Farbe auf Leinwand. Es ist ein Dokument seiner Zeit, und wer es zu lesen versteht, erkennt sofort, ob es die Wahrheit sagt."
+  },
+  "KON": {
+    "name": "Konrad Albers",
+    "beschreibung": "Male, 67 years old, cultivated older Hanseatic gentleman, warm but firm, slightly raspy, dignified and measured, educated standard German.",
+    "referenzsatz": "Ich habe mein ganzes Leben der Kunst gewidmet. Ein gutes Haus lebt von seinem Ruf, und den verspielt man nur ein einziges Mal."
+  }
+}

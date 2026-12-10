@@ -1,0 +1,281 @@
+{
+  "id": "R2",
+  "name": "Restaurierungswerkstatt",
+  "etage": "DG",
+  "icon": "raum-werkstatt",
+  "uhrzeit": "01:00",
+  "bilder": [
+    {"wenn": ["flag:uv_eingesteckt", "flag:bleistift_genommen"], "bild": "R2_MAIN_OHNE_UVLAMPE_BLEISTIFT"},
+    {"wenn": "flag:uv_eingesteckt", "bild": "R2_MAIN_OHNE_UVLAMPE"},
+    {"wenn": "flag:bleistift_genommen", "bild": "R2_MAIN_OHNE_BLEISTIFT"},
+    {"bild": "R2_MAIN"}
+  ],
+  "ziel": "R2_GOAL",
+  "einstieg": [{"sage": ["R2_INTRO_01", "R2_GOAL"]}],
+  "pflichtspuren": [
+    {"wenn": "geloest:R2_P1", "name": "UI_SPUR_LABORBUCH"},
+    {"wenn": "geloest:R2_P2", "name": "UI_SPUR_RFA"},
+    {"wenn": "geloest:R2_P3", "name": "UI_SPUR_CRAQUELE"},
+    {"wenn": "flag:elif_nachricht", "name": "UI_SPUR_ELIF"},
+    {"wenn": "flag:uv_eingesteckt", "name": "UI_SPUR_UV"}
+  ],
+  "raetsel": ["R2_P1", "R2_P2", "R2_P3"],
+  "tuer": "R2_T",
+  "tuer_name": "UI_TUER_ARCHIV",
+  "abschluss": {"sage": ["R2_OUTRO"], "zusammenfassung": "UI_SUMME_R2", "sequenz": "ZW2"},
+  "hotspots": [
+    {
+      "id": "schrank",
+      "name": "Pigmentschrank",
+      "x": 0.5,
+      "y": 18,
+      "b": 21,
+      "h": 75,
+      "aktionen": [{"nah": "R2_PIGMENTSCHRANK"}]
+    },
+    {
+      "id": "pinnwand",
+      "name": "Pinnwand",
+      "x": 52.5,
+      "y": 30.5,
+      "b": 25,
+      "h": 26.5,
+      "aktionen": [{"nah": "R2_PINNWAND"}]
+    },
+    {
+      "id": "werkbank",
+      "name": "Werkbank",
+      "x": 21.5,
+      "y": 59,
+      "b": 33,
+      "h": 34,
+      "aktionen": [{"sage_einmal": "R2_LOOK_WERKBANK"}, {"nah": "R2_WERKBANK"}]
+    },
+    {"id": "rfa", "name": "RFA-Gerät", "x": 55, "y": 57, "b": 17, "h": 36, "aktionen": [{"nah": "R2_RFA"}]},
+    {
+      "id": "staffelei",
+      "name": "Staffelei",
+      "x": 77,
+      "y": 21,
+      "b": 22,
+      "h": 72,
+      "aktionen": [{"sage": ["R2_LOOK_STAFFELEI"]}]
+    },
+    {
+      "id": "oberlicht",
+      "name": "Oberlichter",
+      "x": 12,
+      "y": 0,
+      "b": 32,
+      "h": 17,
+      "teile": [[69, 0, 30, 18]],
+      "aktionen": [{"sage": ["R2_LOOK_OBERLICHT"]}]
+    }
+  ],
+  "ansichten": {
+    "R2_WERKBANK": {
+      "versatz": 50,
+      "bilder": [
+        {"wenn": ["flag:uv_eingesteckt", "flag:bleistift_genommen"], "bild": "R2_WERKBANK_OHNE_UVLAMPE_BLEISTIFT"},
+        {"wenn": "flag:uv_eingesteckt", "bild": "R2_WERKBANK_OHNE_UVLAMPE"},
+        {"wenn": "flag:bleistift_genommen", "bild": "R2_WERKBANK_OHNE_BLEISTIFT"},
+        {"bild": "R2_WERKBANK"}
+      ],
+      "hotspots": [
+        {
+          "id": "laborbuch",
+          "name": "Laborbuch",
+          "x": 24,
+          "y": 49,
+          "b": 50.5,
+          "h": 43,
+          "aktionen": [
+            {"wenn": "geloest:R2_P1", "dann": [{"dokument": "D_LABORBUCH"}], "sonst": [{"sage": ["R2_LOOK_LABORBUCH"]}]}
+          ],
+          "benutzen": {"I_BLEISTIFT": [{"weg": "I_BLEISTIFT"}, {"loese": "R2_P1"}]}
+        },
+        {
+          "id": "bleistift",
+          "name": "Stiftebecher",
+          "x": 18,
+          "y": 18.5,
+          "b": 13.5,
+          "h": 36,
+          "wenn": "!flag:bleistift_genommen",
+          "aktionen": [{"sage": ["R2_LOOK_BLEISTIFT"]}, {"nimm": "I_BLEISTIFT"}, {"setze": "bleistift_genommen"}]
+        },
+        {
+          "id": "uvlampe",
+          "name": "UV-Lampe",
+          "x": 1,
+          "y": 55,
+          "b": 23,
+          "h": 32.5,
+          "wenn": "!flag:uv_eingesteckt",
+          "aktionen": [
+            {"sage": ["R2_LOOK_UV"]},
+            {"nimm": "I_UVLAMPE"},
+            {"setze": "uv_eingesteckt"},
+            {"sage": ["R2_TAKE_UV"]}
+          ]
+        }
+      ],
+      "overlays": [
+        {
+          "typ": "text",
+          "x": 50.8,
+          "y": 57,
+          "b": 12,
+          "h": 22,
+          "stil": "schraffur",
+          "text": "UI_SCHRAFFUR_MINI",
+          "wenn": "geloest:R2_P1"
+        }
+      ]
+    },
+    "R2_RFA": {
+      "bilder": [{"wenn": "!geloest:R2_P2|item:I_RFA", "bild": "R2_RFA_OHNE_AUSDRUCK"}, {"bild": "R2_RFA"}],
+      "beim_oeffnen": [{"sage_einmal": "R2_LOOK_RFA"}],
+      "hotspots": [
+        {
+          "id": "display",
+          "name": "Display des RFA-Geräts",
+          "x": 36,
+          "y": 2,
+          "b": 27,
+          "h": 32,
+          "aktionen": [
+            {
+              "wenn": "geloest:R2_P2",
+              "dann": [{"dokument": "D_RFA_BEFUND"}],
+              "sonst": [
+                {
+                  "wenn": "geloest:R2_P1",
+                  "dann": [{"raetsel": "R2_P2"}],
+                  "sonst": [{"sage": ["R2_P2_NOID"]}, {"dokument": "D_RFA_LISTE"}]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "drucker",
+          "name": "Befund-Drucker",
+          "x": 59.5,
+          "y": 53,
+          "b": 28,
+          "h": 40,
+          "wenn": "geloest:R2_P2",
+          "aktionen": [{"dokument": "D_RFA_BEFUND"}]
+        }
+      ],
+      "overlays": [{"typ": "text", "x": 41.5, "y": 9.5, "b": 17.2, "h": 19.5, "stil": "lcd", "text": "UI_RFA_DISPLAY"}]
+    },
+    "R2_PIGMENTSCHRANK": {
+      "bild": "R2_PIGMENTSCHRANK",
+      "beim_oeffnen": [{"sage_einmal": "R2_LOOK_SCHRANK"}],
+      "hotspots": [
+        {
+          "id": "glaeser",
+          "name": "Pigmentgläser",
+          "x": 18,
+          "y": 10,
+          "b": 57,
+          "h": 84,
+          "aktionen": [{"dokument": "D_PIGMENTE"}]
+        },
+        {
+          "id": "zettel",
+          "name": "Elifs Zettel",
+          "x": 78.5,
+          "y": 29.5,
+          "b": 11.5,
+          "h": 17,
+          "aktionen": [{"sage": ["R2_REGEL"]}]
+        }
+      ],
+      "overlays": [
+        {"typ": "text", "x": 23.25, "y": 29.8, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_1"},
+        {"typ": "text", "x": 33.45, "y": 29.8, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_2"},
+        {"typ": "text", "x": 44.0, "y": 29.8, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_3"},
+        {"typ": "text", "x": 54.4, "y": 29.8, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_4"},
+        {"typ": "text", "x": 64.85, "y": 29.8, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_5"},
+        {"typ": "text", "x": 25.25, "y": 58.3, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_6"},
+        {"typ": "text", "x": 37.95, "y": 58.3, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_7"},
+        {"typ": "text", "x": 50.55, "y": 58.3, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_8"},
+        {"typ": "text", "x": 63.15, "y": 58.3, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_9"},
+        {"typ": "text", "x": 25.35, "y": 86.0, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_10"},
+        {"typ": "text", "x": 37.95, "y": 86.0, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_11"},
+        {"typ": "text", "x": 50.55, "y": 86.0, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_12"},
+        {"typ": "text", "x": 63.15, "y": 86.0, "b": 7.4, "h": 4.8, "stil": "etikett", "text": "UI_PIG_13"},
+        {
+          "typ": "text",
+          "x": 79.6,
+          "y": 31.4,
+          "b": 9.2,
+          "h": 13,
+          "stil": "zettel",
+          "text": "UI_REGEL_ZETTEL",
+          "drehung": -7
+        }
+      ]
+    },
+    "R2_PINNWAND": {
+      "versatz": 66,
+      "bilder": [{"wenn": "optional:R2_VISITE", "bild": "R2_PINNWAND_OHNE_VISITENKARTE"}, {"bild": "R2_PINNWAND"}],
+      "beim_oeffnen": [{"sage_einmal": "R2_LOOK_PINNWAND"}],
+      "hotspots": [
+        {
+          "id": "fotos",
+          "name": "Mikroskop-Aufnahmen",
+          "x": 14,
+          "y": 31,
+          "b": 72,
+          "h": 35,
+          "aktionen": [{"raetsel": "R2_P3"}]
+        },
+        {
+          "id": "karte",
+          "name": "Kriterienkarte",
+          "x": 34.5,
+          "y": 69,
+          "b": 27,
+          "h": 27.5,
+          "aktionen": [{"dokument": "D_KRITERIEN"}]
+        },
+        {
+          "id": "visitenkarte",
+          "name": "Visitenkarte",
+          "x": 70.5,
+          "y": 79,
+          "b": 14,
+          "h": 17.5,
+          "wenn": "!optional:R2_VISITE",
+          "aktionen": [{"optional": "R2_VISITE"}]
+        }
+      ],
+      "overlays": [
+        {"typ": "bild", "bild": "CRAQUELE_A", "x": 15.6, "y": 35.5, "b": 14.1, "h": 24},
+        {"typ": "bild", "bild": "CRAQUELE_B", "x": 33.9, "y": 35.5, "b": 14.1, "h": 24},
+        {"typ": "bild", "bild": "CRAQUELE_C", "x": 52.2, "y": 35.5, "b": 14.1, "h": 24},
+        {"typ": "bild", "bild": "CRAQUELE_D", "x": 70.3, "y": 35.5, "b": 14.1, "h": 24},
+        {"typ": "text", "x": 14.7, "y": 60, "b": 15.8, "h": 5, "stil": "bildunterschrift", "text": "UI_CRAQ_A"},
+        {"typ": "text", "x": 33.0, "y": 60, "b": 15.8, "h": 5, "stil": "bildunterschrift", "text": "UI_CRAQ_B"},
+        {"typ": "text", "x": 51.4, "y": 60, "b": 15.8, "h": 5, "stil": "bildunterschrift", "text": "UI_CRAQ_C"},
+        {"typ": "text", "x": 69.6, "y": 60, "b": 15.8, "h": 5, "stil": "bildunterschrift", "text": "UI_CRAQ_D"},
+        {"typ": "text", "x": 36, "y": 76, "b": 24, "h": 17, "stil": "hand-klein", "text": "UI_KRITERIEN_MINI"},
+        {
+          "typ": "text",
+          "x": 72,
+          "y": 86.5,
+          "b": 11,
+          "h": 8,
+          "stil": "karte-klein",
+          "text": "UI_VISITENKARTE_MINI",
+          "wenn": "!bild:R2_PINNWAND_OHNE_VISITENKARTE",
+          "drehung": -3
+        }
+      ]
+    }
+  }
+}

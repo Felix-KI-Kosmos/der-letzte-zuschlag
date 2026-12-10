@@ -1,0 +1,517 @@
+{
+  "revision": 3,
+  "datum": "2026-12-09",
+  "kriterien": [
+    "Gemeinsame runde 2D-Formensprache und konsistente Figurenidentitäten",
+    "Ausgearbeitete Materialien und kontrollierte mittlere bis hohe Detaildichte",
+    "Abgestufte Cel-Schattierung, warmes Bernsteinlicht und kühle Navy-Schatten",
+    "Kein Wechsel zwischen flachen Piktogrammen und fotorealistischen Renderings",
+    "Korrekte Bildausschnitte, Rätselobjekte, leere Overlayflächen und Zustandsvarianten",
+    "Echte Transparenz bei Figuren und Inventar"
+  ],
+  "bilder": [
+    {
+      "id": "P_HANNE",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "P_HANNE_TELEFON",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "P_BERND",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "P_WOLFF",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "P_JONAS",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "P_ELIF",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "P_SANDER",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "P_SANDER_ERSCHUETTERT",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "P_KONRAD",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "KEYART",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "FALLPFAD",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_PRO_01",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_PRO_02",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_PRO_03",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_PRO_04",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_ZW1",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_ZW2",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_ZW3",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_R2_ELIF",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_R4_STROMAUSFALL",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_R5_VERSAMMLUNG",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_GEST",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_EPI_01",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_EPI_02",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_EPI_03",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CS_EPI_04",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R1_MAIN",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R1_SCHREIBTISCH",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R1_BIBLIOTHEK",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R1_SEKRETAER",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R1_WAND",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R1_ELBKARTE",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R1_HEIZKOERPER_DUNKEL",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R1_HEIZKOERPER_LICHT",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "FOTO_2015",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "FOTO_2011",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "ART_MOEWEN",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R2_MAIN",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R2_WERKBANK",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R2_RFA",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R2_PIGMENTSCHRANK",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R2_PINNWAND",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CRAQUELE_A",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CRAQUELE_B",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CRAQUELE_C",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    },
+    {
+      "id": "CRAQUELE_D",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    },
+    {
+      "id": "ART_NACHTFAEHRE",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R3_MAIN",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R3_LEUCHTTISCH",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R3_HAENGEREGISTER",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R3_BUECHERREGAL",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R3_FAX",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R3_WAND",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R4_MAIN_DARK",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R4_MAIN_POWER",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R4_SICHERUNGSFELD",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R4_SERVER",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R4_ADMINPC",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R5_MAIN_NACHT",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R5_MAIN_TAG",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R5_BEWEISWAND",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "R5_PODIUM",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "TUER_CODESCHLOSS",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "TUER_SAAL",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_TASCHENLAMPE",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_BRIEFOEFFNER",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_PRISMA",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_NOTIZBUCH",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_G07",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_EMAIL",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_BLEISTIFT",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_UVLAMPE",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_RFA",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_VISITENKARTE",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_PROVENIENZ",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_CVR",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_DOSSIER",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_ZUTRITT",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "I_WLAN",
+      "entscheidung": "neu_generieren",
+      "begruendung": "Mit derselben Stilvorlage neu ausgearbeitet: mehr Materialdetails, abgestufte Schattierungen und räumliche Lichtwirkung.",
+      "status": "fertig"
+    },
+    {
+      "id": "TEX_PAPIER_ALT",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    },
+    {
+      "id": "TEX_PAPIER_NEU",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    },
+    {
+      "id": "TEX_NOTIZBUCH",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    },
+    {
+      "id": "TEX_FAX",
+      "entscheidung": "behalten",
+      "begruendung": "Bildinhalt innerhalb der Spielwelt: Gemälde, Mikroskopaufnahme oder Papiertextur. Die Beweisfunktion erfordert die vorhandene Darstellung.",
+      "status": "fertig"
+    }
+  ],
+  "ergebnis": {
+    "gesamt": 83,
+    "neu_generiert": 73,
+    "beibehalten": 10
+  }
+}

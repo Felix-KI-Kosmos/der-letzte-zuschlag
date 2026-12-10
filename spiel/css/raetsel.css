@@ -1,0 +1,140 @@
+/* Rätsel-Panels: eine Fläche; Aufgabe als Text, Eingabe, Unterlagen leise links, PRÜFEN als einzige Primäraktion rechts. */
+.raetsel-dialog { width: 860px; }
+.raetsel-dialog .dialog-inhalt { display: flex; gap: var(--a5); align-items: flex-start; }
+.raetsel-koerper { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: var(--a4); }
+.raetsel-koerper .aufgabe { margin: 0; }
+.raetsel-bild { width: 230px; height: 345px; object-fit: cover; border-radius: var(--r-innen); flex: none; }
+.raetsel-leiste { display: grid; grid-template-columns: 1fr auto; gap: var(--a3); align-items: end; margin-top: var(--a1); }
+.raetsel-leiste .unterlagen { display: flex; flex-wrap: wrap; gap: var(--a2); }
+.raetsel-leiste .knopf.zweit { padding: 7px 12px; font-size: var(--t-mini); margin-bottom: 3px; box-shadow: 0 3px 0 var(--nacht-900); }
+.raetsel-leiste .knopf.zweit svg.i { width: 18px; height: 18px; }
+.raetsel-leiste > .knopf { min-width: 160px; }
+/* Zahlenschloss so breit wie das Tür-Panel, damit Titel und Hanne-Knopf in eine Zeile passen */
+.raetsel-dialog.typ-code { width: 720px; }
+/* Hanne im Kopf eines Panels: leise, mit türkisem Telefon */
+.dialog-kopf .knopf { margin-bottom: 3px; }
+
+/* Zahlenschloss */
+.code-eingabe { display: flex; flex-direction: column; align-items: center; }
+.anzeige { font-family: var(--daten); font-size: var(--t-1); letter-spacing: .4em; text-align: center; background: var(--nacht-900); border-radius: var(--r-feld); padding: 10px 0 10px .4em; margin-bottom: var(--a3); box-shadow: inset 0 4px 0 rgba(0, 0, 0, .35); min-height: 64px; width: 100%; }
+.tasten { display: grid; grid-template-columns: repeat(3, 72px); gap: 10px 12px; justify-content: center; }
+.taste { width: 72px; height: 54px; border-radius: var(--r-feld); border: 0; background: var(--nacht-600); color: var(--text-hell); font: 900 var(--t-1) var(--schrift); box-shadow: 0 var(--kante) 0 var(--nacht-900); cursor: pointer; transition: transform var(--kurz), box-shadow var(--kurz); display: grid; place-items: center; padding: 0; }
+@media (hover: hover) { .taste:hover { background: var(--nacht-550); } }
+.taste:active { transform: translateY(var(--kante)); box-shadow: 0 0 0 var(--nacht-900); }
+.taste svg.i { width: 26px; height: 26px; }
+/* Leerer Platz links neben der 0; PRÜFEN bleibt die einzige Primäraktion (Enter prüft ebenfalls) */
+.taste-leer { width: 72px; height: 54px; }
+.taste.klein { width: 48px; height: 48px; font-size: var(--t-2); }
+/* Buchstabenschloss: Ziffern und Buchstaben nebeneinander, damit alles ohne Scrollen sichtbar ist */
+.raetsel-dialog.format-alnum { width: 900px; }
+.format-alnum .code-eingabe { display: grid; grid-template-columns: auto auto; gap: 0 20px; justify-content: center; }
+.format-alnum .anzeige { grid-column: 1 / -1; }
+.format-alnum .tasten { grid-template-columns: repeat(3, 52px); gap: 8px; align-content: start; }
+.format-alnum .taste, .format-alnum .taste-leer { width: 52px; height: 52px; font-size: var(--t-2); }
+.buchstaben { display: grid; grid-template-columns: repeat(7, 44px); gap: 8px 6px; align-content: start; }
+.buchstaben .taste { width: 44px; height: 52px; font-size: var(--t-text); border-radius: var(--r-mini); }
+
+/* Auswahlkarten (R1-P1): wählbar, die gewählte ist hell gefüllt und eingedrückt */
+.auswahl { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--a3); }
+.auswahlkarte { display: flex; flex-direction: column; gap: 6px; align-items: center; text-align: center; padding: 14px 12px; font-size: var(--t-mini); color: var(--text-gedimmt); border-radius: var(--r-innen); }
+.auswahlkarte b { color: var(--text-hell); font-size: var(--t-klein); }
+.auswahlkarte .profil { width: 80px; height: 64px; fill: var(--papier); }
+.auswahlkarte[aria-pressed="true"], .auswahlkarte[aria-pressed="true"] b { color: var(--nacht-900); }
+.auswahlkarte[aria-pressed="true"] .profil { fill: var(--nacht-800); }
+
+/* Wertefelder (R2-P2) */
+.werte-eingabe { display: grid; gap: var(--a3); }
+.wertfeld { display: grid; grid-template-columns: 1fr 160px; align-items: center; gap: var(--a3); font-size: var(--t-text); }
+.wertfeld input { font: 500 var(--t-1) var(--daten); letter-spacing: .2em; text-align: center; background: var(--nacht-900); border: 0; border-radius: var(--r-feld); padding: 10px; color: var(--text-hell); box-shadow: inset 0 4px 0 rgba(0, 0, 0, .35); }
+.wertfeld input::placeholder { color: var(--nacht-500); }
+
+/* Umschalt-Chips und Auswahllisten */
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+/* Chips sind Felder in Feldern: kleinster Radius der Staffel */
+.chip-wahl { border-radius: var(--r-mini); padding: 6px 13px; font-size: var(--t-mini); font-weight: 800; color: var(--text-gedimmt); margin-bottom: 3px; box-shadow: 0 3px 0 var(--nacht-900); }
+.chip-wahl.an { color: var(--nacht-900); }
+/* Auswahllisten: Baustein .auswahl-feld in basis.css */
+
+/* Craquelé (R2-P3): Bild, Notiz und Wahl frei auf der Fläche */
+.raetsel-dialog.typ-klassifizieren, .raetsel-dialog.typ-mehrfach, .raetsel-dialog.typ-kette, .raetsel-dialog.typ-raster, .raetsel-dialog.typ-zuordnung { width: 1040px; }
+.klassifizieren { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--a4); }
+.craquele-karte { margin: 0; display: flex; flex-direction: column; gap: var(--a2); }
+.craquele-karte img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: var(--r-feld); }
+.craquele-karte figcaption { display: flex; flex-direction: column; font-size: var(--t-mini); color: var(--text-gedimmt); line-height: 1.35; }
+.craquele-karte figcaption b { color: var(--text-hell); font-size: var(--t-klein); }
+
+/* Verträge (R3-P2): Tabellenzeilen zum Anwählen */
+.mehrfach { display: flex; flex-direction: column; gap: 4px; }
+.vertrag { display: grid; grid-template-columns: 28px 48px 1.1fr 1.7fr 1fr auto; gap: 8px; text-align: left; padding: 5px 10px; border-radius: var(--r-mini); font-size: var(--t-mini); margin-bottom: 2px; box-shadow: 0 2px 0 var(--nacht-900); }
+/* Fokus: dunkler Hof, damit sich der Ring auch neben einer gewählten (hellen) Zeile abhebt */
+html:not(.eingabe-zeiger) .vertrag:focus-visible { box-shadow: 0 2px 0 var(--nacht-900), 0 0 0 12px var(--nacht-950); }
+.vertrag.kopf { background: none; box-shadow: none; color: var(--text-gedimmt); cursor: default; font-size: var(--t-mini); margin: 0; }
+@media (hover: hover) { .vertrag.kopf:hover { background: none; } }
+.vertrag .spalte-5 { font-family: var(--daten); font-size: var(--t-mini); white-space: nowrap; }
+.zaehler { margin: 6px 0 0; color: var(--gelb); font-weight: 900; }
+
+/* Verbindungskette (R3-P3) */
+/* Pfeil und folgendes Glied bilden einen Schritt und brechen nur gemeinsam um: kein Pfeil am Zeilenende */
+.kette { display: flex; flex-wrap: wrap; align-items: flex-end; gap: var(--a3) var(--a2); }
+.kettenschritt { display: flex; align-items: flex-end; gap: var(--a2); }
+.kettenglied { display: flex; flex-direction: column; gap: 4px; }
+.kettenglied small { color: var(--text-gedimmt); font-size: var(--t-mini); font-weight: 800; padding-left: 4px; }
+.kettenglied.fest { background: var(--violett-tief); border-radius: var(--r-feld); padding: 10px 16px; box-shadow: 0 3px 0 var(--violett-kante); align-self: flex-end; }
+.kettenpfeil { font-size: var(--t-2); color: var(--gelb); padding-bottom: 6px; }
+
+/* Zuordnung und Raster (R4): Formularzeilen ohne Kästen */
+.zuordnung { display: grid; grid-template-columns: 1fr 1fr; gap: var(--a3) var(--a6); }
+.raster { display: flex; flex-direction: column; gap: 6px; }
+.zuordnung-zeile, .raster-zeile { display: grid; grid-template-columns: 200px 1fr; align-items: center; gap: var(--a3); font-size: var(--t-klein); }
+.zuordnung-zeile { grid-template-columns: 140px 1fr; }
+.zuordnung-zeile.frage { grid-column: 1 / -1; grid-template-columns: 1fr 300px; margin-top: var(--a2); }
+.zuordnung-zeile.frage b, .raster-zeile.frage b { font-size: var(--t-klein); color: var(--gelb); }
+.raster-fragen { display: grid; grid-template-columns: 1fr 1fr; gap: var(--a3) var(--a6); margin-top: var(--a2); }
+.raster-zeile.frage { grid-template-columns: 1fr; gap: 6px; }
+.raster-zeile .chip-wahl { padding: 5px 12px; font-size: var(--t-mini); }
+.raster-frage { color: var(--gelb); font-weight: 900; }
+
+/* Drehscheiben (R4-Tür) */
+.drehscheiben { display: flex; gap: 40px; justify-content: center; padding: 10px 0; }
+.scheibe-rahmen { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.scheibe-rahmen .taste { margin-bottom: var(--kante); }
+/* Messing-Drehscheibe: Farben der Spielwelt (Objekt), keine UI-Tokens */
+.scheibe { width: 140px; height: 140px; border-radius: 50%; position: relative; display: grid; place-items: center; background: #23272F; border: 6px solid #B88A3A; box-shadow: 0 var(--kante-gross) 0 #6E4F1C; cursor: ns-resize; touch-action: none; }
+.scheibe .rad { position: absolute; inset: 6px; border-radius: 50%; background: repeating-conic-gradient(from var(--winkel, 0deg), rgba(255, 255, 255, .25) 0 2deg, transparent 2deg 15deg); transition: background 120ms; }
+.scheibenwert { position: relative; font: 500 var(--t-titel) var(--daten); color: var(--gelb); }
+.scheibe-name { color: var(--text-gedimmt); font-size: var(--t-klein); }
+
+/* Beweiswand (R5-P1): Wandfoto mit 0,8 abgedunkelt (auch auf rot getönten Feldern ≥ 4,5:1, Pixelmessung), Felder ohne eigene Kästen */
+.raetsel-dialog.typ-beweiswand { width: 1100px; }
+/* Große Schrift: breite Rätsel nutzen die ganze Bühnenbreite, damit Zeilen nicht umbrechen und PRÜFEN ohne Scrollen bleibt */
+.text-gross .raetsel-dialog.typ-auswahl { width: 1040px; }
+.text-gross .raetsel-dialog:is(.typ-klassifizieren, .typ-mehrfach, .typ-kette, .typ-raster, .typ-zuordnung, .typ-beweiswand), .text-gross .konfrontation-dialog { width: 1220px; }
+.beweiswand { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--a4) var(--a6); padding: 18px 22px; border-radius: var(--r-innen); background-size: cover; background-position: center; box-shadow: inset 0 0 0 999px rgba(7, 13, 26, .8); }
+.wandfeld { margin: 0; border: 0; border-radius: var(--r-feld); padding: 6px 8px 4px; }
+.wandfeld legend { font-weight: 900; font-size: var(--t-text); color: var(--gelb); padding: 0 0 6px; float: left; width: 100%; }
+.wandfeld .chips { clear: both; }
+.wandfeld.falsch { background: rgba(229, 83, 61, .28); }
+.wandfeld.falsch legend { color: var(--rot-text); }
+
+/* Konfrontation (R5-P2): Sander spricht als Figur, Beweise als Wortbank darunter */
+.konfrontation-dialog { width: 1120px; }
+.konfrontation { display: flex; flex-direction: column; gap: var(--a4); }
+.konf-stand { display: flex; align-items: center; gap: var(--a3); font-size: var(--t-klein); color: var(--text-gedimmt); }
+.konf-stand ol { display: flex; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.konf-stand li { width: 44px; height: 12px; border-radius: var(--r-pille); background: var(--nacht-900); }
+.konf-stand li.fertig { background: var(--gruen); }
+.konf-stand li.jetzt { background: var(--gelb); }
+.konf-buehne { display: grid; grid-template-columns: 1.05fr 1fr; gap: var(--a6); align-items: start; }
+.konfrontation .links { display: flex; gap: var(--a5); align-items: flex-start; }
+.konfrontation .sander { width: 180px; height: 180px; object-fit: contain; flex: none; background: var(--violett-tief); border-radius: 50%; box-shadow: 0 var(--kante-gross) 0 var(--nacht-950); }
+.behauptung { margin: var(--a4) 0 0; font-size: var(--t-text); padding: 18px 20px; --spitze-oben: 36px; }
+.behauptung p { margin: 0; }
+.behauptung .wort { border-bottom-color: rgba(110, 79, 219, .5); }
+.beweisstapel { display: flex; flex-direction: column; gap: var(--a3); }
+.beweisstapel h3 { font-size: var(--t-2); font-weight: 900; }
+.beweisstapel .aufgabe { margin: var(--a4) 0 0; font-size: var(--t-2); font-weight: 900; }
+.beweisstapel .karten { display: flex; flex-wrap: wrap; gap: 8px; max-height: 330px; overflow: auto; padding: 12px; margin: -10px; } /* Platz für den Fokusring im Scrollbereich */
+.beweiskarte { display: flex; align-items: center; gap: 8px; padding: 5px 14px 5px 6px; border-radius: var(--r-feld); font-size: var(--t-mini); font-weight: 800; box-shadow: 0 3px 0 var(--nacht-900); }
+.beweiskarte img { width: 36px; height: 36px; object-fit: contain; }
+.beweisstapel > .knopf { margin-top: var(--a2); }
+.konfrontation-dialog.spricht .beweisstapel, .konfrontation-dialog.spricht .wort { pointer-events: none; opacity: .6; }

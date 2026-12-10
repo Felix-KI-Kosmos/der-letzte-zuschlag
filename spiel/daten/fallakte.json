@@ -1,0 +1,120 @@
+{
+  "personen": [
+    { "id": "konrad", "name": "Konrad Albers", "rolle": "Opfer, 67 · Gründer des Auktionshauses", "bild": "P_KONRAD", "fakten": [
+      { "text": "Um 22:41 von Bernd in seinem Büro gefunden." },
+      { "wenn": "geloest:R1_P1", "text": "Erschlagen mit seinem eigenen Kristallprisma. Der Leitersturz war inszeniert.", "art": "rot" },
+      { "wenn": "geloest:R1_P2", "text": "Tod um 22:12 (Smartwatch). Davor sieben Minuten steigender Puls." },
+      { "wenn": "geloest:R1_P3", "text": "Wollte eine Fälschung bei Los 47 an das LKA melden." },
+      { "wenn": "geloest:R1_P6", "text": "Sein Handy fehlt." },
+      { "wenn": "flag:elif_nachricht", "text": "21:47 Mailbox an Elif: Er traut auch Viktor nicht." }
+    ] },
+    { "id": "bernd", "name": "Bernd Kowalski", "rolle": "Nachtwächter, 61", "bild": "P_BERND", "fakten": [
+      { "text": "Hörte gegen Viertel nach neun den Streit zwischen Konrad und Jonas." },
+      { "text": "Alarm Notausgang Ost um 22:19: „Fehlalarm, die Tür spinnt bei Sturm.“" },
+      { "wenn": "optional:R4_WACHBUCH", "text": "Wachbuch bestätigt zwei frühere Fehlalarme.", "art": "gruen" },
+      { "wenn": "geloest:R4_P4", "text": "Alibi: 22:12 Kontrollpunkt UG Tresorvorraum.", "art": "gruen" }
+    ] },
+    { "id": "wolff", "name": "Viktor Wolff", "rolle": "Partner und Geschäftsführer, 54", "bild": "P_WOLFF", "fakten": [
+      { "wenn": "flag:zw1_gesehen", "text": "Sagt: gegen Viertel vor neun gegangen." },
+      { "wenn": "flag:zw1_gesehen", "text": "Will die Auktion unbedingt durchführen. Weicht bei den Finanzen aus." },
+      { "wenn": "optional:R3_BANK", "text": "Kredit über 2,1 Mio. € am 31.12. fällig. Telefonierte um 20:45 mit der Bank.", "art": "rot" },
+      { "wenn": "geloest:R4_P4", "text": "Widerspruch: Garage AUS erst 21:05.", "art": "rot" },
+      { "wenn": "geloest:R4_P4", "text": "Alibi: um 22:12 außer Haus.", "art": "gruen" }
+    ] },
+    { "id": "jonas", "name": "Jonas Albers", "rolle": "Sohn, 31 · Online-Auktionen", "bild": "P_JONAS", "fakten": [
+      { "text": "Stritt am Abend laut mit seinem Vater („Du ruinierst alles!“)." },
+      { "text": "Laut Bernd um 22:35 noch einmal kurz im Haus." },
+      { "wenn": "flag:zw3_gesehen", "text": "Gibt zu: um 22:35 den Laptop geholt, drei Minuten im Haus." },
+      { "wenn": "flag:zw3_gesehen", "text": "Hörte gegen acht: Konrad bestellte Sander für morgen um neun, mit Anwalt." },
+      { "wenn": "optional:R3_INVEST", "text": "Wollte an NordInvest verkaufen. Der Vater schrieb „NIEMALS“.", "art": "rot" },
+      { "wenn": "geloest:R4_P4", "text": "Alibi: 21:40 bis 22:35 außer Haus.", "art": "gruen" }
+    ] },
+    { "id": "elif", "name": "Elif Demir", "rolle": "Restauratorin, 38", "bild": "P_ELIF", "fakten": [
+      { "text": "Die ganze Nacht nicht erreichbar." },
+      { "wenn": "flag:elif_nachricht", "text": "Hat die Fälschung entdeckt (Titanweiß). Konrad schickte sie um halb acht nach Hause.", "art": "gruen" },
+      { "wenn": "geloest:R4_P4", "text": "Alibi: 19:30 Drehkreuz AUS.", "art": "gruen" }
+    ] },
+    { "id": "sander", "name": "Dr. Miriam Sander", "rolle": "Gutachterin, 46 · Kerber-Expertin", "bild": "P_SANDER", "fakten": [
+      { "text": "Hat die „Nachtfähre“ als echt begutachtet." },
+      { "wenn": "optional:R1_FOTO", "text": "War 2011 Praktikantin bei Konrad: „Für Konrad, der mir das Sehen beigebracht hat.“" },
+      { "wenn": "geloest:R2_P1", "text": "Lehnte am 18.11. Elifs Laboruntersuchung ab: „Die Fotos genügen.“", "art": "rot" },
+      { "wenn": "flag:zw2_gesehen", "text": "Sagt: um 20:55 ausgetragen, ab 21:15 im Hotel." },
+      { "wenn": "geloest:R3_P3", "text": "Lebensgefährtin von Henrik Lund, Direktor von Lund Kunst ApS.", "art": "rot" },
+      { "wenn": "geloest:R4_P2", "text": "Gästekarte G-07: nie durchs Drehkreuz gegangen.", "art": "rot" },
+      { "wenn": "geloest:R4_P3", "text": "Ihr Handy war bis 22:21 im Haus.", "art": "rot" }
+    ] },
+    { "id": "henrik", "name": "Henrik Lund", "rolle": "Maler und Konservator, Kopenhagen", "wenn": "optional:R2_VISITE|geloest:R3_P3", "fakten": [
+      { "wenn": "optional:R2_VISITE", "text": "Lieferte 2022 „Bildnis M.“ persönlich an." },
+      { "wenn": "geloest:R3_P3", "text": "Direktor von Lund Kunst ApS (früher Nordisk Kunstforvaltning). Alle drei Fälschungen liefen über sein Konto.", "art": "rot" }
+    ] }
+  ],
+  "aussagen": [
+    { "id": "bernd", "titel": "Bernd Kowalski · Foyer, 23:35", "wenn": "flag:prolog_gesehen", "zeilen": ["PRO_06", "PRO_07", "PRO_08", "PRO_09", "PRO_10", "PRO_11", "PRO_12"] },
+    { "id": "wolff", "titel": "Viktor Wolff · Präsidium, 00:30", "wenn": "flag:zw1_gesehen", "zeilen": ["ZW1_01", "ZW1_02", "ZW1_03", "ZW1_04", "ZW1_05", "ZW1_06", "ZW1_07"] },
+    { "id": "elif", "titel": "Elif Demir · Sprachnachricht, 02:10", "wenn": "flag:elif_nachricht", "zeilen": ["R2_ELIF_01", "R2_ELIF_02", "R2_ELIF_03"] },
+    { "id": "mailbox", "titel": "Konrad Albers · Mailbox, 21:47", "wenn": "flag:elif_nachricht", "zeilen": ["R2_KONRAD_MAILBOX"] },
+    { "id": "sander", "titel": "Dr. Miriam Sander · Telefon, 02:20", "wenn": "flag:zw2_gesehen", "zeilen": ["ZW2_01", "ZW2_02", "ZW2_03", "ZW2_04", "ZW2_05", "ZW2_06", "ZW2_07"] },
+    { "id": "jonas", "titel": "Jonas Albers · Präsidium, 03:45", "wenn": "flag:zw3_gesehen", "zeilen": ["ZW3_01", "ZW3_02", "ZW3_03", "ZW3_04", "ZW3_05", "ZW3_06", "ZW3_07", "ZW3_08", "ZW3_09"] },
+    { "id": "bernd_telefon", "titel": "Bernd Kowalski · Telefon, 04:00", "wenn": "flag:r4_eingetreten", "zeilen": ["R4_BERND_PHONE"] }
+  ],
+  "spuren": [
+    { "dokument": "D_KURZBEFUND", "wenn": "flag:gelesen:D_KURZBEFUND" },
+    { "dokument": "D_SMARTWATCH", "wenn": "flag:gelesen:D_SMARTWATCH" },
+    { "dokument": "D_KATALOG", "wenn": "flag:gelesen:D_KATALOG" },
+    { "dokument": "D_EMAIL", "wenn": "geloest:R1_P3" },
+    { "dokument": "D_SYSTEMMELDUNGEN", "wenn": "geloest:R1_P3" },
+    { "dokument": "D_NOTIZBUCH", "wenn": "geloest:R1_P5" },
+    { "dokument": "D_FOTO_2011", "wenn": "optional:R1_FOTO" },
+    { "dokument": "D_LABORBUCH", "wenn": "geloest:R2_P1" },
+    { "dokument": "D_RFA_LISTE", "wenn": "flag:gelesen:D_RFA_LISTE" },
+    { "dokument": "D_PIGMENTE", "wenn": "flag:gelesen:D_PIGMENTE" },
+    { "dokument": "D_KRITERIEN", "wenn": "flag:gelesen:D_KRITERIEN" },
+    { "dokument": "D_RFA_BEFUND", "wenn": "geloest:R2_P2" },
+    { "dokument": "D_VISITENKARTE", "wenn": "optional:R2_VISITE" },
+    { "dokument": "D_PROVENIENZ", "wenn": "flag:gelesen:D_PROVENIENZ" },
+    { "dokument": "D_BRIEF_1937", "wenn": "flag:gelesen:D_BRIEF_1937" },
+    { "dokument": "D_GUTACHTEN", "wenn": "flag:gelesen:D_GUTACHTEN" },
+    { "dokument": "D_SPICKZETTEL", "wenn": "flag:gelesen:D_SPICKZETTEL" },
+    { "dokument": "D_VERTRAEGE", "wenn": "geloest:R3_P2" },
+    { "dokument": "D_CVR", "wenn": "item:I_CVR" },
+    { "dokument": "D_WERKVERZEICHNIS", "wenn": "flag:gesehen_widmung" },
+    { "dokument": "D_GAESTE2022", "wenn": "flag:gesehen_gaeste" },
+    { "dokument": "D_BANKBRIEF", "wenn": "optional:R3_BANK" },
+    { "dokument": "D_INVEST", "wenn": "optional:R3_INVEST" },
+    { "dokument": "D_EINBRUCH", "wenn": "optional:R3_EINBRUCH" },
+    { "dokument": "D_DOSSIER", "wenn": "geloest:R3_P3" },
+    { "dokument": "D_KARTENLESER", "wenn": "geloest:R4_P2" },
+    { "dokument": "D_ZUTRITT", "wenn": "flag:protokolle_gesehen" },
+    { "dokument": "D_ALARME", "wenn": "flag:protokolle_gesehen" },
+    { "dokument": "D_WAECHTER", "wenn": "flag:protokolle_gesehen" },
+    { "dokument": "D_WLAN", "wenn": "flag:protokolle_gesehen" },
+    { "dokument": "D_WACHBUCH", "wenn": "optional:R4_WACHBUCH" }
+  ],
+  "spuren_knoepfe": [
+    { "text": "UI_KETTE_OEFFNEN", "wenn": ["raum:R3", "geloest:R3_P2", "!geloest:R3_P3"], "aktionen": [{ "raetsel": "R3_P3" }] },
+    { "text": "UI_ZEITLEISTE_AUSWERTEN", "wenn": ["raum:R4", "geloest:R4_P1", "!geloest:R4_P4"], "aktionen": [{ "raetsel": "R4_P4" }] }
+  ],
+  "zeitleiste_fragen": [
+    { "raetsel": "R1_P2", "frage": "UI_FRAGE_TATZEIT", "wenn": "raum:R1" }
+  ],
+  "zeitleiste": [
+    { "zeit": "17:52", "text": "Dr. Sander bekommt Gästekarte G-07 und betritt das Haus.", "wenn": "geloest:R4_P2" },
+    { "zeit": "19:30", "text": "Elif Demir verlässt das Haus.", "wenn": "flag:elif_nachricht" },
+    { "zeit": "20:45", "text": "Wolff: „gegen Viertel vor neun gegangen“ (Aussage).", "wenn": "flag:zw1_gesehen", "art": "aussage" },
+    { "zeit": "20:55", "text": "Sander: „auf der Gästeliste ausgetragen“ (Aussage).", "wenn": "flag:zw2_gesehen", "art": "aussage" },
+    { "zeit": "21:05", "text": "Wolff fährt aus der Tiefgarage.", "wenn": "geloest:R4_P4" },
+    { "zeit": "21:15", "text": "Bernd hört den Streit zwischen Konrad und Jonas.", "wenn": "flag:prolog_gesehen" },
+    { "zeit": "21:15", "text": "Sander: „ab Viertel nach neun im Hotel“ (Aussage).", "wenn": "flag:zw2_gesehen", "art": "aussage" },
+    { "zeit": "21:22", "text": "Codeschloss Werkstatt: drei Fehlversuche.", "wenn": "geloest:R1_P3" },
+    { "zeit": "21:40", "text": "Jonas verlässt das Haus.", "wenn": "geloest:R4_P4" },
+    { "zeit": "21:44", "text": "Konrad aktiviert den Tresormodus (Ende Sa 09:00).", "wenn": "flag:protokolle_gesehen" },
+    { "zeit": "21:47", "text": "Konrad spricht Elif auf die Mailbox.", "wenn": "flag:elif_nachricht" },
+    { "zeit": "21:48", "text": "Konrad notiert die neuen Codes.", "wenn": "geloest:R1_P5" },
+    { "zeit": "22:04", "text": "E-Mail-Entwurf ans LKA zuletzt gespeichert.", "wenn": "geloest:R1_P3" },
+    { "zeit": "22:12", "text": "Konrad Albers stirbt.", "wenn": "geloest:R1_P2", "art": "rot" },
+    { "zeit": "22:19", "text": "Alarm am Notausgang Ost.", "wenn": "flag:prolog_gesehen" },
+    { "zeit": "22:21", "text": "Sanders und Konrads Handy verlassen gleichzeitig das WLAN.", "wenn": "geloest:R4_P3", "art": "rot" },
+    { "zeit": "22:35", "text": "Jonas kommt zurück und holt seinen Laptop.", "wenn": "flag:prolog_gesehen" },
+    { "zeit": "22:41", "text": "Bernd findet Konrad.", "wenn": "flag:prolog_gesehen" }
+  ]
+}

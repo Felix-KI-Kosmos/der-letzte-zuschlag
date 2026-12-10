@@ -1,0 +1,371 @@
+{
+  "id": "R1",
+  "name": "Konrads Büro",
+  "etage": "2. OG",
+  "icon": "raum-buero",
+  "uhrzeit": "23:40",
+  "bilder": [{"wenn": "item:I_PRISMA", "bild": "R1_MAIN_OHNE_PRISMA"}, {"bild": "R1_MAIN"}],
+  "ziel": "R1_GOAL",
+  "einstieg": [{"sage": ["R1_INTRO_01", "R1_GOAL"]}],
+  "pflichtspuren": [
+    {"wenn": "geloest:R1_P1", "name": "UI_SPUR_TATWAFFE"},
+    {"wenn": "geloest:R1_P2", "name": "UI_SPUR_TATZEIT"},
+    {"wenn": "geloest:R1_P6", "name": "UI_SPUR_HANDY"},
+    {"wenn": "geloest:R1_P3", "name": "UI_SPUR_EMAIL"},
+    {"wenn": "geloest:R1_P4", "name": "UI_SPUR_G07"},
+    {"wenn": "geloest:R1_P5", "name": "UI_SPUR_NOTIZBUCH"}
+  ],
+  "raetsel": ["R1_P1", "R1_P2", "R1_P6", "R1_P3", "R1_P4", "R1_P5"],
+  "tuer": "R1_T",
+  "tuer_name": "UI_TUER_WERKSTATT",
+  "tuer_vorher": [{"wenn": "!item:I_NOTIZBUCH", "dann": [{"sage": ["R1_DOOR_NOBOOK"]}, {"hanne_einmal": "H_R1T_0"}]}],
+  "abschluss": {"sage": ["R1_OUTRO"], "zusammenfassung": "UI_SUMME_R1", "sequenz": "ZW1"},
+  "hotspots": [
+    {"id": "wand", "name": "Bilderwand", "x": 0, "y": 2, "b": 22.5, "h": 47, "aktionen": [{"nah": "R1_WAND"}]},
+    {
+      "id": "bibliothek",
+      "name": "Bücherregal",
+      "x": 23,
+      "y": 0,
+      "b": 24,
+      "h": 46,
+      "aktionen": [{"nah": "R1_BIBLIOTHEK"}]
+    },
+    {
+      "id": "fenster",
+      "name": "Fenster und Heizkörper",
+      "x": 50,
+      "y": 0,
+      "b": 31,
+      "h": 48,
+      "teile": [[64, 48, 11, 9.5]],
+      "aktionen": [{"nah": "R1_FENSTER"}]
+    },
+    {
+      "id": "schreibtisch",
+      "name": "Schreibtisch",
+      "x": 25,
+      "y": 48,
+      "b": 39,
+      "h": 46,
+      "teile": [[64, 57.5, 11, 36.5]],
+      "aktionen": [{"sage_einmal": "R1_LOOK_SCHREIBTISCH"}, {"nah": "R1_SCHREIBTISCH"}]
+    },
+    {"id": "sekretaer", "name": "Sekretär", "x": 75.5, "y": 40, "b": 16, "h": 37, "aktionen": [{"nah": "R1_SEKRETAER"}]},
+    {"id": "tuer", "name": "Tür zum Flur", "x": 92, "y": 0, "b": 8, "h": 100, "aktionen": [{"tuer": true}]}
+  ],
+  "ansichten": {
+    "R1_SCHREIBTISCH": {
+      "bilder": [
+        {"wenn": ["flag:brieffoeffner_genommen", "item:I_PRISMA"], "bild": "R1_SCHREIBTISCH_OHNE_BRIEFOEFFNER_PRISMA"},
+        {"wenn": "flag:brieffoeffner_genommen", "bild": "R1_SCHREIBTISCH_OHNE_BRIEFOEFFNER"},
+        {"wenn": "item:I_PRISMA", "bild": "R1_SCHREIBTISCH_OHNE_PRISMA"},
+        {"bild": "R1_SCHREIBTISCH"}
+      ],
+      "hotspots": [
+        {
+          "id": "kurzbefund",
+          "name": "Kurzbefund",
+          "x": 37,
+          "y": 37,
+          "b": 23,
+          "h": 32,
+          "aktionen": [{"dokument": "D_KURZBEFUND"}]
+        },
+        {
+          "id": "smartwatch",
+          "name": "Smartwatch im Beutel",
+          "x": 13,
+          "y": 37,
+          "b": 24,
+          "h": 34,
+          "aktionen": [{"dokument": "D_SMARTWATCH"}]
+        },
+        {
+          "id": "prisma",
+          "name": "Kristallprisma",
+          "x": 31,
+          "y": 13,
+          "b": 15,
+          "h": 25.5,
+          "wenn": "!item:I_PRISMA",
+          "aktionen": [{"sage": ["R1_LOOK_PRISMA"]}]
+        },
+        {
+          "id": "monitor",
+          "name": "Computer",
+          "x": 45.5,
+          "y": 0,
+          "b": 38.5,
+          "h": 33,
+          "aktionen": [
+            {
+              "wenn": "geloest:R1_P3",
+              "dann": [{"dokument": "D_EMAIL"}],
+              "sonst": [{"sage_einmal": "R1_LOOK_PC"}, {"raetsel": "R1_P3"}]
+            }
+          ]
+        },
+        {
+          "id": "brieffoeffner",
+          "name": "Brieföffner",
+          "x": 59,
+          "y": 40.5,
+          "b": 17,
+          "h": 19,
+          "wenn": "!flag:brieffoeffner_genommen",
+          "aktionen": [
+            {"sage": ["R1_LOOK_BRIEFOEFFNER"]},
+            {"nimm": "I_BRIEFOEFFNER"},
+            {"setze": "brieffoeffner_genommen"}
+          ]
+        },
+        {
+          "id": "kabel",
+          "name": "Ladekabel",
+          "x": 76,
+          "y": 27,
+          "b": 19,
+          "h": 31,
+          "aktionen": [{"sage": ["R1_LOOK_KABEL"]}, {"loese": "R1_P6"}]
+        },
+        {
+          "id": "schublade",
+          "name": "Schublade",
+          "x": 9,
+          "y": 75,
+          "b": 32,
+          "h": 23,
+          "aktionen": [
+            {
+              "wenn": "optional:R1_FOTO",
+              "dann": [{"sage": ["R1_LOOK_SCHREIBTISCH"]}],
+              "sonst": [{"optional": "R1_FOTO"}]
+            }
+          ]
+        }
+      ],
+      "overlays": [
+        {
+          "typ": "text",
+          "x": 49,
+          "y": 9.2,
+          "b": 31.5,
+          "h": 10,
+          "stil": "bildschirm",
+          "text": "UI_SPERRBILDSCHIRM",
+          "wenn": "!geloest:R1_P3"
+        },
+        {
+          "typ": "text",
+          "x": 49,
+          "y": 9.2,
+          "b": 31.5,
+          "h": 10,
+          "stil": "bildschirm",
+          "text": "UI_BILDSCHIRM_ENTWURF",
+          "wenn": "geloest:R1_P3"
+        },
+        {
+          "typ": "text",
+          "x": 42.2,
+          "y": 41.3,
+          "b": 12,
+          "h": 8.5,
+          "stil": "masch",
+          "text": "UI_KURZBEFUND_MINI",
+          "drehung": -9
+        }
+      ]
+    },
+    "R1_BIBLIOTHEK": {
+      "versatz": 66,
+      "bild": "R1_BIBLIOTHEK",
+      "hotspots": [
+        {
+          "id": "leiter",
+          "name": "Rollleiter",
+          "x": 57,
+          "y": 9.5,
+          "b": 23,
+          "h": 71.5,
+          "aktionen": [{"sage": ["R1_LOOK_LEITER"]}]
+        },
+        {
+          "id": "buch",
+          "name": "Buch auf dem Boden",
+          "x": 32.5,
+          "y": 81,
+          "b": 28.5,
+          "h": 19,
+          "aktionen": [{"sage": ["R1_LOOK_BUCH"]}]
+        },
+        {
+          "id": "marker",
+          "name": "Beweismarker",
+          "x": 62,
+          "y": 81,
+          "b": 14,
+          "h": 19,
+          "teile": [[20, 81, 12.5, 19]],
+          "aktionen": [{"sage": ["R1_LOOK_MARKER"]}]
+        }
+      ],
+      "overlays": [
+        {"typ": "text", "x": 22.5, "y": 94.5, "b": 4, "h": 5, "stil": "marker", "text": "UI_MARKER_1"},
+        {"typ": "text", "x": 27.3, "y": 83.8, "b": 4, "h": 5, "stil": "marker", "text": "UI_MARKER_2"},
+        {"typ": "text", "x": 63.3, "y": 84.5, "b": 4, "h": 5, "stil": "marker", "text": "UI_MARKER_3"},
+        {"typ": "text", "x": 69.2, "y": 94.5, "b": 4, "h": 5, "stil": "marker", "text": "UI_MARKER_4"}
+      ]
+    },
+    "R1_WAND": {
+      "bild": "R1_WAND",
+      "hotspots": [
+        {
+          "id": "karte",
+          "name": "Antike Elbkarte",
+          "x": 6.5,
+          "y": 9,
+          "b": 38.5,
+          "h": 53,
+          "aktionen": [{"sage_einmal": "R1_LOOK_KARTE"}, {"nah": "R1_ELBKARTE"}]
+        },
+        {
+          "id": "katalog",
+          "name": "Katalogseite",
+          "x": 47.5,
+          "y": 13,
+          "b": 21.5,
+          "h": 46,
+          "aktionen": [{"dokument": "D_KATALOG"}]
+        },
+        {
+          "id": "foto",
+          "name": "Pressefoto 2015",
+          "x": 72.5,
+          "y": 14.5,
+          "b": 21.5,
+          "h": 43.5,
+          "aktionen": [{"dokument": "D_FOTO_2015"}]
+        }
+      ],
+      "overlays": [
+        {"typ": "bild", "bild": "R1_ELBKARTE", "x": 11.6, "y": 19.3, "b": 28.2, "h": 33.1},
+        {"typ": "text", "x": 51, "y": 19.5, "b": 14.6, "h": 33.5, "stil": "katalog", "text": "UI_KATALOG_MINI"},
+        {"typ": "bild", "bild": "FOTO_2015", "x": 75.5, "y": 19.3, "b": 16, "h": 34.7}
+      ]
+    },
+    "R1_ELBKARTE": {
+      "bild": "R1_ELBKARTE",
+      "hotspots": [
+        {"id": "karte", "name": "Elbkarte", "x": 3, "y": 3, "b": 94, "h": 94, "aktionen": [{"sage": ["R1_LOOK_KARTE"]}]}
+      ],
+      "overlays": [
+        {"typ": "symbol", "icon": "sym-windmuehle", "x": 90, "y": 66, "groesse": 7, "label": "UI_ORT_LAUENBURG"},
+        {
+          "typ": "symbol",
+          "icon": "sym-kirchturm",
+          "x": 74,
+          "y": 57,
+          "groesse": 7,
+          "label": "UI_ORT_HAMBURG",
+          "betont": true
+        },
+        {"typ": "symbol", "icon": "sym-leuchtturm", "x": 50, "y": 64, "groesse": 7, "label": "UI_ORT_BLANKENESE"},
+        {"typ": "symbol", "icon": "sym-faehre", "x": 34, "y": 38, "groesse": 7, "label": "UI_ORT_GLUECKSTADT"},
+        {"typ": "symbol", "icon": "sym-bake", "x": 12, "y": 44, "groesse": 7, "label": "UI_ORT_CUXHAVEN"},
+        {"typ": "text", "x": 15.5, "y": 11.2, "b": 8, "h": 5.5, "stil": "karte", "text": "UI_ORT_NORDSEE"}
+      ]
+    },
+    "R1_SEKRETAER": {
+      "bild": "R1_SEKRETAER",
+      "beim_oeffnen": [{"sage_einmal": "R1_LOOK_SEKRETAER"}],
+      "hotspots": [
+        {
+          "id": "plakette",
+          "name": "Messingplakette",
+          "x": 40.5,
+          "y": 70.5,
+          "b": 19,
+          "h": 9,
+          "aktionen": [{"sage": ["R1_LOOK_SEKRETAER"]}]
+        }
+      ],
+      "overlays": [
+        {
+          "typ": "rosette",
+          "raetsel": "R1_P5",
+          "felder": [[30.7, 49.3], [43.7, 49.3], [56.2, 49.3], [68.8, 49.3]],
+          "groesse": 11,
+          "pruefen": [50, 83.5]
+        },
+        {"typ": "text", "x": 43.5, "y": 71.5, "b": 13, "h": 6.5, "stil": "plakette", "text": "UI_PLAKETTE"},
+        {
+          "typ": "bild",
+          "bild": "I_NOTIZBUCH",
+          "x": 42,
+          "y": 80,
+          "b": 16,
+          "h": 20,
+          "wenn": ["geloest:R1_P5", "!item:I_NOTIZBUCH"],
+          "stil": "fund"
+        }
+      ]
+    },
+    "R1_FENSTER": {
+      "versatz": 66,
+      "bilder": [
+        {"wenn": ["flag:r1_licht", "!geloest:R1_P4"], "bild": "R1_HEIZKOERPER_LICHT"},
+        {"bild": "R1_HEIZKOERPER_DUNKEL"}
+      ],
+      "hotspots": [
+        {
+          "id": "regen",
+          "name": "Fenster",
+          "x": 13,
+          "y": 9.5,
+          "b": 73,
+          "h": 13,
+          "aktionen": [{"sage": ["R1_LOOK_FENSTER"]}]
+        },
+        {
+          "id": "spalt",
+          "name": "Spalt unter der Verkleidung",
+          "x": 17,
+          "y": 77,
+          "b": 66,
+          "h": 15,
+          "aktionen": [
+            {
+              "wenn": "geloest:R1_P4",
+              "dann": [{"sage": ["R1_LOOK_HEIZUNG_DUNKEL"]}],
+              "sonst": [
+                {
+                  "wenn": "flag:r1_licht",
+                  "dann": [{"sage": ["R1_LOOK_HEIZUNG_LICHT", "R1_P4_NEEDTOOL"]}],
+                  "sonst": [{"sage": ["R1_LOOK_HEIZUNG_DUNKEL", "R1_P4_NEEDLIGHT"]}]
+                }
+              ]
+            }
+          ],
+          "benutzen": {
+            "I_TASCHENLAMPE": [
+              {
+                "wenn": "geloest:R1_P4",
+                "dann": [{"sage": ["R1_LOOK_HEIZUNG_DUNKEL"]}],
+                "sonst": [{"setze": "r1_licht"}, {"sage": ["R1_LOOK_HEIZUNG_LICHT"]}]
+              }
+            ],
+            "I_BRIEFOEFFNER": [
+              {
+                "wenn": "flag:r1_licht",
+                "dann": [{"weg": "I_BRIEFOEFFNER"}, {"nimm": "I_G07"}, {"loese": "R1_P4"}],
+                "sonst": [{"sage": ["R1_P4_NEEDLIGHT"]}]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

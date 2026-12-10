@@ -1,0 +1,274 @@
+{
+  "id": "R3",
+  "name": "Archiv",
+  "etage": "1. OG",
+  "icon": "raum-archiv",
+  "uhrzeit": "02:30",
+  "bilder": [{"wenn": "item:I_CVR", "bild": "R3_MAIN_OHNE_CVR"}, {"bild": "R3_MAIN"}],
+  "ziel": "R3_GOAL",
+  "einstieg": [{"sage": ["R3_INTRO_01", "R3_GOAL"]}],
+  "pflichtspuren": [
+    {"wenn": "geloest:R3_P1", "name": "UI_SPUR_PROVENIENZ"},
+    {"wenn": "geloest:R3_P2", "name": "UI_SPUR_EINLIEFERUNGEN"},
+    {"wenn": "geloest:R3_P3", "name": "UI_SPUR_KETTE"}
+  ],
+  "raetsel": ["R3_P1", "R3_P2", "R3_P3"],
+  "tuer": "R3_T",
+  "tuer_name": "UI_TUER_ZENTRALE",
+  "abschluss": {
+    "sage": ["R3_OUTRO"],
+    "zusammenfassung": "UI_SUMME_R3",
+    "sequenz": "ZW3",
+    "danach": [{"weg": "I_UVLAMPE"}]
+  },
+  "hotspots": [
+    {
+      "id": "leuchttisch",
+      "name": "Leuchttisch",
+      "x": 28,
+      "y": 63,
+      "b": 39,
+      "h": 33,
+      "aktionen": [{"sage_einmal": "R3_LOOK_LEUCHTTISCH"}, {"nah": "R3_LEUCHTTISCH"}]
+    },
+    {
+      "id": "haengeregister",
+      "name": "Hängeregister",
+      "x": 15.5,
+      "y": 44.5,
+      "b": 12.5,
+      "h": 51,
+      "aktionen": [{"nah": "R3_HAENGEREGISTER"}]
+    },
+    {
+      "id": "buecherregal",
+      "name": "Bücherregal „Kerber-Literatur“",
+      "x": 0,
+      "y": 14,
+      "b": 15.5,
+      "h": 86,
+      "aktionen": [{"nah": "R3_BUECHERREGAL"}]
+    },
+    {
+      "id": "spickzettel",
+      "name": "Zettel an der Wand",
+      "x": 68.5,
+      "y": 36,
+      "b": 7.5,
+      "h": 14,
+      "aktionen": [{"sage_einmal": "R3_LOOK_SPICKZETTEL"}, {"nah": "R3_WAND"}]
+    },
+    {
+      "id": "ablage",
+      "name": "Faxgerät und Ablage",
+      "x": 67.5,
+      "y": 53,
+      "b": 20.5,
+      "h": 16,
+      "aktionen": [{"nah": "R3_FAX"}]
+    },
+    {
+      "id": "rollregal",
+      "name": "Ordner „Veranstaltungen“",
+      "x": 28,
+      "y": 29,
+      "b": 36.5,
+      "h": 34,
+      "aktionen": [{"setze": "gesehen_gaeste"}, {"dokument": "D_GAESTE2022"}]
+    },
+    {
+      "id": "karteischrank",
+      "name": "Karteischrank",
+      "x": 87.5,
+      "y": 36.5,
+      "b": 12.5,
+      "h": 53,
+      "aktionen": [
+        {"wenn": "optional:R3_EINBRUCH", "dann": [{"dokument": "D_EINBRUCH"}], "sonst": [{"optional": "R3_EINBRUCH"}]}
+      ]
+    }
+  ],
+  "ansichten": {
+    "R3_LEUCHTTISCH": {
+      "bilder": [{"wenn": "item:I_PROVENIENZ", "bild": "R3_LEUCHTTISCH_OHNE_PROVENIENZ"}, {"bild": "R3_LEUCHTTISCH"}],
+      "hotspots": [
+        {
+          "id": "brief",
+          "name": "Brief von 1938",
+          "x": 15,
+          "y": 30,
+          "b": 33,
+          "h": 50,
+          "aktionen": [{"raetsel": "R3_P1"}],
+          "benutzen": {"I_UVLAMPE": [{"uv": "D_PROVENIENZ"}]},
+          "wenn": "!bild:R3_LEUCHTTISCH_OHNE_PROVENIENZ"
+        },
+        {
+          "id": "gutachten",
+          "name": "Gutachten Dr. Sander",
+          "x": 48,
+          "y": 24,
+          "b": 33,
+          "h": 57,
+          "aktionen": [{"dokument": "D_GUTACHTEN"}]
+        },
+        {
+          "id": "haftnotiz",
+          "name": "Haftnotiz",
+          "x": 71,
+          "y": 59,
+          "b": 16,
+          "h": 21,
+          "aktionen": [{"sage": ["R3_LOOK_LEUCHTTISCH"]}]
+        }
+      ],
+      "overlays": [
+        {
+          "typ": "text",
+          "x": 21,
+          "y": 38,
+          "b": 20,
+          "h": 26,
+          "stil": "brief-mini",
+          "text": "UI_BRIEF_MINI",
+          "drehung": -6,
+          "wenn": "!bild:R3_LEUCHTTISCH_OHNE_PROVENIENZ"
+        },
+        {
+          "typ": "text",
+          "x": 53,
+          "y": 34,
+          "b": 19,
+          "h": 18,
+          "stil": "masch-klein",
+          "text": "UI_GUTACHTEN_MINI",
+          "drehung": -6
+        },
+        {
+          "typ": "text",
+          "x": 74.2,
+          "y": 62.5,
+          "b": 9.5,
+          "h": 13,
+          "stil": "hand-klein",
+          "text": "UI_HAFTNOTIZ_BRANDES",
+          "drehung": -9
+        }
+      ]
+    },
+    "R3_HAENGEREGISTER": {
+      "bild": "R3_HAENGEREGISTER",
+      "hotspots": [
+        {
+          "id": "register_b",
+          "name": "Register B",
+          "x": 30,
+          "y": 17.5,
+          "b": 15.5,
+          "h": 8.5,
+          "aktionen": [{"dokument": "D_BRIEF_1937"}],
+          "benutzen": {"I_UVLAMPE": [{"uv": "D_BRIEF_1937"}]}
+        },
+        {
+          "id": "register_e",
+          "name": "Einlieferungen Kerber",
+          "x": 54,
+          "y": 27.5,
+          "b": 16,
+          "h": 9,
+          "aktionen": [
+            {"sage_einmal": "R3_LOOK_REGISTER_E"},
+            {"wenn": "geloest:R3_P2", "dann": [{"dokument": "D_VERTRAEGE"}], "sonst": [{"raetsel": "R3_P2"}]}
+          ]
+        }
+      ],
+      "overlays": [
+        {"typ": "text", "x": 32.3, "y": 19.6, "b": 11.1, "h": 4.8, "stil": "reiter", "text": "UI_REITER_B"},
+        {"typ": "text", "x": 56.4, "y": 29.8, "b": 11.2, "h": 4.7, "stil": "reiter", "text": "UI_REITER_E"},
+        {"typ": "text", "x": 28.6, "y": 40.8, "b": 11.8, "h": 4.8, "stil": "reiter", "text": "UI_REITER_K"},
+        {"typ": "text", "x": 53.7, "y": 49.4, "b": 12.6, "h": 5.6, "stil": "reiter", "text": "UI_REITER_V"},
+        {"typ": "text", "x": 27.5, "y": 63.5, "b": 13, "h": 5.8, "stil": "reiter", "text": "UI_REITER_P"}
+      ]
+    },
+    "R3_BUECHERREGAL": {
+      "bild": "R3_BUECHERREGAL",
+      "hotspots": [
+        {
+          "id": "werkverzeichnis",
+          "name": "Werkverzeichnis Kerber",
+          "x": 32,
+          "y": 37.5,
+          "b": 41.5,
+          "h": 51,
+          "aktionen": [{"setze": "gesehen_widmung"}, {"dokument": "D_WERKVERZEICHNIS"}]
+        }
+      ],
+      "overlays": [{"typ": "text", "x": 40, "y": 73.8, "b": 28, "h": 3, "stil": "buchtitel", "text": "UI_BUCHTITEL"}]
+    },
+    "R3_WAND": {
+      "bild": "R3_WAND",
+      "hotspots": [
+        {
+          "id": "spickzettel",
+          "name": "Konrads Spickzettel",
+          "x": 18,
+          "y": 18.5,
+          "b": 63.5,
+          "h": 79,
+          "aktionen": [{"dokument": "D_SPICKZETTEL"}]
+        }
+      ],
+      "overlays": [
+        {"typ": "text", "x": 23.5, "y": 22, "b": 53, "h": 70, "stil": "spickzettel", "text": "UI_SPICKZETTEL"}
+      ]
+    },
+    "R3_FAX": {
+      "bilder": [{"wenn": "item:I_CVR", "bild": "R3_FAX_OHNE_CVR"}, {"bild": "R3_FAX"}],
+      "hotspots": [
+        {
+          "id": "fax",
+          "name": "Fax aus Dänemark",
+          "x": 9,
+          "y": 24,
+          "b": 52,
+          "h": 64,
+          "aktionen": [{"sage_einmal": "R3_LOOK_CVR"}, {"nimm": "I_CVR"}, {"dokument": "D_CVR"}]
+        },
+        {
+          "id": "ablage_oben",
+          "name": "Ablage Geschäftsführung (oben)",
+          "x": 62,
+          "y": 47,
+          "b": 35,
+          "h": 19,
+          "aktionen": [
+            {"wenn": "optional:R3_BANK", "dann": [{"dokument": "D_BANKBRIEF"}], "sonst": [{"optional": "R3_BANK"}]}
+          ]
+        },
+        {
+          "id": "ablage_unten",
+          "name": "Ablage Geschäftsführung (unten)",
+          "x": 62,
+          "y": 66.5,
+          "b": 35,
+          "h": 22,
+          "aktionen": [
+            {"wenn": "optional:R3_INVEST", "dann": [{"dokument": "D_INVEST"}], "sonst": [{"optional": "R3_INVEST"}]}
+          ]
+        }
+      ],
+      "overlays": [
+        {
+          "typ": "text",
+          "x": 30.5,
+          "y": 35,
+          "b": 16.5,
+          "h": 16,
+          "stil": "fax-mini",
+          "text": "UI_FAX_MINI",
+          "wenn": "!bild:R3_FAX_OHNE_CVR"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<!-- viewport-fit=cover: Die Bühne liegt selbst in der sicheren Fläche (main.js); Zoomen bleibt erlaubt. -->
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1324">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Letzter Zuschlag">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/app-icon-180.png">
+<title>Der letzte Zuschlag – ein Kriminalfall in der Speicherstadt</title>
+<meta name="description" content="Browser-Escape-Room: Ermittle in der Mordnacht im Hamburger Auktionshaus Albers &amp; Wolff.">
+<link rel="icon" href="assets/icons/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/basis.css">
+<link rel="stylesheet" href="css/buehne.css">
+<link rel="stylesheet" href="css/dialoge.css">
+<link rel="stylesheet" href="css/raetsel.css">
+<link rel="stylesheet" href="css/bildschirme.css">
+<link rel="stylesheet" href="css/mobil.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<main id="buehne" class="buehne" aria-label="Der letzte Zuschlag">
+  <div data-ebene="szene" class="ebene szene" role="group" aria-label="Raumansicht" tabindex="-1" hidden></div>
+  <div data-ebene="zurueck" class="ebene zurueck-ebene" hidden></div>
+  <header data-ebene="hud" class="ebene hud" hidden></header>
+  <nav data-ebene="inventar" class="ebene inventar" hidden aria-label="Inventar"></nav>
+  <div data-ebene="bildschirm" class="ebene bildschirm" hidden></div>
+  <div data-ebene="blocker" class="ebene blocker" hidden></div>
+  <div data-ebene="banner" class="ebene banner-ebene" hidden aria-live="polite"></div>
+  <div data-ebene="blase" class="ebene sprechblase" hidden aria-live="polite"></div>
+  <div data-ebene="dialoge" class="ebene dialoge"></div>
+  <div data-ebene="feedback" class="ebene feedback-ebene"></div>
+  <div data-ebene="untertitel" class="ebene untertitel" hidden aria-live="polite"></div>
+  <div data-ebene="toasts" class="ebene toasts" aria-live="polite"></div>
+  <div data-ebene="cursor" class="ebene cursor-item" aria-hidden="true"></div>
+  <noscript><p class="ladefehler">Für dieses Spiel wird JavaScript benötigt.</p></noscript>
+</main>
+<div id="zu-klein" class="zu-klein" role="alertdialog" aria-modal="true" aria-labelledby="zu-klein-titel" aria-describedby="zu-klein-text" hidden>
+  <div class="zu-klein-karte">
+    <div class="zu-klein-symbol" aria-hidden="true"><span class="geraet"></span></div>
+    <h2 id="zu-klein-titel">Bitte Fenster vergrößern</h2>
+    <p id="zu-klein-text">Das Spiel braucht mindestens 960 × 540 Pixel im Querformat. Vergrößere das Fenster oder halte dein Gerät quer. Dein Spiel wartet so lange und geht danach genau hier weiter.</p>
+  </div>
+</div>
+</body>
+</html>

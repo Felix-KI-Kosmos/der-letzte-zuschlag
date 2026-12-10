@@ -1,0 +1,235 @@
+/* Schriften (selbst gehostet, SIL Open Font License, siehe assets/schriften/LIZENZ-*.txt) */
+@font-face { font-family: "Nunito"; font-weight: 700; font-display: swap; src: url("../assets/schriften/nunito-700.woff2") format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 800; font-display: swap; src: url("../assets/schriften/nunito-800.woff2") format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 900; font-display: swap; src: url("../assets/schriften/nunito-900.woff2") format("woff2"); }
+@font-face { font-family: "Courier Prime"; font-weight: 400; font-display: swap; src: url("../assets/schriften/courier-prime-400.woff2") format("woff2"); }
+@font-face { font-family: "Courier Prime"; font-weight: 700; font-display: swap; src: url("../assets/schriften/courier-prime-700.woff2") format("woff2"); }
+@font-face { font-family: "Caveat"; font-weight: 600; font-display: swap; src: url("../assets/schriften/caveat-600.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; font-display: swap; src: url("../assets/schriften/jetbrains-mono-500.woff2") format("woff2"); }
+
+/* Design-System (docs/07_design_ui_konzept.md, Regeln: docs/13_ui_ueberarbeitung.md, Vorschau: design/styleguide.html) */
+:root {
+  /* Farben: Nacht (Grund), Akzente mit Unterkante (dunklere Tonstufe derselben Farbe), Papier */
+  --nacht-950: #070D1A; --nacht-900: #0B1324; --nacht-800: #14213D; --nacht-700: #1E2F52; --nacht-600: #2A3F69; --nacht-550: #33497A; --nacht-500: #3B5285;
+  --text-hell: #F4F6FB; --text-gedimmt: #B4C0DA;
+  --gelb: #FFB020; --gelb-kante: #C98500; --gelb-hell: #FFE2A6;
+  --gruen: #3DCC7A; --gruen-kante: #239551; --gruen-text: #6BE39E; --gruen-tief: #143D2B; --gruen-tinte: #1C6A3B;
+  --rot: #E5533D; --rot-kante: #A8341F; --rot-text: #FF8F7A; --rot-tief: #45191C; --rot-tinte: #8E2A17;
+  --tuerkis: #2EC4C9; --tuerkis-kante: #1A8E92; --tuerkis-tief: #12464A; --tuerkis-tinte: #0E6A6E;
+  --violett: #9B7BFF; --violett-kante: #6E4FDB; --violett-text: #C4B2FF; --violett-tief: #2B2152;
+  --papier: #F7F1E3; --papier-alt: #EADFC4; --papier-kante: #D9CBA8; --papier-tinte-2: #5E5035;
+  --tinte: #22252B; --tinte-blau: #2B4C9B;
+  /* „-tinte“: Akzentschrift auf Papier oder weißer Blase; „-text“: Akzentschrift auf Nacht */
+  /* Flächen: eine Container-Ebene pro Ansicht, Tiefe nur über die feste Unterkante */
+  --flaeche: var(--nacht-700); --flaeche-kante: var(--nacht-900);
+  --blase: var(--text-hell); --blase-kante: #C3CCE0;
+  /* Spur leerer Balken und Regler: halbdeckendes Hell, hebt sich auf Nacht-900 bis Nacht-700 mit mindestens 3:1 ab */
+  --spur: rgba(244, 246, 251, .38);
+  /* Abdunklung über Bildern (Spielleiste, Hintergründe) */
+  --abdunkeln: rgba(7, 13, 26, .86);
+
+  /* Schrift */
+  --schrift: "Nunito", ui-rounded, "SF Pro Rounded", system-ui, sans-serif;
+  --schreibmaschine: "Courier Prime", "Courier New", monospace;
+  --hand: "Caveat", "Bradley Hand", "Noteworthy", cursive;
+  --daten: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Radius-Staffel: außen 24, innen 16, Felder 12; innen nie runder als der Container */
+  --r-aussen: 24px; --r-innen: 16px; --r-feld: 12px; --r-mini: 8px; --r-pille: 999px;
+
+  /* Abstands-Staffel (4er-Raster) */
+  --a1: 4px; --a2: 8px; --a3: 12px; --a4: 16px; --a5: 24px; --a6: 32px; --a7: 48px;
+
+  /* Tiefe: feste Unterkante, beim Drücken verschwindet sie */
+  --kante: 4px; --kante-gross: 6px;
+
+  /* Bewegung */
+  --kurz: 90ms; --mittel: 220ms; --lang: 420ms;
+  --feder: cubic-bezier(.2, 1.4, .4, 1); --weich: cubic-bezier(.2, .8, .2, 1);
+
+  --text-faktor: 1;
+}
+.text-gross { --text-faktor: 1.2; }
+/*
+ * Typo-Staffel 40 / 28 / 20 / 17 / 15 / 13. Die Tokens wachsen selbst mit der Einstellung „Große Schrift“
+ * (--text-faktor auf <body>); nur der Bildschirmtitel (--t-titel) halb so stark, damit er nicht umbricht.
+ * Die Regel steht auch auf .text-gross, weil eigene Eigenschaften dort neu berechnet werden müssen.
+ */
+:root, .text-gross {
+  --t-titel: calc(40px * (1 + (var(--text-faktor) - 1) / 2)); --t-1: calc(28px * var(--text-faktor));
+  --t-2: calc(20px * var(--text-faktor)); --t-text: calc(17px * var(--text-faktor));
+  --t-klein: calc(15px * var(--text-faktor)); --t-mini: calc(13px * var(--text-faktor));
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; }
+/*
+ * Mobil (docs/10, Abschnitt 13): Die Seite selbst scrollt und federt nie (kein Gummiband), kein Doppeltipp-Zoom,
+ * kein iOS-Menü beim langen Drücken, keine Textauswahl außerhalb von Dokumenten, keine gezogenen Bilder.
+ * Zoomen mit zwei Fingern bleibt erlaubt (kein user-scalable=no). Die sicheren Ränder (Notch, Insel, Home-Leiste)
+ * stehen in --sicher-*; Tests setzen diese Variablen direkt, weil Chrome env() nicht simulieren kann.
+ */
+:root {
+  --sicher-oben: env(safe-area-inset-top, 0px); --sicher-rechts: env(safe-area-inset-right, 0px);
+  --sicher-unten: env(safe-area-inset-bottom, 0px); --sicher-links: env(safe-area-inset-left, 0px);
+}
+html, body { overscroll-behavior: none; touch-action: manipulation; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { position: fixed; inset: 0; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; user-select: none; -webkit-user-select: none; }
+.papier, .papier *, .dokument-dialog .aufgabe, input, textarea { user-select: text; -webkit-user-select: text; }
+img { -webkit-user-drag: none; }
+.sicher-probe { position: fixed; left: 0; top: 0; width: 0; height: 0; visibility: hidden; pointer-events: none;
+  padding: var(--sicher-oben) var(--sicher-rechts) var(--sicher-unten) var(--sicher-links); }
+body { background: var(--nacht-900); color: var(--text-hell); font: 700 16px/1.5 var(--schrift); }
+button, input, select { font: inherit; color: inherit; }
+img { display: block; }
+[hidden] { display: none !important; }
+svg.i { width: 28px; height: 28px; flex: none; fill: currentColor; }
+.unsichtbar { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.reihe { display: flex; flex-wrap: wrap; gap: var(--a3); align-items: center; }
+.spacer { flex: 1; }
+h1, h2, h3, p { margin: 0; }
+
+/*
+ * Tastaturfokus: einzige erlaubte Kontur (docs/13, Abschnitt 4). Ein Ring für alles: gelb, 3 px, mit 6 px Abstand,
+ * also außerhalb der 4-px-Unterkante. Auf Papier dunkelblau (Tinte), weil Gelb dort kaum sichtbar ist.
+ * Nach Maus oder Touch (Klasse .eingabe-zeiger, gesetzt in ui/dom.js) bleibt er aus.
+ */
+:focus-visible { outline: 3px solid var(--gelb); outline-offset: 6px; }
+/* Auf kleiner skalierter Bühne (Telefon, Maßstab 0,94) bleibt der Ring wirksam 3 px breit */
+.angepasst :focus-visible { outline-width: max(3px, calc(3.5px / var(--s, 1))); outline-width: round(up, calc(3px / var(--s, 1)), 1px); }
+/* Ring über Nachbarn (Listen, Karten, Schalter): wirkt bei positionierten sowie Flex- und Grid-Elementen */
+:focus-visible:not(.hotspot) { z-index: 1; }
+.papier :focus-visible, .fallakte-dialog :focus-visible, .bericht :focus-visible, .behauptung :focus-visible { outline-color: var(--tinte-blau); }
+/* Über Bildern liegt um den Ring ein dunkler Hof, damit er auf jedem Bildausschnitt ≥ 3:1 hat: Szene (Rätsel-Overlays),
+   Zurück, Spielleiste, Inventar, Fallpfad, Sequenz, Start und Raum gelöst. Hotspots zeigen stattdessen ihre Marke. */
+html:not(.eingabe-zeiger) :is(.szene, .zurueck-ebene, .hud, .inventar, .fallpfad, .sequenz, .start, .abschluss-karte) :focus-visible:not(.hotspot) {
+  box-shadow: 0 var(--kante) 0 var(--k, transparent), 0 0 0 12px var(--nacht-950);
+}
+.eingabe-zeiger :focus-visible { outline: none; }
+
+/* ---------- Knöpfe ----------
+   Primär: gelb, 3D-Unterkante, GROSSBUCHSTABEN (ein Blickfang pro Ansicht)
+   Sekundär (.zweit): Nachtblau, Unterkante, normale Schreibung, leiser
+   Text (.textknopf): ohne Fläche, normale Schreibung
+   Farbvarianten nur mit Bedeutung: grün (weiter nach richtig), rot (nochmal, löschen), türkis (Hanne), violett (Beweise) */
+.knopf {
+  --f: var(--gelb); --k: var(--gelb-kante); --t: var(--nacht-800);
+  font: 900 var(--t-text)/1.1 var(--schrift); text-transform: uppercase; letter-spacing: .05em;
+  padding: 15px 28px; border-radius: var(--r-innen); border: 0; background: var(--f); color: var(--t);
+  box-shadow: 0 var(--kante) 0 var(--k); cursor: pointer; margin-bottom: var(--kante);
+  transition: transform var(--kurz) ease, box-shadow var(--kurz) ease, filter 120ms;
+  display: inline-flex; gap: 10px; align-items: center; justify-content: center; text-align: center;
+}
+@media (hover: hover) { .knopf:hover { filter: brightness(1.07); } }
+.knopf:active { transform: translateY(var(--kante)); box-shadow: 0 0 0 var(--k); }
+.knopf.gruen { --f: var(--gruen); --k: var(--gruen-kante); --t: var(--nacht-900); }
+.knopf.rot { --f: var(--rot); --k: var(--rot-kante); --t: var(--nacht-900); }
+.knopf.tuerkis { --f: var(--tuerkis); --k: var(--tuerkis-kante); --t: var(--nacht-900); }
+.knopf.violett { --f: var(--violett); --k: var(--violett-kante); --t: var(--nacht-900); }
+.knopf.zweit {
+  --f: var(--nacht-600); --k: var(--nacht-900); --t: var(--text-hell);
+  font-weight: 800; font-size: var(--t-klein); text-transform: none; letter-spacing: 0;
+}
+.knopf.zweit svg.i { color: var(--gelb); }
+.knopf.zweit.symbol-tuerkis svg.i { color: var(--tuerkis); }
+.knopf.zweit.symbol-violett svg.i { color: var(--violett-text); }
+.knopf:disabled { --f: var(--nacht-600); --k: var(--nacht-800); --t: var(--text-gedimmt); cursor: not-allowed; filter: none; transform: none; opacity: .75; }
+/* Gesperrt mit Bedeutung (z. B. spätere Hinweisstufe): deckend dunkel mit Schloss statt halb durchsichtig */
+.knopf.gesperrt, .knopf.gesperrt:disabled { --f: var(--nacht-800); --k: var(--nacht-950); --t: var(--text-gedimmt); opacity: 1; text-transform: none; letter-spacing: 0; font-weight: 800; font-size: var(--t-klein); }
+.knopf.gesperrt svg.i { color: var(--text-gedimmt); }
+.knopf.klein { font-size: var(--t-klein); padding: 10px 16px; border-radius: var(--r-feld); text-transform: none; letter-spacing: 0; font-weight: 800; }
+.knopf svg.i { width: 22px; height: 22px; }
+.knopf.rund { width: 48px; height: 48px; padding: 0; border-radius: 50%; }
+.knopf.breit { width: 100%; }
+.textknopf {
+  background: none; border: 0; color: var(--text-gedimmt); cursor: pointer; padding: 8px 10px; border-radius: var(--r-mini);
+  font: 800 var(--t-klein)/1.2 var(--schrift); display: inline-flex; gap: 8px; align-items: center;
+}
+@media (hover: hover) { .textknopf:hover { color: var(--text-hell); background: rgba(255, 255, 255, .06); } }
+.textknopf svg.i { width: 20px; height: 20px; }
+.textknopf.rot { color: var(--rot-text); }
+
+/* Rund gefülltes Symbol (Kreis in Akzentfarbe mit Unterkante), z. B. Häkchen im Rückmeldungsband */
+.scheibchen { --f: var(--gelb); --k: var(--gelb-kante); width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; flex: none;
+  background: var(--f); color: var(--nacht-900); box-shadow: 0 3px 0 var(--k); }
+.scheibchen svg.i { width: 60%; height: 60%; }
+
+/* Sprecher-Chip im Untertitel: Farbe je Figur (docs/07, Abschnitt 11) */
+.chip { display: inline-block; font-size: var(--t-mini); font-weight: 900; padding: 1px 9px; border-radius: var(--r-mini); margin-right: 10px; vertical-align: 2px; color: var(--nacht-900); background: var(--c, var(--text-gedimmt)); line-height: 1.5; }
+
+/* Fläche: der eine Container einer Ansicht */
+.flaeche { background: var(--flaeche); border-radius: var(--r-aussen); box-shadow: 0 var(--kante-gross) 0 var(--flaeche-kante); }
+
+/* Sprechblase: weiß, Spitze per clip-path (kein Seitenstrich) */
+.blase { position: relative; background: var(--blase); color: var(--nacht-800); border-radius: var(--r-innen); padding: 12px 16px; box-shadow: 0 var(--kante) 0 var(--blase-kante); font-size: var(--t-text); line-height: 1.45; }
+.blase::before { content: ""; position: absolute; left: -11px; top: var(--spitze-oben, 18px); width: 12px; height: 20px; background: inherit; clip-path: polygon(100% 0, 0 50%, 100% 100%); }
+
+/* Fortschrittsbalken: dick, einfach; die leere Spur hebt sich auch bei 0 sichtbar ab (≥ 3:1) */
+.balken { height: 16px; border-radius: var(--r-pille); background: var(--spur); overflow: hidden; }
+.balken i { display: block; height: 100%; min-width: 16px; border-radius: var(--r-pille); background: var(--gruen); box-shadow: inset 0 -5px 0 var(--gruen-kante), inset 0 4px 0 rgba(255, 255, 255, .28); transition: width var(--lang) var(--weich); }
+.balken i.leer { min-width: 0; }
+
+/* Reiter: Segmente, das gewählte ist gefüllt und hat eine Unterkante */
+.reiter { display: flex; flex-wrap: wrap; gap: var(--a2); }
+.reiter button { font: 800 var(--t-klein)/1.2 var(--schrift); border: 0; border-radius: var(--r-feld); padding: 9px 16px; background: transparent; color: var(--text-gedimmt); cursor: pointer; margin-bottom: 3px; }
+@media (hover: hover) { .reiter button:hover { background: rgba(255, 255, 255, .06); color: var(--text-hell); } }
+.reiter button.an { background: var(--tuerkis); color: var(--nacht-900); box-shadow: 0 3px 0 var(--tuerkis-kante); }
+
+/* Auswahlzustand für wählbare Elemente (Karten, Chips, Zeilen): gefüllt und eingedrückt, keine Kontur */
+.waehlbar { background: var(--nacht-600); color: var(--text-hell); border: 0; border-radius: var(--r-feld); box-shadow: 0 var(--kante) 0 var(--nacht-900); cursor: pointer; margin-bottom: var(--kante);
+  transition: transform var(--kurz) ease, box-shadow var(--kurz) ease, background 120ms; }
+@media (hover: hover) { .waehlbar:hover { background: var(--nacht-550); } }
+.waehlbar:active { transform: translateY(2px); box-shadow: 0 2px 0 var(--nacht-900); }
+.waehlbar.an, .waehlbar[aria-pressed="true"] { background: var(--gelb-hell); color: var(--nacht-900); box-shadow: 0 2px 0 var(--gelb-kante); transform: translateY(2px); }
+
+/* ---------- Formularelemente im Stil des Systems (Tastatur und Beschriftung bleiben die der echten Elemente) ---------- */
+/* Regler: Spur mit gelbem Füllstand (--wert aus ui/menue.js), runder gelber Griff mit Unterkante */
+.regler { appearance: none; -webkit-appearance: none; width: 100%; height: 28px; background: none; cursor: pointer; margin: 0; }
+.regler::-webkit-slider-runnable-track { height: 10px; border-radius: var(--r-pille); background: linear-gradient(90deg, var(--gelb) 0 var(--wert, 50%), var(--spur) var(--wert, 50%)); }
+.regler::-webkit-slider-thumb { -webkit-appearance: none; width: 24px; height: 24px; margin-top: -7px; border-radius: 50%; background: var(--gelb); box-shadow: 0 3px 0 var(--gelb-kante); }
+.regler::-moz-range-track { height: 10px; border-radius: var(--r-pille); background: var(--spur); }
+.regler::-moz-range-progress { height: 10px; border-radius: var(--r-pille); background: var(--gelb); }
+.regler::-moz-range-thumb { width: 24px; height: 24px; border: 0; border-radius: 50%; background: var(--gelb); box-shadow: 0 3px 0 var(--gelb-kante); }
+/* Umschalter (Checkbox mit role="switch"): Pille, an = grün mit Griff rechts */
+.umschalter { appearance: none; -webkit-appearance: none; position: relative; width: 52px; height: 30px; margin: 0 0 3px; border-radius: var(--r-pille); background: var(--nacht-900); box-shadow: 0 3px 0 var(--nacht-950); cursor: pointer; flex: none; transition: background 120ms; }
+.umschalter::before { content: ""; position: absolute; left: 4px; top: 4px; width: 22px; height: 22px; border-radius: 50%; background: var(--text-gedimmt); transition: transform var(--kurz) var(--weich), background 120ms; }
+.umschalter:checked { background: var(--gruen); box-shadow: 0 3px 0 var(--gruen-kante); }
+.umschalter:checked::before { transform: translateX(22px); background: var(--nacht-900); }
+/* Segmente (Optionsfelder): das gewählte ist gelb gefüllt; das echte Radio liegt unsichtbar darüber */
+.segmente { display: inline-flex; gap: 4px; padding: 4px; border-radius: var(--r-feld); background: var(--nacht-900); }
+.segment { position: relative; display: block; cursor: pointer; }
+.segment input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.segment span { display: block; padding: 6px 16px; border-radius: var(--r-mini); font-size: var(--t-klein); font-weight: 800; color: var(--text-gedimmt); }
+.segment input:checked + span { background: var(--gelb); color: var(--nacht-800); box-shadow: 0 3px 0 var(--gelb-kante); }
+.segment:has(input:focus-visible) span { outline: 3px solid var(--gelb); outline-offset: 6px; }
+.eingabe-zeiger .segment:has(input:focus-visible) span { outline: none; }
+/* Auswahlliste: eigenes Feld, Pfeil aus dem Sprite (ui/raetsel/zuordnen.js) */
+.auswahl-feld { position: relative; display: block; min-width: 0; }
+.auswahl-feld select { appearance: none; -webkit-appearance: none; width: 100%; background: var(--nacht-900); border: 0; border-radius: var(--r-feld); padding: 9px 38px 9px 12px; color: var(--text-hell);
+  font-size: var(--t-klein); font-weight: 800; box-shadow: inset 0 3px 0 rgba(0, 0, 0, .35); cursor: pointer; text-overflow: ellipsis; }
+.auswahl-feld .pfeil { position: absolute; right: 12px; top: 50%; width: 18px; height: 18px; transform: translateY(-50%) rotate(-90deg); color: var(--gelb); pointer-events: none; }
+
+.wackeln { animation: wackeln 300ms ease; }
+@keyframes wackeln { 0%, 100% { translate: 0; } 20%, 60% { translate: -6px; } 40%, 80% { translate: 6px; } }
+@keyframes puls { 0%, 100% { box-shadow: 0 var(--kante-gross) 0 var(--gelb-kante), 0 0 0 0 rgba(255, 176, 32, .45); } 50% { box-shadow: 0 var(--kante-gross) 0 var(--gelb-kante), 0 0 0 14px rgba(255, 176, 32, 0); } }
+@keyframes einblenden { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hochfahren { from { transform: translateY(105%); } to { transform: none; } }
+@keyframes von-unten { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes ploppen { 0% { transform: scale(0); } 70% { transform: scale(1.2); } 100% { transform: scale(1); } }
+
+.ladefehler { position: absolute; inset: 0; display: grid; place-items: center; padding: 48px; text-align: center; font-size: var(--t-2); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+.testmodus *, .testmodus *::before, .testmodus *::after { animation: none !important; transition: none !important; }
+
+/* Hinweis bei zu kleinem Fenster oder Hochformat (liegt außerhalb der skalierten Bühne) */
+.zu-klein { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; padding: 24px; background: rgba(11, 19, 36, .96); }
+.zu-klein-karte { max-width: 440px; background: var(--flaeche); border-radius: var(--r-aussen); padding: 32px 32px 28px; text-align: center; box-shadow: 0 var(--kante-gross) 0 var(--flaeche-kante); }
+.zu-klein-karte h2 { margin: 16px 0 8px; color: var(--gelb); font-size: var(--t-1); font-weight: 900; line-height: 1.2; }
+.zu-klein-karte p { margin: 0; font-size: var(--t-text); line-height: 1.5; color: var(--text-hell); }
+/* Fenster-Symbol: Rahmen plus Eckpfeil (innerer Schatten statt Seitenstrich) */
+.zu-klein-symbol { width: 72px; height: 46px; margin: 0 auto; border: 4px solid var(--tuerkis); border-radius: 10px; position: relative; }
+.zu-klein-symbol::after { content: ""; position: absolute; right: -14px; bottom: -14px; width: 18px; height: 18px; border-radius: 0 0 6px 0; box-shadow: inset -4px -4px 0 var(--gelb); }
+body.fenster-zu-klein .buehne { filter: blur(3px) brightness(.6); }

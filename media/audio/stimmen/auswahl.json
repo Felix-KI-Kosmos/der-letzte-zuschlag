@@ -1,0 +1,226 @@
+{
+  "ERZ": {
+    "name": "Erzähler",
+    "gewaehlt": "ERZ_kandidat1.wav",
+    "referenztext": "Der Regen trommelt auf die alten Dächer der Speicherstadt. Irgendwo schlägt eine Turmuhr, und über dem dunklen Wasser liegt ein schwerer, kalter Nebel.",
+    "kandidaten": [
+      {
+        "datei": "ERZ_kandidat1.wav",
+        "wer": 0.0,
+        "dauer": 11.28,
+        "erkannt": "Der Regen trommelt auf die alten Dächer der Speicherstadt. Irgendwo schlägt eine Turmuhr und über dem dunklen Wasser liegt ein schwerer, kalter Nebel.",
+        "f0": 84
+      },
+      {
+        "datei": "ERZ_kandidat2.wav",
+        "wer": 0.0,
+        "dauer": 10.32,
+        "erkannt": "Der Regen trommelt auf die alten Dächer der Speicherstadt. Irgendwo schlägt eine Turmuhr und über dem dunklen Wasser liegt ein schwerer, kalter Nebel.",
+        "f0": 92
+      },
+      {
+        "datei": "ERZ_kandidat3.wav",
+        "wer": 0.0,
+        "dauer": 10.0,
+        "erkannt": "Der Regen trommelt auf die alten Dächer der Speicherstadt. Irgendwo schlägt eine Turmuhr. Und über dem dunklen Wasser liegt ein schwerer, kalter Nebel.",
+        "f0": 91
+      }
+    ]
+  },
+  "HAN": {
+    "name": "Hanne Voss",
+    "gewaehlt": "HAN_kandidat2.wav",
+    "referenztext": "Na, dann woll'n wir mal. Ich hab hier Kaffee, einen Stapel Akten und jede Menge Geduld. Ruf mich einfach an, wenn du nicht weiterkommst.",
+    "kandidaten": [
+      {
+        "datei": "HAN_kandidat1.wav",
+        "wer": 0.2,
+        "dauer": 8.48,
+        "erkannt": "Na, dann wollen wir mal. Ich habe hier Kaffee, einen Stapelakten und jede Menge Geduld. Ruf mich einfach an, wenn du nicht weiterkommst.",
+        "f0": 209
+      },
+      {
+        "datei": "HAN_kandidat2.wav",
+        "wer": 0.08,
+        "dauer": 8.4,
+        "erkannt": "Na, dann wollen wir mal. Ich hab hier Kaffee, einen Stapel Akten und jede Menge Geduld. Ruf mich einfach an, wenn du nicht weiterkommst.",
+        "f0": 179
+      },
+      {
+        "datei": "HAN_kandidat3.wav",
+        "wer": 0.12,
+        "dauer": 11.6,
+        "erkannt": "Na, dann wollen wir mal. Ich habe hier Kaffee, einen Stapel Akten und jede Menge Geduld. Ruf mich einfach an, wenn du nicht weiterkommst.",
+        "f0": 183
+      }
+    ]
+  },
+  "BER": {
+    "name": "Bernd Kowalski",
+    "gewaehlt": "BER_kandidat3.wav",
+    "referenztext": "Ich mach hier seit neunzehn Jahren die Nachtschicht. Jede Stunde eine Runde, durch alle Etagen, bei jedem Wetter. Da kennt man jedes Geräusch im Haus.",
+    "kandidaten": [
+      {
+        "datei": "BER_kandidat1.wav",
+        "wer": 0.0,
+        "dauer": 13.36,
+        "erkannt": "Ich mach hier seit 19 Jahren die Nachtschicht. Jede Stunde eine Runde. Durch alle Etagen. Bei jedem Wetter. Da kennt man jedes Geräusch im Haus.",
+        "f0": 106
+      },
+      {
+        "datei": "BER_kandidat2.wav",
+        "wer": 0.0,
+        "dauer": 10.08,
+        "erkannt": "Ich mach hier seit 19 Jahren die Nachtschicht. Jede Stunde eine Runde, durch alle Etagen, bei jedem Wetter. Da kennt man jedes Geräusch im Haus.",
+        "f0": 106
+      },
+      {
+        "datei": "BER_kandidat3.wav",
+        "wer": 0.0,
+        "dauer": 10.8,
+        "erkannt": "Ich mach hier seit 19 Jahren die Nachtschicht. Jede Stunde eine Runde, durch alle Etagen, bei jedem Wetter. Da kennt man jedes Geräusch im Haus.",
+        "f0": 109
+      }
+    ]
+  },
+  "WOL": {
+    "name": "Viktor Wolff",
+    "gewaehlt": "WOL_kandidat3.wav",
+    "referenztext": "Hören Sie, ich habe wirklich keine Zeit für so etwas. Das Haus muss weiterlaufen, die Kunden warten, und morgen ist die wichtigste Auktion des Jahres.",
+    "kandidaten": [
+      {
+        "datei": "WOL_kandidat1.wav",
+        "wer": 0.0,
+        "dauer": 9.84,
+        "erkannt": "Hören Sie, ich habe wirklich keine Zeit für so etwas. Das Haus muss weiterlaufen, die Kunden warten und morgen ist die wichtigste Auktion des Jahres.",
+        "f0": 208
+      },
+      {
+        "datei": "WOL_kandidat2.wav",
+        "wer": 0.0,
+        "dauer": 8.88,
+        "erkannt": "Hören Sie, ich habe wirklich keine Zeit für so etwas. Das Haus muss weiterlaufen, die Kunden warten und morgen ist die wichtigste Auktion des Jahres.",
+        "f0": 151
+      },
+      {
+        "datei": "WOL_kandidat3.wav",
+        "wer": 0.0,
+        "dauer": 9.04,
+        "erkannt": "Hören Sie, ich habe wirklich keine Zeit für so etwas. Das Haus muss weiterlaufen, die Kunden warten und morgen ist die wichtigste Auktion des Jahres.",
+        "f0": 137
+      }
+    ]
+  },
+  "JON": {
+    "name": "Jonas Albers",
+    "gewaehlt": "JON_kandidat3.wav",
+    "referenztext": "Ich weiß, wie das aussieht. Aber ich hab meinen Vater geliebt, auch wenn wir uns ständig gestritten haben. Das war einfach so bei uns.",
+    "kandidaten": [
+      {
+        "datei": "JON_kandidat1.wav",
+        "wer": 0.042,
+        "dauer": 9.84,
+        "erkannt": "Ich weiß, wie das aussieht, aber ich habe meinen Vater geliebt, auch wenn wir uns ständig gestritten haben. Das war einfach so bei uns.",
+        "f0": 130
+      },
+      {
+        "datei": "JON_kandidat2.wav",
+        "wer": 0.042,
+        "dauer": 8.48,
+        "erkannt": "Ich weiß, wie das aussieht, aber ich habe meinen Vater geliebt, auch wenn wir uns ständig gestritten haben. Das war einfach so bei uns.",
+        "f0": 173
+      },
+      {
+        "datei": "JON_kandidat3.wav",
+        "wer": 0.0,
+        "dauer": 8.16,
+        "erkannt": "Ich weiß, wie das aussieht. Aber ich hab meinen Vater geliebt, auch wenn wir uns ständig gestritten haben. Das war einfach so bei uns.",
+        "f0": 116
+      }
+    ]
+  },
+  "ELI": {
+    "name": "Elif Demir",
+    "gewaehlt": "ELI_kandidat2.wav",
+    "referenztext": "Ich arbeite seit fast zehn Jahren in dieser Werkstatt. Jedes Bild erzählt mir etwas, wenn ich genau hinsehe. Man muss nur Geduld haben.",
+    "kandidaten": [
+      {
+        "datei": "ELI_kandidat1.wav",
+        "wer": 0.0,
+        "dauer": 8.4,
+        "erkannt": "Ich arbeite seit fast zehn Jahren in dieser Werkstatt. Jedes Bild erzählt mir etwas, wenn ich genau hinsehe. Man muss nur Geduld haben.",
+        "f0": 300
+      },
+      {
+        "datei": "ELI_kandidat2.wav",
+        "wer": 0.0,
+        "dauer": 8.32,
+        "erkannt": "Ich arbeite seit fast zehn Jahren in dieser Werkstatt. Jedes Bild erzählt mir etwas, wenn ich genau hinsehe. Man muss nur Geduld haben.",
+        "f0": 222
+      },
+      {
+        "datei": "ELI_kandidat3.wav",
+        "wer": 0.0,
+        "dauer": 7.84,
+        "erkannt": "Ich arbeite seit fast zehn Jahren in dieser Werkstatt. Jedes Bild erzählt mir etwas, wenn ich genau hinsehe. Man muss nur Geduld haben.",
+        "f0": 264
+      }
+    ]
+  },
+  "SAN": {
+    "name": "Dr. Miriam Sander",
+    "gewaehlt": "SAN_kandidat3.wav",
+    "referenztext": "Ein Bild ist mehr als Farbe auf Leinwand. Es ist ein Dokument seiner Zeit, und wer es zu lesen versteht, erkennt sofort, ob es die Wahrheit sagt.",
+    "kandidaten": [
+      {
+        "datei": "SAN_kandidat1.wav",
+        "wer": 0.0,
+        "dauer": 13.84,
+        "erkannt": "Ein Bild ist mehr als Farbe auf Leinwand. Es ist ein Dokument seiner Zeit. Und wer es zu lesen versteht, erkennt sofort, ob es die Wahrheit sagt.",
+        "f0": 231
+      },
+      {
+        "datei": "SAN_kandidat2.wav",
+        "wer": 0.037,
+        "dauer": 10.24,
+        "erkannt": "Ein Bild ist mehr als Farbe auf Leinwand. Es ist ein Dokument seiner Zeit, und wer es zu lesen versteht, erkennt sofort, ob es die Wahrheit sägt.",
+        "f0": 218
+      },
+      {
+        "datei": "SAN_kandidat3.wav",
+        "wer": 0.0,
+        "dauer": 10.24,
+        "erkannt": "Ein Bild ist mehr als Farbe auf Leinwand. Es ist ein Dokument seiner Zeit. Und wer es zu lesen versteht, erkennt sofort, ob es die Wahrheit sagt.",
+        "f0": 178
+      }
+    ]
+  },
+  "KON": {
+    "name": "Konrad Albers",
+    "gewaehlt": "KON_kandidat2.wav",
+    "referenztext": "Ich habe mein ganzes Leben der Kunst gewidmet. Ein gutes Haus lebt von seinem Ruf, und den verspielt man nur ein einziges Mal.",
+    "kandidaten": [
+      {
+        "datei": "KON_kandidat1.wav",
+        "wer": 0.0,
+        "dauer": 10.64,
+        "erkannt": "Ich habe mein ganzes Leben der Kunst gewidmet. Ein gutes Haus lebt von seinem Ruf und den verspielt man nur ein einziges Mal.",
+        "f0": 105
+      },
+      {
+        "datei": "KON_kandidat2.wav",
+        "wer": 0.0,
+        "dauer": 9.44,
+        "erkannt": "Ich habe mein ganzes Leben der Kunst gewidmet. Ein gutes Haus lebt von seinem Ruf und den verspielt man nur ein einziges Mal.",
+        "f0": 137
+      },
+      {
+        "datei": "KON_kandidat3.wav",
+        "wer": 0.0,
+        "dauer": 8.56,
+        "erkannt": "Ich habe mein ganzes Leben der Kunst gewidmet. Ein gutes Haus lebt von seinem Ruf. Und den verspielt man nur ein einziges Mal.",
+        "f0": 179
+      }
+    ]
+  }
+}

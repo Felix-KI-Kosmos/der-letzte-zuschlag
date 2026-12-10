@@ -1,0 +1,446 @@
+/*
+ * Smartphone und Tablet (docs/14, docs/10 Abschnitt 13). Am Desktop (Format „klassisch“, feiner Zeiger) wirkt hier nichts.
+ * Formate auf <html>: .format-breit (Tablet quer, kleine Fenster), .format-kompakt (Telefon quer), .format-hoch (Tablet hoch).
+ * --s ist der Maßstab der Bühne; --ziel sind 44 wirksame Pixel in Bühnenpixeln (Mindestgröße für Touch-Ziele).
+ */
+.buehne { --ziel: calc(44px / var(--s, 1)); }
+
+/* ---------- Touch: Ziele mindestens 44 × 44 wirksame Pixel (WCAG 2.5.5) ---------- */
+@media (pointer: coarse) {
+  .buehne .knopf.klein, .buehne .knopf, .buehne .textknopf, .buehne .reiter button, .buehne .auswahl-feld select { min-height: var(--ziel); }
+  .buehne .knopf.rund, .buehne .schliessen, .auswahlleiste .mini { width: max(48px, var(--ziel)); height: max(48px, var(--ziel)); }
+  .buehne .segment span { min-height: var(--ziel); display: flex; align-items: center; }
+  .buehne .regler { height: var(--ziel); }
+  .buehne .taste, .buehne .taste-leer { min-width: var(--ziel); min-height: var(--ziel); }
+  .buehne .blaettern { width: var(--ziel); }
+  .buehne .beweiskarte { min-height: var(--ziel); }
+  .hud .raumname, .hud .spuren b { min-height: var(--ziel); display: inline-flex; align-items: center; }
+  .hud .spuren b { gap: 4px; }
+  /* Dichte Spielwelt-Bedienelemente (Ausnahme WCAG 2.5.8): mindestens 24 px, Abstand so, dass ein 44-px-Kreis keinen Nachbarn trifft */
+  .buehne .vertrag { min-height: calc(36px / var(--s, 1)); align-items: center; margin-bottom: 6px; }
+  .buehne .chips { gap: 8px 10px; }
+  .buehne .chip-wahl { min-height: calc(30px / var(--s, 1)); }
+  /* Rasterzeilen: Chips stehen weit genug auseinander */
+  .buehne .raster { gap: 10px; }
+  /* Wörter zum Markieren (Konfrontation, Dokumente; Feedback 83): mindestens 44 px hoch, seitlich so weit auseinander,
+     dass ein 44-px-Kreis um die Wortmitte kein Nachbarwort trifft. Die Punktlinie bleibt unter dem Wort (Unterstreichung). */
+  .buehne .wort { min-width: var(--ziel); padding: calc((var(--ziel) - 1lh) / 2 + 1px) 4px; margin-inline: 1px; border-bottom: 0; text-align: center;
+    text-decoration: underline dotted 2px rgba(43, 76, 155, .5); text-underline-offset: 5px; }
+  .buehne .behauptung .wort { text-decoration-color: rgba(110, 79, 219, .5); }
+  .buehne .wort.markiert { text-decoration-color: var(--gelb-kante); }
+  /* Fokusring innen: Wörter stehen dicht, ein Ring außen läge unter den Nachbarwörtern */
+  .buehne .wort:focus-visible { outline-offset: -3px; }
+  /* Einstellungen: die ganze Zeile ist das Etikett des Umschalters und mindestens 44 px hoch (Feedback 87) */
+  .buehne .einstellung:has(> .umschalter) { min-height: var(--ziel); margin-block: 6px; cursor: pointer; }
+}
+
+/* Gewählter Gegenstand mit Touch: kein mitlaufendes Bild; die Auswahlleiste nennt ihn und hat einen beschrifteten Knopf */
+.eingabe-touch .cursor-item { display: none; }
+.auswahlleiste.touch { padding: 6px 6px 6px 16px; font-size: var(--t-klein); gap: 10px; max-width: 560px; white-space: normal; }
+.auswahlleiste.touch .ablegen { margin-bottom: 0; pointer-events: auto; padding-top: 0; padding-bottom: 0; }
+.auswahlleiste.touch .ablegen svg.i { width: 18px; height: 18px; }
+
+/* Wertefelder mit Touch: Tastenfeld des Spiels neben den Feldern (keine Systemtastatur) */
+.werte-eingabe.mit-tasten { grid-template-columns: 1fr auto; align-items: start; gap: var(--a5); }
+.wertfelder { display: grid; gap: var(--a3); }
+.wertfeld input.aktiv { background: var(--gelb-hell); color: var(--nacht-900); }
+.werte-tasten { grid-template-columns: repeat(3, var(--ziel)); gap: 8px; }
+.werte-tasten .taste, .werte-tasten .taste-leer { width: var(--ziel); height: var(--ziel); font-size: var(--t-2); }
+
+/* Inventar einklappen: nur im kompakten Format (Telefon quer) */
+.inventar-schalter { display: none; }
+
+/* Längere Texte in Beschriftungsgröße: auf skalierten Bühnen mindestens --t-klein (wirksam ≥ 14 px) */
+.angepasst :is(.papier .daten, .papier table, .papier .kopf, .auswahlkarte span, .craquele-karte figcaption, .hanne-figur .rolle, .tastenhilfe, .auswahlleiste, .vertrag, .zeitleiste .quelle, .person .rolle) { font-size: var(--t-klein); }
+
+/* ---------- Telefon hochkant: gestalteter Hinweis „Bitte quer halten“ ---------- */
+.zu-klein .geraet { display: none; }
+.zu-klein.drehen .zu-klein-symbol { width: 96px; height: 96px; border: 0; display: grid; place-items: center; }
+.zu-klein.drehen .zu-klein-symbol::after { display: none; }
+.zu-klein.drehen .geraet { display: block; width: 40px; height: 68px; border: 4px solid var(--tuerkis); border-radius: 10px; position: relative;
+  animation: drehen 2.4s var(--weich) infinite; }
+.zu-klein.drehen .geraet::before { content: ""; position: absolute; left: 50%; bottom: 5px; width: 10px; height: 4px; margin-left: -5px; border-radius: 2px; background: var(--tuerkis); }
+.zu-klein.drehen .geraet::after { content: ""; position: absolute; right: -26px; top: -18px; width: 22px; height: 22px; border-radius: 0 16px 0 0;
+  box-shadow: inset -4px 4px 0 var(--gelb); }
+@keyframes drehen { 0%, 25% { transform: rotate(0); } 55%, 85% { transform: rotate(-90deg); } 100% { transform: rotate(0); } }
+@media (prefers-reduced-motion: reduce) { .zu-klein.drehen .geraet { animation: none; transform: rotate(-90deg); } }
+.zu-klein { padding: max(24px, var(--sicher-oben)) max(24px, var(--sicher-rechts)) max(24px, var(--sicher-unten)) max(24px, var(--sicher-links)); }
+
+/* ---------- Alle angepassten Formate ---------- */
+.angepasst .dialog { max-height: 100%; }
+.angepasst .dialog-huelle { padding: 16px 24px 72px; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
+
+/* ---------- Telefon quer (kompakt) ---------- */
+.format-kompakt .hud { height: 62px; padding: 6px 12px 0; gap: 8px; }
+.format-kompakt .hud::before { inset: 0 0 -20px; }
+.format-kompakt :is(.hud-links, .hud-mitte, .hud-rechts) { height: 52px; gap: 8px; }
+.format-kompakt .hud .uhr, .format-kompakt .hud .punkte { display: none; }
+.format-kompakt .hud .raumname { font-size: var(--t-text); max-width: 220px; overflow: hidden; text-overflow: ellipsis; padding: 4px 6px; }
+.format-kompakt .hud .spuren { gap: 8px; padding: 4px 6px; }
+.format-kompakt .hud .spuren .balken { width: 88px; height: 14px; }
+.format-kompakt .hud .spuren b { font-size: var(--t-text); }
+/* Spuren rechts neben der Tür statt in der Mitte: Über der Bildmitte oben liegen Hotspots (Notlicht in R4, Feedback 89;
+   Oberlicht in R2); dort steht so nur freie Fläche. Die antippbare Zahl steht ganz rechts in der Gruppe. */
+.format-kompakt .hud { grid-template-columns: auto minmax(0, 1fr) auto; }
+.format-kompakt .hud-mitte { justify-content: flex-end; }
+.format-kompakt .zurueck-ebene { top: 66px; left: 12px; }
+.format-kompakt .inventar { left: 12px; right: 12px; bottom: 8px; gap: 8px; }
+.format-kompakt .inventar .slots { gap: 8px; }
+.format-kompakt .slot { width: 54px; height: 54px; padding: 6px; }
+.format-kompakt .blaettern { height: 54px; }
+.format-kompakt .inventar-schalter { display: grid; }
+.format-kompakt .inventar .knopf { padding: 0 16px; min-height: 54px; }
+/* Inventar-Schalter: kreisrund wie die Plätze hoch (54 px), Koffer mit Zahl der Gegenstände (Feedback 84) */
+.format-kompakt .inventar .inventar-schalter { width: 54px; height: 54px; min-height: 0; padding: 0; position: relative; flex: none; }
+.inventar-schalter svg.i { width: 28px; height: 28px; }
+.inventar-schalter .zaehler { position: absolute; top: -4px; right: -6px; min-width: 22px; height: 22px; padding: 0 5px; border-radius: var(--r-pille);
+  background: var(--gelb); color: var(--nacht-900); font: 900 var(--t-mini)/22px var(--schrift); text-align: center; box-shadow: 0 2px 0 var(--nacht-950); pointer-events: none; }
+/* Gewählter Gegenstand: Die Inventarplätze klappen ein und die Auswahlleiste steht in der Inventarzeile (nichts
+   verdeckt das Bild). Wer die Plätze wieder aufklappt, sieht sie schmal über der Leiste */
+.format-kompakt .auswahlleiste { bottom: 70px; max-width: 400px; }
+.format-kompakt .inventar:has(.slots[hidden]) .auswahlleiste { position: static; max-width: none; min-height: 54px; flex: 0 1 auto; }
+.format-kompakt .banner-ebene { top: 66px; }
+.format-kompakt .banner { max-width: min(640px, calc(var(--buehne-b) - 48px)); padding: 8px 16px 8px 8px; }
+.format-kompakt .toasts { top: 66px; }
+.format-kompakt .sprechblase { bottom: 74px; left: 12px; gap: 10px; }
+.format-kompakt .sprechblase .portraet { width: 56px; height: 56px; }
+.format-kompakt .sprechblase .blase { max-width: 380px; padding: 10px 14px; }
+.format-kompakt .untertitel { bottom: 76px; width: calc(100% - 24px); }
+.format-kompakt .untertitel-box { font-size: var(--t-text); padding: 8px 14px; gap: 10px; }
+.format-kompakt .untertitel-box .mini-portraet { width: 40px; height: 40px; }
+.format-kompakt .buehne:has(.bildschirm:not([hidden])) .untertitel { bottom: 8px; }
+/* Rückmeldungsband */
+.format-kompakt .feedback { padding: 10px 20px 12px; }
+.format-kompakt .feedback-innen { gap: 14px; }
+.format-kompakt .feedback .portraet { width: 52px; height: 52px; }
+.format-kompakt .feedback .kreis { width: 26px; height: 26px; }
+.format-kompakt .feedback .txt { font-size: var(--t-klein); line-height: 1.35; }
+.format-kompakt .feedback .txt b { font-size: var(--t-2); }
+.format-kompakt .feedback .knopf { min-width: 150px; padding: 12px 22px; }
+
+/* Dialoge: große als Vollbild-Sheets mit fester Knopfleiste, kleine als Karte; unten ein Streifen für Untertitel und Meldungen */
+.format-kompakt .dialog-huelle { padding: 8px 12px; }
+/* 14 px oben: Fokusring der Kopfknöpfe (4 px, Abstand 6 px) bleibt ganz im Bild */
+.format-kompakt .dialog-kopf { padding: 14px 12px 0 20px; }
+/* Unter dem Kopf scrollt der Inhalt (auch Bilder) bis an die Knöpfe: dunkler Hof um den Ring wie über der Szene */
+html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-kopf :focus-visible { box-shadow: 0 var(--kante) 0 var(--k, transparent), 0 0 0 12px var(--nacht-950); }
+.format-kompakt .dialog-titel { font-size: var(--t-2); }
+.format-kompakt .dialog-inhalt { padding: 10px 20px 14px; }
+.format-kompakt .dialog .aktionen { margin-top: var(--a3); }
+.format-kompakt .dialog-huelle:has(:is(.dokument-dialog, .mappe-dialog, .fallakte-dialog, .raetsel-dialog, .konfrontation-dialog)) { padding: 0; place-items: stretch; grid-template-rows: minmax(0, 1fr); }
+.format-kompakt :is(.dokument-dialog, .mappe-dialog, .fallakte-dialog, .raetsel-dialog, .konfrontation-dialog) {
+  width: 100% !important; height: 100%; min-height: 0; max-height: none; border-radius: 0; }
+.format-kompakt :is(.dokument-dialog, .mappe-dialog, .fallakte-dialog, .raetsel-dialog, .konfrontation-dialog) .dialog-inhalt { flex: 1; }
+/* Feste Knopfleiste: bleibt beim Scrollen unten im Sheet stehen */
+.format-kompakt :is(.raetsel-leiste, .dokument-leiste) { position: sticky; bottom: -14px; z-index: 2; background: var(--flaeche); padding: 8px 0 14px; margin-bottom: -14px; }
+/* Scrollbereich im Sheet: ringsum 10 px Rand im Sheet, darin liegt sein Fokusring (die feste Leiste endet am
+   Scrollbereich und verdeckt ihn nicht); Fokus hält beim Scrollen Abstand zur festen Leiste */
+.format-kompakt :is(.raetsel-dialog, .konfrontation-dialog) .dialog-inhalt { margin: 0 10px 10px; padding: 10px 10px 0; }
+.format-kompakt :is(.raetsel-dialog, .konfrontation-dialog) .raetsel-leiste { bottom: 0; margin-bottom: 0; padding-bottom: 4px; }
+.format-kompakt .dialog-inhalt:has(.raetsel-leiste, .dokument-leiste) { scroll-padding: 4px 0 72px; }
+/* Jede Dialogebene eigener Stapelkontext: die feste Leiste eines Rätsels liegt nie über einem Dialog darüber (Hanne) */
+.dialog-huelle { isolation: isolate; }
+.format-kompakt .fallakte-dialog .dokument-leiste { background: var(--papier); }
+/* Bei offenem Dialog: Untertitel und Meldungen oben über dem Titel (die Knöpfe im Kopf bleiben frei), so bleibt die ganze Höhe für den Inhalt */
+.format-kompakt .buehne:has(.dialog-huelle) .untertitel { left: 8px; right: 240px; top: 4px; bottom: auto; width: auto; }
+.format-kompakt .buehne:has(.dialog-huelle) .toasts { left: 8px; top: 6px; bottom: auto; width: auto; max-width: calc(100% - 260px); transform: none; align-items: stretch; }
+.format-kompakt .buehne:has(.dialog-huelle) .untertitel-box { font-size: var(--t-klein); padding: 6px 12px; }
+/* Leiste mit Marke „Nach unten scrollen“ in einer Zeile */
+.format-kompakt .raetsel-leiste { display: flex; align-items: center; gap: var(--a3); }
+/* Unterlagen in einer Zeile, bei Bedarf seitlich wischen */
+/* 10 px Innenabstand: Platz für den Fokusring der Knöpfe im seitlich scrollenden Streifen */
+/* Oben nur 8 px über die Leiste hinaus (= ihr Innenabstand): Der Streifen ragt nicht über ihre Oberkante und fängt dort keine Tipps ab */
+.format-kompakt .raetsel-leiste .unterlagen { flex: 1; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 10px; margin: -8px -10px -10px; scroll-padding-inline: 10px 36px; }
+.format-kompakt .raetsel-leiste .unterlagen::-webkit-scrollbar { display: none; }
+.format-kompakt .raetsel-leiste .unterlagen { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
+.format-kompakt .raetsel-leiste .unterlagen .knopf { flex: none; white-space: nowrap; }
+.format-kompakt .raetsel-leiste > .knopf { order: 2; }
+/* Rätsel */
+.format-kompakt .raetsel-dialog .dialog-inhalt { gap: var(--a4); }
+.format-kompakt .raetsel-bild { width: 132px; height: 198px; }
+.format-kompakt .raetsel-koerper { gap: var(--a3); }
+.format-kompakt .raetsel-leiste > .knopf { min-width: 140px; }
+/* Zahlen- und Wertefelder: Tastenfeld rechts über die ganze Höhe, Aufgabe, Anzeige und Leiste links */
+.format-kompakt .raetsel-dialog:is(.typ-code, .typ-werte) .raetsel-koerper { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--a5); row-gap: var(--a3); align-content: start; }
+.format-kompakt .raetsel-dialog:is(.typ-code, .typ-werte) :is(.code-eingabe, .werte-eingabe) { display: contents; }
+.format-kompakt .raetsel-dialog:is(.typ-code, .typ-werte) .raetsel-koerper > *, .format-kompakt .raetsel-dialog:is(.typ-code, .typ-werte) :is(.anzeige, .buchstaben, .wertfelder) { grid-column: 1; }
+.format-kompakt .raetsel-dialog:is(.typ-code, .typ-werte) .tasten { grid-column: 2; grid-row: 1 / span 3; align-self: start; grid-template-columns: repeat(3, 60px); gap: 8px; }
+.format-kompakt .raetsel-dialog:is(.typ-code, .typ-werte) .raetsel-koerper > .raetsel-leiste { grid-column: 1 / -1; }
+.format-kompakt .raetsel-dialog:is(.typ-code, .typ-werte) :is(.taste, .taste-leer) { width: 60px; height: max(48px, var(--ziel)); font-size: var(--t-2); }
+.format-kompakt .raetsel-dialog .anzeige { margin-bottom: 0; min-height: 52px; padding: 6px 0 6px .4em; }
+/* Niedrig (z. B. 667 × 320): flachere Anzeige und engere Zeilen, damit drei Tastenreihen ganz über der festen Leiste stehen */
+.niedrig .raetsel-dialog:is(.typ-code, .typ-werte) .raetsel-koerper { row-gap: 6px; }
+.niedrig .raetsel-dialog .anzeige { min-height: 38px; padding-block: 2px; }
+/* Buchstabenschloss: 9 Buchstaben je Zeile, ohne Türbild */
+.format-kompakt .format-alnum .raetsel-bild { display: none; }
+.format-kompakt .format-alnum .buchstaben { grid-template-columns: repeat(9, var(--ziel)); gap: 6px; justify-content: start; }
+.format-kompakt .format-alnum .buchstaben .taste { width: var(--ziel); height: var(--ziel); }
+/* Niedrig (Feedback 82): Alle Tasten ohne Scrollen antippbar. Zahlen- und Wertefelder: Tastenfeld mit 6 Spalten in
+   2 Reihen (1–6 / 7 8 9 0 ‹), die leere Taste entfällt */
+.niedrig .raetsel-dialog:is(.typ-code, .typ-werte):not(.format-alnum) .tasten { grid-template-columns: repeat(6, var(--ziel)); gap: 6px; }
+.niedrig .raetsel-dialog:is(.typ-code, .typ-werte):not(.format-alnum) :is(.taste, .taste-leer) { width: var(--ziel); height: var(--ziel); }
+.niedrig .raetsel-dialog:is(.typ-code, .typ-werte) .taste-leer { display: none; }
+/* Buchstabenschloss: eine Tastatur mit 10 Spalten (Ziffern, A–J, K–T, U–Z und ‹) rechts; Anzeige, Unterlagen und
+   PRÜFEN links daneben statt einer Leiste darunter */
+.niedrig .raetsel-dialog.format-alnum .raetsel-koerper { grid-template-columns: minmax(0, 1fr) repeat(10, var(--ziel)); grid-auto-rows: var(--ziel); gap: 5px; column-gap: 5px; }
+.niedrig .raetsel-dialog.format-alnum :is(.tasten, .buchstaben) { display: contents; }
+.niedrig .raetsel-dialog.format-alnum .raetsel-koerper :is(.taste, .taste-leer) { grid-column: auto; width: var(--ziel); height: var(--ziel); font-size: var(--t-2); }
+.niedrig .raetsel-dialog.format-alnum .taste[data-taste="loeschen"] { order: 1; }
+.niedrig .raetsel-dialog.format-alnum .anzeige { grid-column: 1; grid-row: 1; align-self: stretch; margin-right: var(--a3); font-size: var(--t-2); letter-spacing: .12em; }
+.niedrig .raetsel-dialog.format-alnum .raetsel-koerper > .raetsel-leiste { grid-column: 1; grid-row: 2 / span 3; position: static; margin: 0 var(--a3) 0 0; padding: 0;
+  flex-direction: column; align-items: stretch; justify-content: space-between; gap: 6px; background: none; }
+.niedrig .raetsel-dialog.format-alnum .raetsel-leiste .unterlagen { flex: none; margin: -10px; }
+.niedrig .raetsel-dialog.format-alnum .raetsel-leiste > .knopf { min-width: 0; }
+/* Platz für den Fokusring der untersten Tastenreihe im Scrollbereich */
+.niedrig .raetsel-dialog.format-alnum .dialog-inhalt { margin-bottom: 0; padding-bottom: 10px; }
+/* Auswahlkarten 2 × 2: Profil links, Name und Beschreibung rechts */
+.format-kompakt .auswahl { grid-template-columns: 1fr 1fr; gap: var(--a2); }
+.format-kompakt .auswahlkarte { display: grid; grid-template-columns: 44px 1fr; column-gap: 10px; row-gap: 2px; align-items: start; text-align: left; padding: 8px 12px; line-height: 1.3; }
+.format-kompakt .auswahlkarte .profil { grid-row: span 2; width: 44px; height: 38px; }
+.format-kompakt .craquele-karte img { aspect-ratio: auto; height: 92px; }
+.format-kompakt .klassifizieren { grid-template-columns: repeat(4, 1fr); gap: var(--a3); }
+/* Drehscheiben: − Scheibe + nebeneinander, Name darunter */
+.format-kompakt .drehscheiben { gap: 32px; padding: 0; }
+.format-kompakt .scheibe-rahmen { display: grid; grid-template-areas: "minus scheibe plus" ". name ."; align-items: center; gap: 6px 12px; }
+.format-kompakt .scheibe-rahmen [data-plus] { grid-area: plus; }
+.format-kompakt .scheibe-rahmen [data-minus] { grid-area: minus; }
+.format-kompakt .scheibe-rahmen .scheibe { grid-area: scheibe; width: 112px; height: 112px; }
+.format-kompakt .scheibe-rahmen .scheibe-name { grid-area: name; text-align: center; }
+/* Sicherungsfeld: Bedienteil über fast die ganze Bildbreite (die Prozent-Kästen im Bild wären zu klein) */
+:is(.format-kompakt, .format-hoch) .schalter-anzeige { left: 24% !important; top: 18% !important; width: 30% !important; height: 11% !important; }
+.angepasst .schalter-anzeige small { font-size: var(--t-mini); opacity: 1; }
+:is(.format-kompakt, .format-hoch) .schalter-anzeige b { font-size: var(--t-2); }
+:is(.format-kompakt, .format-hoch) .schalter-anzeige.heizt { padding: 2px 10px; }
+:is(.format-kompakt, .format-hoch) .thermo-wert { font-size: var(--t-2); }
+:is(.format-kompakt, .format-hoch) .schalter-knoepfe { left: auto !important; right: 2%; top: 18% !important; width: auto !important; }
+:is(.format-kompakt, .format-hoch) .schalter-feld { left: 2% !important; top: 31% !important; width: 96% !important; height: auto !important; padding: 8px; gap: 6px; }
+:is(.format-kompakt, .format-hoch) .kippschalter { padding: 3px 2px; }
+:is(.format-kompakt, .format-hoch) .kippschalter .hebel { height: 26px; }
+/* Konfrontation: ohne Scrollen des Sheets; nur die Beweiskarten scrollen, „Beweis vorlegen“ steht immer unten */
+.format-kompakt .konfrontation-dialog .dialog-inhalt { overflow: hidden; display: flex; flex-direction: column; padding-bottom: 12px; }
+.format-kompakt .konfrontation { flex: 1; min-height: 0; gap: var(--a2); }
+.format-kompakt .konf-buehne { flex: 1; min-height: 0; gap: var(--a5); grid-template-rows: minmax(0, 1fr); align-items: stretch; }
+.format-kompakt .konf-buehne > * { min-height: 0; }
+.format-kompakt .konfrontation .links { gap: var(--a3); min-height: 0; }
+.format-kompakt .konfrontation .sander { width: 80px; height: 80px; }
+.format-kompakt .behauptung { margin-top: 0; padding: 10px 14px; font-size: var(--t-klein); line-height: 1.4; }
+/* Satz zum Markieren: Stand und Aufgabe in einer Zeile, darunter die Sprechblase über die volle Breite; Wörter in
+   Fließtextgröße (Feedback 83) */
+.format-kompakt .konfrontation:has(.wort) { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); column-gap: var(--a5); row-gap: var(--a2); }
+.format-kompakt .konfrontation:has(.wort) .konf-buehne { display: contents; }
+.format-kompakt .konfrontation:has(.wort) .konf-stand { grid-column: 1; grid-row: 1; }
+.format-kompakt .konfrontation:has(.wort) .konf-stand li { width: 24px; }
+.format-kompakt .konfrontation:has(.wort) .beweisstapel { grid-column: 2; grid-row: 1; align-self: center; }
+.format-kompakt .konfrontation:has(.wort) .beweisstapel .aufgabe { font-size: var(--t-klein); }
+.format-kompakt .konfrontation:has(.wort) .links { grid-column: 1 / -1; grid-row: 2; min-height: 0; align-items: flex-start; }
+.format-kompakt .konf-buehne:has(.wort) .sander { width: 64px; height: 64px; }
+.format-kompakt .behauptung:has(.wort) { font-size: var(--t-text); line-height: 1.3; padding: 6px 12px; overflow: auto; max-height: 100%; }
+.format-kompakt .beweisstapel { min-height: 0; gap: var(--a2); }
+.format-kompakt .beweisstapel h3 { font-size: var(--t-text); }
+.format-kompakt .beweisstapel .aufgabe { margin-top: 0; font-size: var(--t-text); }
+.format-kompakt .beweisstapel .karten { flex: 1 1 auto; min-height: 0; max-height: none; }
+.format-kompakt .beweisstapel > .knopf { margin-top: 0; flex: none; }
+.format-kompakt .beweiswand { padding: 12px 14px; gap: var(--a3) var(--a4); }
+/* Dokumente, Fallakte, Admin-PC */
+.format-kompakt .papier { padding: 18px 22px; }
+.format-kompakt .personen { grid-template-columns: repeat(2, 1fr); gap: var(--a5); }
+.format-kompakt .fallakte-dialog .spurliste { grid-template-columns: 1fr; }
+/* Hanne */
+.format-kompakt .dialog-huelle:has(.hanne-dialog) { padding: 8px 16px; }
+.format-kompakt .hanne-dialog { width: min(640px, 100%); }
+.format-kompakt .hanne-dialog .dialog-inhalt { grid-template-columns: 96px 1fr; gap: var(--a4); overflow: auto; max-height: 100%; }
+.format-kompakt .hanne-figur .portraet { width: 88px; height: 88px; }
+.format-kompakt .hanne-spalte { padding-top: var(--a2); }
+.format-kompakt .knopf.stufe { padding-top: 12px; padding-bottom: 12px; }
+/* Gegenstand */
+.format-kompakt .gegenstand-dialog { width: min(640px, 100%); }
+.format-kompakt .gegenstand-dialog .dialog-inhalt { display: grid; grid-template-columns: 200px 1fr; gap: 0 var(--a5); align-items: start; }
+.format-kompakt .gegenstand-bild { height: 180px; grid-row: span 2; }
+.format-kompakt .gegenstand-bild img { max-height: 170px; }
+.format-kompakt .gegenstand-dialog .beschreibung { margin-top: 0; }
+
+/* Bildschirme */
+.format-kompakt .start-inhalt { left: 32px; width: 400px; gap: var(--a3); }
+.format-kompakt .start .logo { width: 320px; }
+.format-kompakt .untertitel-start { font-size: var(--t-text); margin: 0; }
+/* Karte so weit links wie möglich (höchstens 32 px Rand für die Etagenschilder); das Gebäude endet bei ca. 61 % der
+   Kartenbreite, rechts daneben liegt nur Himmel: dort steht die Statusspalte */
+.format-kompakt .fallpfad-karte { --karte-l: clamp(0px, var(--buehne-b) - 1280px * var(--szene-k), 32px); left: var(--karte-l); }
+.format-kompakt .fallpfad .etage { left: calc(6px - var(--karte-l)); padding: 1px 6px; }
+.format-kompakt .knoten { width: 48px; height: 48px; margin: -24px 0 0 -24px; }
+.format-kompakt .knoten .kreis svg.i { width: 24px; height: 24px; }
+.format-kompakt .knoten .name { padding: 2px 8px; }
+/* Schilder deckend: Weg und Nachbarknoten scheinen auf der kleinen Karte sonst durch */
+.angepasst .knoten:not(.aktiv) .name { background: rgb(7, 13, 26); }
+.format-kompakt .knoten .sterne svg.i { width: 14px; height: 14px; }
+/* Abstand Schild–Knoten: Platz für den Fokusring (Abstand 3 px + Breite 4 px) */
+.format-kompakt .knoten.schild-unten .name { top: calc(100% + var(--kante-gross) + 6px); }
+.format-kompakt .knoten.schild-oben .name { bottom: calc(100% + 12px); }
+/* Schmale Telefone: Die Etagenschilder lägen auf den Knoten; die Räume tragen ihre Namen selbst */
+@media (max-width: 720px) { .format-kompakt .fallpfad .etage { display: none; } }
+.format-kompakt .status-karte > .knopf.breit { padding-inline: 10px; letter-spacing: .02em; font-size: var(--t-klein); }
+.format-kompakt .status-karte { right: 16px; width: 248px; gap: var(--a3); }
+.format-kompakt .status-karte h2 { font-size: var(--t-1); }
+.format-kompakt .als-naechstes .kreis { width: 44px; height: 44px; }
+.format-kompakt .abschluss-karte { width: calc(100% - 48px); gap: var(--a1); }
+.format-kompakt .abschluss-karte h2 { font-size: var(--t-1); margin-top: 0; }
+.format-kompakt .abschluss-karte h3 { margin-top: var(--a2); }
+.format-kompakt .sterne.gross svg.i { width: 44px; height: 44px; }
+.format-kompakt .sterne.gross svg.i:nth-child(2) { width: 56px; height: 56px; margin-bottom: 8px; }
+.format-kompakt .bericht-bild .hintergrund { left: auto; right: 0; }
+.format-kompakt .bericht { left: 16px; width: min(560px, calc(100% - 32px)); max-height: calc(100% - 16px); overflow: auto; padding: 16px 24px; gap: var(--a1); }
+.format-kompakt .werte { margin: var(--a2) 0; }
+
+/* ---------- Niedrig: kleine Telefone quer, Safari-Leisten, Tableiste (logische Höhe unter 390 px, gemessen bis 288 px) ---------- */
+/* Rosette und Sicherungsfeld liegen über den Hotspots: Ihre Knöpfe sind in Bühnenpixeln gleich groß, das Bild ist
+   kleiner, so reichen sie in benachbarte Hotspots hinein */
+.angepasst .szene-ui:has(.rosette-pruefen, .rosettenfeld, .schalter-feld) { z-index: 1; }
+/* Rosette: PRÜFEN hängt mit der Oberkante unter der Plakette statt mittig auf 83,5 %. Der Knopf ist mit Touch höher
+   als am Desktop und verdeckte auf niedrigen Telefonen die Mitte der Plakette (Hotspot „plakette“, 874 × 292) */
+.angepasst .rosette-pruefen { top: 80.5% !important; transform: translate(-50%, 0); }
+/* Sicherungsfeld: Anzeige und Knöpfe rechts neben dem Bild (über „Fallakte“), das Feld selbst rückt nach oben */
+.niedrig.seitenrand .schalter-anzeige { left: calc(100% + 12px) !important; top: 62px !important; width: calc(var(--szene-x) - 24px) !important; height: 38px !important; gap: 0; }
+.niedrig.seitenrand .schalter-knoepfe { left: calc(100% + 12px) !important; right: auto; top: 106px !important; width: calc(var(--szene-x) - 24px) !important;
+  flex-direction: column; align-items: stretch; gap: 6px; }
+.niedrig.seitenrand .schalter-knoepfe .knopf { line-height: 1.1; padding-block: 4px; text-wrap: balance; }
+/* Das Feld rückt nach oben; links bleibt es frei von „Zurück“ (Knopf endet bei ca. 124 Bühnenpixeln) */
+.niedrig.seitenrand .schalter-feld { top: 66px !important; --feld-l: max(2%, calc(132px - var(--szene-x))); left: var(--feld-l) !important; width: calc(98% - var(--feld-l)) !important; }
+/* Überlast heizt: Das Thermometer ist höher, es steht links unter „Zurück“ */
+.niedrig.seitenrand .schalter-anzeige.heizt { left: calc(12px - var(--szene-x)) !important; top: 122px !important; height: auto !important; padding: 6px 10px; }
+/* Ohne breiten Rand (Szene fast so breit wie die Bühne, z. B. 667 × 320): Anzeige und Knöpfe links unter „Zurück“,
+   das Feld rechts daneben ab der Spielleiste */
+.niedrig:not(.seitenrand) .schalter-feld { top: 66px !important; --feld-l: max(2%, calc(132px - var(--szene-x))); left: var(--feld-l) !important; width: calc(98% - var(--feld-l)) !important; height: auto !important; padding: 8px; gap: 6px; }
+.niedrig:not(.seitenrand) .schalter-anzeige { left: calc(12px - var(--szene-x)) !important; top: 124px !important; width: 112px !important; height: 34px !important; gap: 0; white-space: nowrap; }
+.niedrig:not(.seitenrand) .schalter-anzeige b { font-size: var(--t-text); }
+.niedrig:not(.seitenrand) .schalter-anzeige.heizt { height: auto !important; padding: 4px 8px; }
+.niedrig:not(.seitenrand) .schalter-knoepfe { left: calc(12px - var(--szene-x)) !important; right: auto; top: 166px !important; width: 112px !important;
+  flex-direction: column; align-items: stretch; gap: 6px; }
+.niedrig:not(.seitenrand) .schalter-knoepfe .knopf { line-height: 1.1; padding-block: 4px; padding-inline: 8px; text-wrap: balance; }
+/* Hannes Sprechblase: bei eingeklappter Leiste ganz unten neben dem Schalter, so bleibt die Bildmitte frei */
+.niedrig .sprechblase { bottom: 8px; left: 76px; }
+.niedrig .buehne:has(.inventar .slots:not([hidden])) .sprechblase { bottom: 74px; left: 12px; }
+/* Untertitel im Raum bei eingeklappter Leiste: unten zwischen Schalter und „Fallakte“ statt über der Bildmitte */
+.niedrig .buehne:not(:has(.inventar .slots:not([hidden]), .dialog-huelle, .bildschirm:not([hidden]))) .untertitel { bottom: 8px; left: 76px; right: 140px; width: auto; transform: none; }
+.niedrig .auswahlkarte { line-height: 1.25; padding-block: 6px; }
+.niedrig .start-inhalt { gap: var(--a2); }
+.niedrig .start .logo { width: 260px; }
+.niedrig .start-knoepfe .knopf:first-child { padding: 12px 28px; }
+.niedrig .untertitel-start { line-height: 1.3; }
+/* Fallpfad: Karte so groß, dass die Knoten (48 px) sich nicht berühren; oben und unten ist nur Himmel und Kai
+   angeschnitten (Höhe so gewählt, dass DG-Knoten und UG-Knoten samt Fokusring genau hineinpassen). Höchstens so groß,
+   dass Gebäude und Schilder (bis ca. 60 % der Breite + 130 px) links neben der Statusspalte bleiben. Die Statusspalte
+   ist 300 px breit, auf schmalen Telefonen bis 264 px schmaler */
+.niedrig .fallpfad { --status-b: clamp(264px, calc(var(--buehne-b) - 504px), 300px); }
+.niedrig .fallpfad-karte { --karte-h: min(calc((var(--buehne-h) - 62px) / .735), calc((var(--buehne-b) - var(--status-b) - 154px) * .945)); height: var(--karte-h); width: calc(var(--karte-h) / .5625);
+  top: calc(var(--buehne-h) / 2 - var(--karte-h) * .5175); }
+.niedrig .fallpfad .etage { display: none; }
+.niedrig .knoten[data-knoten="epilog"] { left: 60.2% !important; }
+.niedrig .knoten[data-knoten="epilog"] .name { left: calc(100% + 10px); top: 50%; transform: translateY(-50%); }
+.niedrig .knoten[data-knoten="R5"] .name { transform: translateX(-28%); }
+.niedrig .knoten[data-knoten="R4"] .name { right: auto; left: calc(100% + 10px); }
+.niedrig .status-karte { gap: var(--a2); width: var(--status-b); }
+.niedrig .status-karte > .knopf { margin-top: 0; }
+.niedrig .kennzahlen { gap: var(--a3); }
+.niedrig .kennzahlen dd small { white-space: nowrap; }
+.niedrig .als-naechstes .kreis { width: 40px; height: 40px; }
+.niedrig .status-karte h2 { font-size: var(--t-2); }
+.niedrig .fall-fortschritt { margin-top: 0; }
+.niedrig .kennzahlen dd { font-size: var(--t-text); }
+.niedrig .als-naechstes b { font-size: var(--t-text); }
+.niedrig .status-knoepfe { margin-top: 0; }
+/* Raumabschluss zweispaltig: links Sterne, Titel, Punkte und Weiter, rechts die Zusammenfassung */
+.niedrig .abschluss-karte { display: grid; grid-template-columns: 300px minmax(0, 1fr); grid-template-areas: "sterne h3" "h2 summe" "raum summe" "punkte summe" "weiter summe";
+  grid-template-rows: auto auto auto auto 1fr; align-content: center; justify-items: center; column-gap: var(--a5); row-gap: var(--a1); width: calc(100% - 48px); }
+.niedrig .abschluss-karte > .sterne { grid-area: sterne; }
+.niedrig .abschluss-karte > h2 { grid-area: h2; }
+.niedrig .abschluss-karte > .raumname { grid-area: raum; }
+.niedrig .abschluss-karte > h3 { grid-area: h3; margin: 0; align-self: end; justify-self: start; }
+.niedrig .abschluss-karte > .summe { grid-area: summe; text-align: left; align-self: start; }
+.niedrig .abschluss-karte > .punkte { grid-area: punkte; margin: var(--a1) 0; }
+.niedrig .abschluss-karte > .knopf { grid-area: weiter; align-self: start; min-width: 0; }
+/* Ermittlungsbericht zweispaltig: links Rang, rechts Kennzahlen und Knöpfe; Hanne bleibt rechts daneben sichtbar */
+.niedrig .bericht { display: grid; grid-template-columns: 1fr 1fr; grid-template-areas: "kopf kopf" "sterne werte" "titel werte" "text werte" "ueber werte" "knoepfe knoepfe";
+  width: min(720px, calc(100% - 32px)); column-gap: var(--a4); row-gap: var(--a1); align-items: center; padding: 12px 20px; }
+.niedrig .bericht .akte-kopf { grid-area: kopf; }
+.niedrig .bericht .sterne { grid-area: sterne; margin: 0; }
+.niedrig .bericht h2 { grid-area: titel; font-size: var(--t-2); }
+.niedrig .bericht .rang-text { grid-area: text; }
+.niedrig .bericht .ueberfuehrt { grid-area: ueber; justify-content: center; }
+.niedrig .bericht .werte { grid-area: werte; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(6, auto); row-gap: 4px; margin: 0; }
+.niedrig .bericht .bericht-knoepfe { grid-area: knoepfe; flex-wrap: nowrap; margin-top: var(--a1); }
+
+/* ---------- Tablet hoch ---------- */
+/* Spielleiste schmaler Formate: runde Knöpfe nie stauchen, Spurenbalken gibt nach */
+.angepasst .hud .knopf { flex: none; }
+.format-breit .hud .spuren .balken { width: 160px; }
+.format-hoch .hud { height: 76px; grid-template-columns: auto minmax(0, 1fr) auto; }
+.format-hoch .hud-mitte { justify-content: center; }
+.format-hoch .hud .raumname { max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.format-hoch .hud .spuren { min-width: 0; }
+.format-hoch .hud .spuren .balken { width: auto; flex: 1 1 140px; min-width: 64px; max-width: 160px; }
+.format-hoch .hud .punkte { display: none; }
+.format-hoch .inventar { top: calc(var(--szene-unten) + 16px); bottom: auto; flex-wrap: wrap; }
+.format-hoch .auswahlleiste { position: static; order: 5; flex-basis: 100%; max-width: none; }
+.format-hoch .banner-ebene { top: calc(var(--szene-y) + 12px); }
+.format-hoch .sprechblase { bottom: auto; top: calc(var(--szene-unten) + 104px); }
+.format-hoch .untertitel { bottom: 24px; width: calc(100% - 48px); }
+/* Im Raum steht der Untertitel direkt unter dem Inventar statt am unteren Rand (Feedback 85); mit Auswahlleiste
+   (zweite Inventarzeile) eine Zeile tiefer. In Dialogen und Bildschirmen bleibt er unten im freien Streifen. */
+.format-hoch .buehne:not(:has(.dialog-huelle, .bildschirm:not([hidden]))) .untertitel { bottom: auto; top: calc(var(--szene-unten) + 104px); }
+.format-hoch .buehne:has(.inventar .auswahlleiste):not(:has(.dialog-huelle, .bildschirm:not([hidden]))) :is(.untertitel, .sprechblase) { top: calc(var(--szene-unten) + 176px); }
+.format-hoch .toasts { top: calc(var(--szene-y) + 12px); }
+.format-hoch .dialog-huelle { padding: 24px 24px 96px; }
+.format-hoch .dialog { max-height: 100%; }
+.format-hoch .raetsel-dialog .dialog-inhalt { flex-direction: column; }
+.format-hoch .raetsel-bild { width: 100%; height: 220px; }
+.format-hoch .klassifizieren { grid-template-columns: repeat(2, 1fr); }
+.format-hoch .konf-buehne { grid-template-columns: 1fr; }
+.format-hoch .personen { grid-template-columns: repeat(2, 1fr); }
+/* Fallpfad hoch (Feedback 85): Karte so vergrößert, dass das Gebäude (ca. 9 % bis 62 % der Kartenbreite) die Breite
+   füllt und mittig steht; rechts läuft der Himmel aus dem Bild. Höchstens so hoch, dass der Status direkt darunter passt. */
+.format-hoch .fallpfad { overflow: hidden; --karte-h: min(calc(var(--buehne-b) / .7 * .5625), calc(var(--buehne-h) - 430px)); --karte-b: calc(var(--karte-h) / .5625); }
+.format-hoch .fallpfad-karte { top: 0; left: calc(var(--buehne-b) / 2 - var(--karte-b) * .355); width: var(--karte-b); height: var(--karte-h); }
+.format-hoch .fallpfad .etage { left: max(-36px, calc(8px - var(--buehne-b) / 2 + var(--karte-b) * .355)); padding: 1px 6px; }
+.format-hoch .knoten { width: 56px; height: 56px; margin: -28px 0 0 -28px; }
+.format-hoch .knoten .kreis svg.i { width: 28px; height: 28px; }
+.format-hoch .knoten .name { padding: 2px 8px; }
+.format-breit .status-karte { right: 24px; width: 320px; }
+.format-hoch .status-karte { top: calc(var(--karte-h) + 24px); bottom: auto; transform: none; left: 48px; right: 48px; width: auto; }
+.format-hoch .start-inhalt { left: 48px; right: 48px; top: auto; bottom: 64px; transform: none; width: auto; }
+.format-hoch .start::before { background: linear-gradient(0deg, rgba(7, 13, 26, .96) 0%, rgba(7, 13, 26, .86) 45%, rgba(7, 13, 26, .1) 75%); }
+.format-hoch .bericht { left: 48px; right: 48px; width: auto; top: auto; bottom: 48px; transform: none; }
+.format-hoch .bericht-bild .hintergrund { left: 0; width: 100%; object-fit: cover; -webkit-mask-image: none; mask-image: none; }
+
+/* Menü: Uhrzeit und Punkte (nur kompakt, dort nicht in der Spielleiste) */
+.menue-status { display: none; }
+:is(.format-kompakt, .format-hoch) .menue-status { display: flex; gap: var(--a5); align-items: center; margin: 0 0 var(--a3); font-size: var(--t-text); font-variant-numeric: tabular-nums; }
+:is(.format-kompakt, .format-hoch) .menue-status span { display: inline-flex; align-items: center; gap: 8px; }
+:is(.format-kompakt, .format-hoch) .menue-status svg.i { width: 22px; height: 22px; color: var(--gelb); }
+.format-hoch .craquele-karte img { aspect-ratio: auto; height: 200px; }
+.format-hoch :is(.zuordnung-zeile, .raster-zeile) { grid-template-columns: 136px 1fr; }
+.format-hoch .raster-zeile .chip-wahl { padding: 5px 10px; }
+
+/* Telefon quer: Menü und Einstellungen zweispaltig, damit nichts gescrollt werden muss */
+.format-kompakt .menue-dialog { width: 640px; }
+.format-kompakt .menue-liste { display: grid; grid-template-columns: 1fr 1fr; gap: var(--a2) var(--a3); }
+.format-kompakt .menue-liste > :first-child { grid-column: 1 / -1; }
+.format-kompakt .menue-liste > :last-child:nth-child(even) { grid-column: 1 / -1; }
+.format-kompakt .einstellungen-dialog { width: 760px; }
+.format-kompakt .einstellungen-dialog .dialog-inhalt { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--a6); align-items: center; }
+.format-kompakt .einstellungen-dialog .einstellung { margin: 4px 0; }
+.format-kompakt .einstellungen-dialog .einstellung .regler { width: 150px; }
+.format-kompakt .einstellungen-dialog :is(.aktionen, .tastenhilfe) { grid-column: 1 / -1; margin-top: var(--a1); }
+
+/* Tablet quer: Einlieferungen ohne Scrollen. Spalten mit fester Aufteilung (minmax(0, …)), damit umbrechende Zeilen
+   die Spalten nicht verschieben (feste Breiten, auch für das Konto); der Einlieferer bekommt den Rest */
+:is(.format-breit, .format-klassisch.angepasst) .vertrag { grid-template-columns: 22px 42px 154px minmax(0, 1fr) 114px 208px; column-gap: 6px; }
+/* Zeilen dichter (Ausnahme dichte Spielwelt-Elemente: 30 px hoch, 10 px Abstand, ein 44-px-Kreis trifft keinen Nachbarn) */
+:is(.format-breit, .format-klassisch.angepasst) .vertrag:not(.kopf) { min-height: calc(30px / var(--s, 1)); margin-bottom: 6px; padding-block: 2px; }
+:is(.format-breit, .format-klassisch.angepasst) .vertrag.kopf { min-height: 0; padding-block: 0; }
+:is(.format-breit, .format-klassisch.angepasst) .raetsel-koerper:has(.vertrag) { gap: var(--a3); }
+
+/* Dunkler Hof um den Ring über Bildern: Der Ring ist auf skalierten Bühnen breiter (ganze Pixel), der Hof wächst mit,
+   damit er außen am Ring bleibt (z. B. Fallpfad-Knoten vor der hellen Saalwand) */
+html:not(.eingabe-zeiger).angepasst :is(.szene, .zurueck-ebene, .hud, .inventar, .fallpfad, .sequenz, .start, .abschluss-karte) :focus-visible:not(.hotspot) {
+  box-shadow: 0 var(--kante) 0 var(--k, transparent), 0 0 0 16px var(--nacht-950);
+}

@@ -1,0 +1,16 @@
+# Abhängigkeiten und Umgebungen (wiederherstellbar)
+node_modules/
+tts/.venv/
+tts/roh/
+tts/*.log
+
+# Testausgaben (werden von den Tests erzeugt)
+testausgabe/
+
+# Lokale Werkzeug-Einstellungen
+.claude/
+
+# System und Caches
+.DS_Store
+__pycache__/
+*.pyc

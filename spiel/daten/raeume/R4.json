@@ -1,0 +1,212 @@
+{
+  "id": "R4",
+  "name": "Sicherheitszentrale",
+  "etage": "UG",
+  "icon": "raum-zentrale",
+  "uhrzeit": "04:00",
+  "bilder": [
+    {"wenn": ["flag:strom", "!geloest:R4_P4|item:I_ZUTRITT"], "bild": "R4_MAIN_POWER_OHNE_AUSDRUCK"},
+    {"wenn": "flag:strom", "bild": "R4_MAIN_POWER"},
+    {"wenn": "!geloest:R4_P4|item:I_ZUTRITT", "bild": "R4_MAIN_DARK_OHNE_AUSDRUCK"},
+    {"bild": "R4_MAIN_DARK"}
+  ],
+  "ziel": "R4_GOAL",
+  "einstieg": [{"setze": "r4_eingetreten"}, {"sequenz": "R4_EINSTIEG"}, {"sage": ["R4_GOAL", "R4_BERND_PHONE"]}],
+  "pflichtspuren": [
+    {"wenn": "geloest:R4_P1", "name": "UI_SPUR_NOTSTROM"},
+    {"wenn": "geloest:R4_P2", "name": "UI_SPUR_KARTE"},
+    {"wenn": "geloest:R4_P3", "name": "UI_SPUR_WLAN"},
+    {"wenn": "geloest:R4_P4", "name": "UI_SPUR_ZEITLEISTE"}
+  ],
+  "raetsel": ["R4_P1", "R4_P2", "R4_P3", "R4_P4"],
+  "tuer": "R4_T",
+  "tuer_name": "UI_TUER_SAAL",
+  "abschluss": {"sage": ["R4_OUTRO_01", "R4_OUTRO_02"], "zusammenfassung": "UI_SUMME_R4"},
+  "hotspots": [
+    {
+      "id": "sicherung",
+      "name": "Sicherungsfeld",
+      "x": 1.5,
+      "y": 37,
+      "b": 12.5,
+      "h": 25,
+      "aktionen": [{"nah": "R4_SICHERUNGSFELD"}]
+    },
+    {
+      "id": "usv",
+      "name": "Notstromanlage (USV)",
+      "x": 10,
+      "y": 61,
+      "b": 11.5,
+      "h": 30,
+      "aktionen": [{"sage": ["R4_LOOK_USV"]}]
+    },
+    {
+      "id": "server",
+      "name": "Serverschrank",
+      "x": 21.5,
+      "y": 25,
+      "b": 11.5,
+      "h": 66,
+      "aktionen": [{"nah": "R4_SERVER"}]
+    },
+    {
+      "id": "notlicht",
+      "name": "Notlicht",
+      "x": 47.5,
+      "y": 12.5,
+      "b": 11,
+      "h": 9,
+      "aktionen": [{"sage": ["R4_LOOK_NOTLICHT"]}]
+    },
+    {
+      "id": "monitore",
+      "name": "Monitorwand",
+      "x": 35,
+      "y": 25,
+      "b": 41,
+      "h": 28,
+      "aktionen": [{"sage": ["R4_LOOK_MONITORE"]}]
+    },
+    {
+      "id": "adminpc",
+      "name": "Admin-PC",
+      "x": 44.5,
+      "y": 53.5,
+      "b": 15,
+      "h": 20,
+      "aktionen": [
+        {"wenn": "flag:strom", "dann": [{"nah": "R4_ADMINPC"}], "sonst": [{"sage": ["R4_LOOK_PC", "R4_LOOK_NOPOWER"]}]}
+      ]
+    },
+    {
+      "id": "kartenleser",
+      "name": "Kartenleser",
+      "x": 38,
+      "y": 62.5,
+      "b": 6,
+      "h": 9.5,
+      "aktionen": [
+        {
+          "wenn": "flag:strom",
+          "dann": [{"sage": ["R4_LOOK_LESER"]}],
+          "sonst": [{"sage": ["R4_LOOK_LESER", "R4_LOOK_NOPOWER"]}]
+        }
+      ],
+      "benutzen": {
+        "I_G07": [{"wenn": "flag:strom", "dann": [{"loese": "R4_P2"}], "sonst": [{"sage": ["R4_LOOK_NOPOWER"]}]}]
+      }
+    },
+    {
+      "id": "drucker",
+      "name": "Drucker",
+      "x": 62.5,
+      "y": 58.5,
+      "b": 11.5,
+      "h": 14,
+      "aktionen": [
+        {
+          "wenn": "geloest:R4_P4",
+          "dann": [{"dokument": "D_ZUTRITT"}],
+          "sonst": [
+            {"wenn": "flag:strom", "dann": [{"meldung": "UI_DRUCKER_LEER"}], "sonst": [{"sage": ["R4_LOOK_NOPOWER"]}]}
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pinnwand",
+      "name": "Pinnwand",
+      "x": 81.5,
+      "y": 36,
+      "b": 17,
+      "h": 30,
+      "aktionen": [
+        {"wenn": "optional:R4_WACHBUCH", "dann": [{"dokument": "D_WACHBUCH"}], "sonst": [{"optional": "R4_WACHBUCH"}]}
+      ]
+    }
+  ],
+  "ansichten": {
+    "R4_SICHERUNGSFELD": {
+      "bild": "R4_SICHERUNGSFELD",
+      "beim_oeffnen": [{"sage_einmal": "R4_LOOK_SICHERUNG"}],
+      "hotspots": [],
+      "overlays": [
+        {"typ": "schalter", "raetsel": "R4_P1", "anzeige": [40.2, 22.2, 22.8, 13.6], "feld": [29.2, 45.9, 46.4, 27.6]}
+      ]
+    },
+    "R4_SERVER": {
+      "bild": "R4_SERVER",
+      "hotspots": [
+        {
+          "id": "aufkleber",
+          "name": "Gelber Aufkleber",
+          "x": 66,
+          "y": 25.5,
+          "b": 17,
+          "h": 28.5,
+          "aktionen": [{"sage": ["R4_LOOK_SERVER"]}]
+        }
+      ],
+      "overlays": [
+        {"typ": "text", "x": 71.2, "y": 42.5, "b": 7.6, "h": 8, "stil": "aufkleber", "text": "UI_AUFKLEBER_SERVER"}
+      ]
+    },
+    "R4_ADMINPC": {
+      "versatz": 50,
+      "bild": "R4_ADMINPC",
+      "beim_oeffnen": [{"sage_einmal": "R4_LOOK_PC"}],
+      "hotspots": [
+        {
+          "id": "bildschirm",
+          "name": "Protokolle",
+          "x": 22,
+          "y": 20.5,
+          "b": 47,
+          "h": 51,
+          "aktionen": [
+            {"setze": "protokolle_gesehen"},
+            {
+              "mappe": {
+                "titel": "UI_ADMIN_TITEL",
+                "dokumente": ["D_ZUTRITT", "D_ALARME", "D_WAECHTER", "D_WLAN"],
+                "knoepfe": [
+                  {"text": "UI_WLAN_ZUORDNEN", "wenn": "!geloest:R4_P3", "aktionen": [{"raetsel": "R4_P3"}]},
+                  {"text": "UI_ZEITLEISTE_AUSWERTEN", "wenn": "!geloest:R4_P4", "aktionen": [{"raetsel": "R4_P4"}]}
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "drucker",
+          "name": "Drucker",
+          "x": 70,
+          "y": 40,
+          "b": 28,
+          "h": 38,
+          "aktionen": [
+            {
+              "wenn": "geloest:R4_P4",
+              "dann": [{"dokument": "D_ZUTRITT"}, {"dokument": "D_WLAN"}],
+              "sonst": [{"meldung": "UI_DRUCKER_LEER"}]
+            }
+          ]
+        },
+        {
+          "id": "kartenleser",
+          "name": "Kartenleser",
+          "x": 60.5,
+          "y": 79,
+          "b": 15.5,
+          "h": 11,
+          "aktionen": [{"sage": ["R4_LOOK_LESER"]}],
+          "benutzen": {"I_G07": [{"loese": "R4_P2"}]}
+        }
+      ],
+      "overlays": [
+        {"typ": "text", "x": 24.8, "y": 25.2, "b": 41.2, "h": 39.5, "stil": "admin", "text": "UI_ADMIN_START"}
+      ]
+    }
+  }
+}

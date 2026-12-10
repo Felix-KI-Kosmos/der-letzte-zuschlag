@@ -1,0 +1,89 @@
+{
+  "I_TASCHENLAMPE": {
+    "name": "Taschenlampe",
+    "typ": "werkzeug",
+    "bild": "I_TASCHENLAMPE",
+    "beschreibung": "UI_ITEM_TASCHENLAMPE"
+  },
+  "I_BRIEFOEFFNER": {
+    "name": "Brieföffner",
+    "typ": "werkzeug",
+    "bild": "I_BRIEFOEFFNER",
+    "beschreibung": "R1_LOOK_BRIEFOEFFNER"
+  },
+  "I_PRISMA": {
+    "name": "Kristallprisma",
+    "typ": "beweis",
+    "bild": "I_PRISMA",
+    "beschreibung": "R1_LOOK_PRISMA",
+    "rueckseite": "R1_LOOK_PRISMA_GRAVUR",
+    "rueckseite_text": "UI_GRAVUR"
+  },
+  "I_NOTIZBUCH": {
+    "name": "Konrads Notizbuch",
+    "typ": "beweis",
+    "bild": "I_NOTIZBUCH",
+    "beschreibung": "UI_ITEM_NOTIZBUCH",
+    "dokument": "D_NOTIZBUCH"
+  },
+  "I_G07": {"name": "Gästekarte G-07", "typ": "beweis", "bild": "I_G07", "beschreibung": "R1_FOUND_G07"},
+  "I_EMAIL": {
+    "name": "E-Mail-Entwurf (Ausdruck)",
+    "typ": "beweis",
+    "bild": "I_EMAIL",
+    "beschreibung": "UI_ITEM_EMAIL",
+    "dokument": "D_EMAIL"
+  },
+  "I_FOTO_2011": {
+    "name": "Foto Konrad und Miriam",
+    "typ": "optional",
+    "bild": "FOTO_2011",
+    "beschreibung": "R1_OPT_FOTO",
+    "dokument": "D_FOTO_2011"
+  },
+  "I_BLEISTIFT": {"name": "Bleistift", "typ": "werkzeug", "bild": "I_BLEISTIFT", "beschreibung": "R2_LOOK_BLEISTIFT"},
+  "I_UVLAMPE": {"name": "UV-Lampe", "typ": "werkzeug", "bild": "I_UVLAMPE", "beschreibung": "R2_LOOK_UV"},
+  "I_RFA": {
+    "name": "RFA-Befund Los 47",
+    "typ": "beweis",
+    "bild": "I_RFA",
+    "beschreibung": "UI_ITEM_RFA",
+    "dokument": "D_RFA_BEFUND"
+  },
+  "I_VISITENKARTE": {
+    "name": "Visitenkarte Henrik Lund",
+    "typ": "optional",
+    "bild": "I_VISITENKARTE",
+    "beschreibung": "R2_OPT_VISITENKARTE",
+    "dokument": "D_VISITENKARTE"
+  },
+  "I_PROVENIENZ": {
+    "name": "Provenienzbrief (gefälscht)",
+    "typ": "beweis",
+    "bild": "I_PROVENIENZ",
+    "beschreibung": "UI_ITEM_PROVENIENZ",
+    "dokument": "D_PROVENIENZ"
+  },
+  "I_CVR": {"name": "CVR-Auszug", "typ": "beweis", "bild": "I_CVR", "beschreibung": "R3_LOOK_CVR", "dokument": "D_CVR"},
+  "I_DOSSIER": {
+    "name": "Dossier Sander–Lund",
+    "typ": "beweis",
+    "bild": "I_DOSSIER",
+    "beschreibung": "UI_ITEM_DOSSIER",
+    "dokument": "D_DOSSIER"
+  },
+  "I_ZUTRITT": {
+    "name": "Zutrittsprotokoll (Ausdruck)",
+    "typ": "beweis",
+    "bild": "I_ZUTRITT",
+    "beschreibung": "UI_ITEM_ZUTRITT",
+    "dokument": "D_ZUTRITT"
+  },
+  "I_WLAN": {
+    "name": "WLAN-Protokoll (Ausdruck)",
+    "typ": "beweis",
+    "bild": "I_WLAN",
+    "beschreibung": "UI_ITEM_WLAN",
+    "dokument": "D_WLAN"
+  }
+}

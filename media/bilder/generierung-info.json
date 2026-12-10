@@ -1,0 +1,28 @@
+{
+  "revision": 3,
+  "datum": "2026-12-09",
+  "werkzeug": "Built-in image_gen",
+  "stil": "A cohesive premium 2D illustrated detective adventure, in a friendly, rounded, geometric character language, but with the richer environmental detail of the ORIGINAL references. Medium-high controlled detail, readable large shapes plus carefully selected secondary details. Crisp rounded contours, clean layered cel shading with 3 tonal values per material, restrained soft transitions within light pools. Tangible wood, brass, brick, cloth, glass and paper through designed bevels, seams, folds, edge wear and sparse texture marks, never photographic microtexture. Consistent warm amber key light and cool navy/teal shadows; navy #14213D, teal #2EC4C9, amber #FFB020, brick red, cream #F7F1E3, muted violet. Luminous but matte, dimensional 2D illustration. No 3D rendering, no photorealism, no painterly realism, no ultra-minimal flat pictograms. Adult believable cartoon characters with expressive oval eyes, rounded forms, distinctive hair and age details. One coherent art director, same contour softness, tonal range, material vocabulary and level of finish across the whole game. NO readable text, numbers, codes, logos or watermark. Blank UI overlay areas stay blank.",
+  "anzahl": 83,
+  "neu_generiert": 73,
+  "beibehalten": 10,
+  "stilreferenzen": [
+    "P_HANNE.png",
+    "R1_MAIN.png",
+    "I_BRIEFOEFFNER.png"
+  ],
+  "archive": [
+    "../bilder-v1-archiv",
+    "../bilder-v2-archiv"
+  ],
+  "prompts": "generierung-prompts.json",
+  "qualitaetspruefung": {
+    "bericht": "pruefbericht.json",
+    "sichtkontrolle": "Alle Illustrationen in Kontaktbögen, kritische Ansichten zusätzlich einzeln geprüft.",
+    "vollstaendigkeit": "83/83",
+    "gepruefte_transparente_bilder": 24,
+    "fehler": 0,
+    "galerie_links": "Alle vorhanden",
+    "revisionsvergleich": "73/73 gegenüber Revision 2 geändert"
+  }
+}

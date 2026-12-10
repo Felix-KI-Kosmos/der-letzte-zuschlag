@@ -1,0 +1,129 @@
+/* Vollbild-Bildschirme */
+.bildschirm > section { position: absolute; inset: 0; }
+.hintergrund { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* ---------- Start: Logo und Knöpfe links auf der ruhigen Himmelfläche, das Gebäude bleibt frei ---------- */
+.start .hintergrund { filter: brightness(.8); }
+.start::before { content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(90deg, rgba(7, 13, 26, .94) 0%, rgba(7, 13, 26, .82) 30%, rgba(7, 13, 26, .2) 52%, rgba(7, 13, 26, 0) 64%); }
+.start-inhalt { position: absolute; z-index: 2; left: 80px; top: 50%; transform: translateY(-50%); width: 460px; display: flex; flex-direction: column; align-items: flex-start; gap: var(--a4); }
+.start .logo { width: 420px; margin-left: -6px; }
+.untertitel-start { font-size: var(--t-2); color: var(--text-hell); margin: -4px 0 var(--a3); }
+.start-knoepfe { display: flex; gap: var(--a3); flex-wrap: wrap; }
+.start-knoepfe .knopf:first-child { min-width: 220px; padding: 18px 32px; }
+.ton-hinweis { display: flex; align-items: center; gap: 8px; color: var(--text-gedimmt); font-size: var(--t-klein); margin-top: var(--a2); }
+.ton-hinweis svg.i { width: 20px; height: 20px; color: var(--gelb); }
+.start-links { display: flex; gap: var(--a2); margin-left: -10px; }
+
+/* ---------- Fallpfad ---------- */
+.fallpfad { background: var(--nacht-900); }
+.fallpfad-karte { position: absolute; left: 0; top: 0; width: 100%; height: 100%; }
+.angepasst .fallpfad-karte { left: var(--szene-x); top: var(--szene-y); width: calc(1280px * var(--szene-k)); height: calc(720px * var(--szene-k)); }
+/* Bild (3:2, links bündig) endet bei ca. 1080 px: rechter Rand läuft weich in den Hintergrund aus */
+.fallpfad .gebaeude { position: absolute; left: 0; top: 0; height: 100%; width: auto; opacity: .92;
+  -webkit-mask-image: linear-gradient(to right, black 70%, transparent 96%); mask-image: linear-gradient(to right, black 70%, transparent 96%); }
+.fallpfad .etage { position: absolute; left: 12px; transform: translateY(-50%); font-size: var(--t-mini); font-weight: 800; color: var(--text-hell); background: rgba(7, 13, 26, .82); border-radius: var(--r-mini); padding: 2px 8px; }
+.fallpfad svg.weg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; stroke: rgba(244, 246, 251, .7); }
+/* Station: runder 3D-Knopf, Namensschild mit Sternen an einer festen Seite (KNOTEN in bildschirme.js) */
+.knoten { position: absolute; width: 76px; height: 76px; margin: -38px 0 0 -38px; padding: 0; border: 0; border-radius: 50%; background: none; color: inherit; cursor: pointer; }
+.knoten .kreis {
+  position: absolute; inset: 0; border-radius: 50%; display: grid; place-items: center;
+  background: var(--nacht-600); color: var(--text-gedimmt); box-shadow: 0 var(--kante-gross) 0 var(--nacht-950); transition: transform var(--kurz), box-shadow var(--kurz);
+}
+.knoten .kreis svg.i { width: 38px; height: 38px; }
+.knoten:active .kreis { transform: translateY(var(--kante-gross)); box-shadow: 0 0 0 var(--nacht-950); }
+.knoten.geloest .kreis { background: var(--gruen); color: var(--nacht-900); box-shadow: 0 var(--kante-gross) 0 var(--gruen-kante); }
+.knoten.aktiv .kreis { background: var(--gelb); color: var(--nacht-800); box-shadow: 0 var(--kante-gross) 0 var(--gelb-kante); animation: puls 2s ease-in-out infinite; }
+.knoten.gesperrt { cursor: not-allowed; }
+.knoten .name {
+  position: absolute; display: flex; flex-direction: column; align-items: center; gap: 1px; white-space: nowrap;
+  font-size: var(--t-mini); font-weight: 900; line-height: 1.2; color: var(--text-hell); background: rgba(7, 13, 26, .9); border-radius: var(--r-feld); padding: 4px 10px;
+}
+.knoten.gesperrt .name { color: var(--text-gedimmt); }
+/* „Du bist hier“: das Schild der aktiven Station ist gelb gefüllt */
+.knoten.aktiv .name { background: var(--gelb); color: var(--nacht-900); box-shadow: 0 3px 0 var(--gelb-kante); }
+.knoten .sterne { display: flex; gap: 2px; color: var(--gelb); }
+.knoten .sterne svg.i { width: 16px; height: 16px; }
+.knoten.schild-unten .name { top: calc(100% + var(--kante-gross) + 6px); left: 50%; transform: translateX(-50%); }
+.knoten.schild-oben .name { bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%); }
+.knoten.schild-rechts .name { left: calc(100% + 10px); top: 50%; transform: translateY(-50%); }
+.knoten.schild-links .name { right: calc(100% + 10px); top: 50%; transform: translateY(-50%); }
+.sterne svg.i.leer { color: var(--nacht-500); }
+
+/* Statusspalte rechts: kein Kasten, Hierarchie über Größe */
+.status-karte { position: absolute; right: 56px; top: 50%; transform: translateY(-50%); width: 340px; display: flex; flex-direction: column; gap: var(--a5); }
+.status-karte h2 { font-size: var(--t-titel); font-weight: 900; line-height: 1.05; }
+.fall-fortschritt { display: flex; align-items: center; gap: var(--a3); margin-top: calc(-1 * var(--a3)); }
+.fall-fortschritt .balken { flex: 1; }
+.fall-fortschritt b { font-size: var(--t-2); font-variant-numeric: tabular-nums; }
+.kennzahlen { display: flex; gap: var(--a5); margin: 0; }
+.kennzahlen > div { display: flex; align-items: center; gap: var(--a2); }
+.kennzahlen dt svg.i { width: 26px; height: 26px; color: var(--gelb); display: block; }
+.kennzahlen .violett dt svg.i { color: var(--violett-text); }
+.kennzahlen dd { margin: 0; font-size: var(--t-2); font-weight: 900; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.kennzahlen dd small { display: block; font-size: var(--t-mini); font-weight: 800; color: var(--text-gedimmt); }
+.als-naechstes { display: flex; align-items: center; gap: var(--a4); }
+.als-naechstes .kreis { width: 56px; height: 56px; border-radius: 50%; background: var(--gelb); color: var(--nacht-800); display: grid; place-items: center; flex: none; box-shadow: 0 var(--kante) 0 var(--gelb-kante); }
+.als-naechstes .kreis svg.i { width: 30px; height: 30px; }
+.als-naechstes b { display: block; font-size: var(--t-2); line-height: 1.2; }
+.als-naechstes span { color: var(--text-gedimmt); font-size: var(--t-klein); }
+.status-karte > .knopf { margin-top: var(--a1); }
+/* Große Schrift: breitere Statusspalte, damit „ZUM ERMITTLUNGSBERICHT“ einzeilig bleibt (Knopftexte brechen nie um) */
+.text-gross .status-karte { width: 380px; right: 40px; }
+.status-karte > .knopf { white-space: nowrap; }
+.status-knoepfe { display: flex; gap: var(--a3); align-items: center; margin-top: calc(-1 * var(--a2)); }
+
+/* ---------- Sequenzen ---------- */
+.sequenz { background: var(--nacht-950); cursor: pointer; outline: none; }
+.sequenz-bild { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.sequenz-bild.einblenden { animation: einblenden 500ms; }
+.sequenz-kopf { position: absolute; left: 20px; top: 18px; display: flex; gap: 10px; align-items: center; background: rgba(7, 13, 26, .9); border-radius: var(--r-feld); padding: 6px 14px 6px 6px; font-size: var(--t-klein); }
+.chip.uhr { --c: var(--gelb); margin: 0; font-variant-numeric: tabular-nums; }
+.ueberspringen { position: absolute; right: 20px; top: 16px; }
+
+/* ---------- Raumabschluss: Belohnungsmoment direkt auf dem abgedunkelten Raumbild ---------- */
+.abschluss .hintergrund { filter: brightness(.3) blur(3px); transform: scale(1.03); }
+.abschluss-karte { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 680px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: var(--a2); }
+.abschluss-karte h2 { font-size: var(--t-titel); font-weight: 900; color: var(--gruen-text); line-height: 1.1; margin-top: var(--a2); animation: von-unten var(--lang) var(--feder) 300ms both; }
+.abschluss-karte .raumname { color: var(--text-gedimmt); font-size: var(--t-text); }
+.abschluss-karte h3 { margin-top: var(--a4); font-size: var(--t-2); font-weight: 900; color: var(--gelb); }
+.abschluss-karte .summe { font-size: var(--t-text); line-height: 1.55; max-width: 620px; }
+.abschluss-karte .punkte { display: flex; align-items: center; gap: 8px; font-size: var(--t-text); margin: var(--a2) 0 var(--a3); }
+.abschluss-karte .punkte svg.i { width: 24px; height: 24px; color: var(--gelb); }
+.abschluss-karte .knopf { min-width: 240px; }
+.sterne.gross { display: flex; justify-content: center; align-items: flex-end; gap: 12px; color: var(--gelb); }
+.sterne.gross svg.i { width: 64px; height: 64px; animation: ploppen 460ms var(--feder) both; }
+.sterne.gross svg.i:nth-child(2) { width: 84px; height: 84px; margin-bottom: 14px; animation-delay: 160ms; }
+.sterne.gross svg.i:nth-child(3) { animation-delay: 320ms; }
+.konfetti { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.konfetti i { position: absolute; top: -20px; width: 12px; height: 18px; border-radius: 3px; background: var(--farbe); animation: konfetti 1.5s ease-in forwards; }
+@keyframes konfetti { to { transform: translateY(780px) rotate(540deg); } }
+
+/* ---------- Ermittlungsbericht: Hanne rechts im Bild frei, das Aktenblatt links daneben ---------- */
+.bericht-bild { background: var(--nacht-900); }
+.bericht-bild .hintergrund { left: 230px; width: auto; height: 100%; object-fit: initial;
+  -webkit-mask-image: linear-gradient(to right, transparent 0, black 16%); mask-image: linear-gradient(to right, transparent 0, black 16%); }
+.bericht { position: absolute; left: 48px; top: 50%; transform: translateY(-50%); width: 500px; padding: 28px 32px 24px; text-align: center;
+  background: var(--papier); color: var(--tinte); border-radius: var(--r-aussen); box-shadow: 0 var(--kante-gross) 0 var(--papier-kante);
+  display: flex; flex-direction: column; align-items: center; gap: var(--a2); animation: von-unten var(--lang) var(--feder); }
+.bericht .akte-kopf { font: 700 var(--t-klein)/1.3 var(--schreibmaschine); color: var(--papier-tinte-2); }
+.bericht .sterne.gross { margin: var(--a2) 0 var(--a1); }
+.bericht .sterne svg.i.leer { color: var(--papier-kante); }
+.bericht h2 { font-size: var(--t-1); font-weight: 900; line-height: 1.15; }
+.bericht .rang-text { font-size: var(--t-klein); line-height: 1.45; }
+.bericht .ueberfuehrt { display: flex; align-items: center; gap: 8px; font-size: var(--t-klein); color: var(--gruen-tinte); }
+.bericht .ueberfuehrt svg.i { width: 22px; height: 22px; }
+/* Kennzahlen als ein gegliederter Block: eine Zeile, jede Spalte Symbol – Zahl – Beschriftung, alle Zahlen auf einer Grundlinie */
+.werte { display: grid; grid-template-columns: repeat(4, 1fr); grid-template-rows: auto auto auto; width: 100%; column-gap: var(--a2); margin: var(--a3) 0 var(--a4); }
+.werte .wert { display: grid; grid-row: span 3; grid-template-rows: subgrid; justify-items: center; row-gap: 4px; text-align: center; }
+.werte .wert .scheibchen { width: 36px; height: 36px; box-shadow: 0 3px 0 var(--k); }
+.werte .wert b { font-size: var(--t-2); line-height: 1.1; font-variant-numeric: tabular-nums; white-space: nowrap; align-self: end; }
+.werte .wert span:last-child { font-size: var(--t-mini); color: var(--papier-tinte-2); line-height: 1.2; text-wrap: balance; }
+.werte .gelb .scheibchen { --f: var(--gelb); --k: var(--gelb-kante); }
+.werte .tuerkis .scheibchen { --f: var(--tuerkis); --k: var(--tuerkis-kante); }
+.werte .violett .scheibchen { --f: var(--violett); --k: var(--violett-kante); }
+/* Knopftexte bleiben einzeilig; reicht die Breite nicht (große Schrift), rückt „Hauptmenü“ unter NOCH EINMAL SPIELEN */
+.bericht-knoepfe { display: flex; flex-wrap: wrap; gap: var(--a1) var(--a3); justify-content: center; align-items: center; }
+.bericht-knoepfe .knopf { white-space: nowrap; }
+.bericht .textknopf { color: var(--papier-tinte-2); }
+@media (hover: hover) { .bericht .textknopf:hover { color: var(--tinte); background: rgba(34, 37, 43, .06); } }

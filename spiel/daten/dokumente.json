@@ -1,0 +1,608 @@
+{
+  "D_KURZBEFUND": {
+    "titel": "Kurzbefund der Rechtsmedizin",
+    "papier": "neu",
+    "vorlesen": ["R1_LOOK_KURZBEFUND"],
+    "bloecke": [
+      {"kopf": "INSTITUT FÜR RECHTSMEDIZIN HAMBURG · KURZBEFUND"},
+      {"p": "Verstorbener: Konrad Albers, 67 J. · Fundort: Büro 2. OG, Albers & Wolff"},
+      {
+        "p": "Einzelne Verletzung am Hinterkopf. Abdruck einer geraden, scharfen Kante, Eckwinkel ca. 60°, Kantenlänge ca. 6 cm."
+      },
+      {"p": "Hände und Knie unverletzt – keine typischen Abwehr- oder Abstützverletzungen eines Sturzes."},
+      {"hand": "Dr. Lena Okafor, 23:20"},
+      {"aktion": {"text": "UI_VERGLEICHEN", "wenn": "!geloest:R1_P1", "aktionen": [{"raetsel": "R1_P1"}]}}
+    ]
+  },
+  "D_SMARTWATCH": {
+    "titel": "Smartwatch: Herzfrequenz",
+    "papier": "bildschirm",
+    "vorlesen": ["R1_LOOK_UHR"],
+    "bloecke": [
+      {"kopf": "HERZFREQUENZ · FREITAG 21:50–22:20"},
+      {
+        "puls": [
+          ["21:50", 71],
+          ["22:00", 74],
+          ["22:04", 72],
+          ["22:05", 88],
+          ["22:07", 104],
+          ["22:09", 115],
+          ["22:11", 128],
+          ["22:12", null],
+          ["22:15", null],
+          ["22:20", null]
+        ]
+      },
+      {
+        "daten": [
+          "21:50   71 bpm",
+          "22:00   74 bpm",
+          "22:04   72 bpm",
+          "22:05   88 bpm",
+          "22:07  104 bpm",
+          "22:09  115 bpm",
+          "22:11  128 bpm",
+          "ab 22:12  Keine Messung"
+        ]
+      },
+      {"aktion": {"text": "UI_ZUR_ZEITLEISTE", "wenn": "!geloest:R1_P2", "aktionen": [{"fallakte": "zeitleiste"}]}}
+    ]
+  },
+  "D_EMAIL": {
+    "titel": "E-Mail-Entwurf",
+    "papier": "neu",
+    "vorlesen": ["R1_EMAIL", "R1_EMAIL_META"],
+    "bloecke": [
+      {
+        "daten": [
+          "An: LKA Hamburg, Dezernat Kunstdelikte",
+          "Betreff: Verdacht auf Kunstfälschung, Los 47",
+          "Entwurf – zuletzt gespeichert: Fr 22:04"
+        ]
+      },
+      {"p": "Sehr geehrte Damen und Herren,"},
+      {
+        "p": "ich muss Ihnen einen schwerwiegenden Verdacht melden. Das Gemälde „Nachtfähre“ von Johannes Kerber, das wir morgen versteigern wollen, ist nach einer Analyse meiner Restauratorin mit großer Wahrscheinlichkeit eine Fälschung. Ich habe Grund zu der Annahme, dass es nicht die erste ist."
+      },
+      {
+        "p": "Ich bitte um einen Termin morgen früh. Bitte behandeln Sie die Sache vertraulich. Ich weiß noch nicht, wem in meinem Haus ich trauen kann, und"
+      }
+    ]
+  },
+  "D_SYSTEMMELDUNGEN": {
+    "titel": "Meldungen der Sicherheitsanlage",
+    "papier": "bildschirm",
+    "vorlesen": ["R1_ALERTS"],
+    "bloecke": [{"daten": ["21:22  Codeschloss Werkstatt: 3 Fehlversuche", "Tresormodus aktiv – Ende Sa 09:00"]}]
+  },
+  "D_KATALOG": {
+    "titel": "Gerahmte Katalogseite",
+    "papier": "alt",
+    "vorlesen": ["R1_LOOK_KATALOG"],
+    "bloecke": [
+      {"kopf": "AUKTIONSHAUS ALBERS · 1. AUKTION · 14. OKTOBER 1989"},
+      {"bild": "ART_MOEWEN"},
+      {"p": "Los 1: Johannes Kerber, „Möwen über dem Fleet“, Holzschnitt, 1911"},
+      {"p": "Schätzung 3.000–4.000 DM"},
+      {"p": "Zuschlag: 4.200 DM"},
+      {"hand": "Mein erster Hammerschlag! K."}
+    ]
+  },
+  "D_FOTO_2015": {
+    "titel": "Pressefoto 2015",
+    "papier": "foto",
+    "vorlesen": ["R1_LOOK_FOTO2015"],
+    "bloecke": [{"bild": "FOTO_2015"}]
+  },
+  "D_FOTO_2011": {
+    "titel": "Foto aus der Schublade",
+    "papier": "foto",
+    "vorlesen": ["R1_OPT_FOTO"],
+    "bloecke": [
+      {"bild": "FOTO_2011"},
+      {"hand": "Für Konrad, der mir das Sehen beigebracht hat. – Miriam, Praktikum 2011"}
+    ]
+  },
+  "D_NOTIZBUCH": {
+    "titel": "Konrads Notizbuch",
+    "papier": "notizbuch",
+    "vorlesen": [
+      "R1_NOTIZ_01",
+      "R1_NOTIZ_02",
+      "R1_NOTIZ_03",
+      "R1_NOTIZ_04",
+      "R1_NOTIZ_05",
+      "R1_NOTIZ_06",
+      "R1_NOTIZ_07"
+    ],
+    "bloecke": [
+      {"hand": "Neue Codes, Fr. 21:48 – nur für mich."},
+      {"hand": "Werkstatt: Das Jahr, in dem man mich ehrte – von hinten gelesen."},
+      {"hand": "Archiv: Elifs Weiß – erst sein Zeichen, dann sein Jahrgang."},
+      {"hand": "Zentrale: Lunds Konto – die letzten sechs."},
+      {"hand": "Saal: Wie lange mein Haus schläft – erst die Stunden, dann die Minuten."},
+      {"trenner": true},
+      {"hand": "Werkstatt 21:22 – drei Fehlversuche. Wer? V.? J.?"},
+      {"trenner": true},
+      {"hand": "Falls mir etwas zustößt: Folgen Sie den Brücken. – K. A."}
+    ]
+  },
+  "D_LABORBUCH": {
+    "titel": "Laborbuch (schraffierte Seite)",
+    "papier": "schraffur",
+    "vorlesen": ["R2_LABOR"],
+    "bloecke": [
+      {"hand": "Fr. 17:05 – Los 47 „Nachtfähre“"},
+      {"hand": "Probe 47-A (Grundierung, Rand unten links) → Messung 0347"},
+      {"hand": "Probe 47-B (Malschicht, Himmel) → Messung 0348"},
+      {"hand": "Ergebnis 0347: Ti!! Das kann nicht sein."},
+      {"hand": "17:30 K. informiert. Er sagt: zu niemandem ein Wort."},
+      {
+        "hand": "Nachtrag: Dr. Sander hat am 18.11. meine Laboruntersuchung abgelehnt – „nicht nötig, die Fotos genügen“."
+      }
+    ]
+  },
+  "D_RFA_LISTE": {
+    "titel": "RFA-Gerät: Messungen",
+    "papier": "bildschirm",
+    "bloecke": [
+      {"kopf": "GESPEICHERTE MESSUNGEN"},
+      {
+        "tabelle": {
+          "kopf": ["Messung", "Elemente"],
+          "zeilen": [
+            ["0343", "Pb (hoch) · Ca (mittel)"],
+            ["0344", "Zn (hoch) · Ba (mittel)"],
+            ["0345", "Fe (hoch) · Ca (gering)"],
+            ["0346", "Pb (hoch) · Cr (mittel)"],
+            ["0347", "Ti (hoch) · Zn (mittel) · Ca (mittel)"],
+            ["0348", "Pb (hoch) · Co (mittel) · Fe (gering)"],
+            ["0349", "Ti (hoch) · Ca (gering)"],
+            ["0350", "Cu (mittel) · Zn (gering)"]
+          ]
+        }
+      }
+    ]
+  },
+  "D_PIGMENTE": {
+    "titel": "Pigmentschrank: Etiketten",
+    "papier": "neu",
+    "bloecke": [
+      {
+        "tabelle": {
+          "kopf": ["Pigment", "Element(e)", "im Handel seit"],
+          "zeilen": [
+            ["Bleiweiß", "Pb", "Antike"],
+            ["Kreide", "Ca", "Antike"],
+            ["Eisenoxidrot", "Fe", "Antike"],
+            ["Preußischblau", "Fe", "1706"],
+            ["Kobaltblau", "Co", "1802"],
+            ["Chromgelb", "Pb, Cr", "1816"],
+            ["Ultramarin (synth.)", "Na, Al, Si, S", "1828"],
+            ["Zinkweiß", "Zn", "1834"],
+            ["Chromoxidgrün", "Cr", "1862"],
+            ["Lithopone", "Zn, Ba", "1874"],
+            ["Cadmiumrot", "Cd, Se", "1910"],
+            ["Titanweiß", "Ti", "1921"],
+            ["Phthaloblau", "Cu", "1935"]
+          ]
+        }
+      },
+      {"hand": "Regel: Eine Farbschicht ist nie älter als ihr jüngstes Pigment. – E."}
+    ]
+  },
+  "D_KRITERIEN": {
+    "titel": "Elifs Kriterienkarte",
+    "papier": "neu",
+    "vorlesen": ["R2_KRITERIEN"],
+    "bloecke": [
+      {"kopf": "CRAQUELÉ – ECHT ODER KÜNSTLICH?"},
+      {
+        "hand": "Echtes Alterscraquelé: 1. unregelmäßiges Netz, Schollen unterschiedlich groß · 2. Risse reichen bis in die Grundierung · 3. Risskanten leicht aufgewölbt"
+      },
+      {
+        "hand": "Künstliches Craquelé (Ofen und Rollen): 1. auffallend gleichmäßiges Muster · 2. Risse nur in Firnis und oberster Schicht · 3. Risse mit dunkler Tusche eingefärbt"
+      }
+    ]
+  },
+  "D_RFA_BEFUND": {
+    "titel": "RFA-Befund Los 47",
+    "papier": "neu",
+    "vorlesen": ["R2_P2_SOLVED_01"],
+    "bloecke": [
+      {"kopf": "BEFUND LOS 47 · „NACHTFÄHRE“"},
+      {
+        "daten": [
+          "Messung 0347 (Grundierung): Ti · Zn · Ca",
+          "Frühestmögliches Entstehungsjahr: 1921",
+          "Messung 0348 (Malschicht): Pb · Co · Fe",
+          "Frühestmögliches Entstehungsjahr: 1802"
+        ]
+      },
+      {"p": "Grundierung frühestens 1921. Eine Datierung auf 1913 ist ausgeschlossen."}
+    ]
+  },
+  "D_VISITENKARTE": {
+    "titel": "Visitenkarte",
+    "papier": "karte",
+    "vorlesen": ["R2_OPT_VISITENKARTE"],
+    "bloecke": [
+      {"kopf": "HENRIK LUND"},
+      {"p": "Maler & Konservator · København"},
+      {"trenner": true},
+      {"hand": "Hat 2022 „Bildnis M.“ persönlich angeliefert. – E."}
+    ]
+  },
+  "D_PROVENIENZ": {
+    "titel": "Provenienzbrief (angeblich 1938)",
+    "papier": "alt",
+    "vorlesen": ["R3_LOOK_BRIEF"],
+    "bloecke": [
+      {"kopf": "KUNSTHANDLUNG CARL BRANDES"},
+      {"p": "Kehrwieder 4 · [[20457|plz]] Hamburg · [[Fernruf|fernruf]] 36 41 22"},
+      {"p": "Hamburg, den [[3. Mai 1938|datum]]"},
+      {"p": "[[Fru|fru]] Ingrid Lund, Bredgade 12, København"},
+      {
+        "p": "Sehr verehrte gnädige Frau, hiermit bestätige ich Ihnen den Erwerb des Gemäldes „Nachtfähre“ von Johannes Kerber (1913, Öl auf Leinwand) zum Preis von [[RM|rm]] 2.400,–. Möge Ihnen das Bild so viel Freude bereiten wie mir."
+      },
+      {"p": "Hochachtungsvoll"},
+      {"hand": "[[Carl Brandes|unterschrift]]"}
+    ],
+    "uv": {"text": "R3_P1_UV_FAKE", "leuchtet": true, "setze": "r3_uv"},
+    "papier_klick": "R3_P1_NOUV",
+    "woerter": {
+      "plz": {"text": "R3_P1_PLZ", "setze": "r3_plz"},
+      "fernruf": {"text": "R3_P1_FERNRUF"},
+      "datum": {"text": "R3_P1_DATUM"},
+      "fru": {"text": "R3_P1_FRU"},
+      "rm": {"text": "R3_P1_RM"},
+      "unterschrift": {"text": "R3_P1_UNTERSCHRIFT"}
+    }
+  },
+  "D_BRIEF_1937": {
+    "titel": "Brief der Kunsthandlung Brandes (1937)",
+    "papier": "alt",
+    "vorlesen": ["R3_LOOK_REGISTER_B"],
+    "uv": {"text": "R3_P1_UV_REAL", "leuchtet": false},
+    "bloecke": [
+      {"kopf": "KUNSTHANDLUNG CARL BRANDES"},
+      {"p": "Kehrwieder 4 · Hamburg 11 · Fernruf 36 41 22"},
+      {"p": "Hamburg, den 12. Oktober 1937"},
+      {"p": "Herrn Dr. Otto Rehder, Harvestehuder Weg 31, Hamburg"},
+      {
+        "p": "Sehr geehrter Herr Doktor, ich bestätige den Eingang Ihrer Anzahlung über RM 300,– für die Radierung von Ernst Barlach. Die Rahmung wird bis Monatsende fertig sein."
+      },
+      {"p": "Mit vorzüglicher Hochachtung"},
+      {"hand": "Carl Brandes"}
+    ]
+  },
+  "D_GUTACHTEN": {
+    "titel": "Gutachten Dr. Miriam Sander",
+    "papier": "neu",
+    "vorlesen": ["R3_LOOK_GUTACHTEN"],
+    "bloecke": [
+      {"kopf": "KUNSTHISTORISCHES GUTACHTEN · JOHANNES KERBER, „NACHTFÄHRE“, 1913"},
+      {
+        "p": "… die Pinselführung im Bereich des Bugs, die nächtliche Palette und die charakteristische Behandlung des Wassers lassen keinen Zweifel an Kerbers Hand. Die Provenienz ist durch den Erwerbsbrief der Kunsthandlung Brandes (1938) lückenlos belegt …"
+      },
+      {"p": "Ein Hauptwerk, dessen Echtheit außer Zweifel steht."},
+      {"hand": "Dr. Miriam Sander"},
+      {
+        "aktion": {
+          "text": "UI_KETTE_OEFFNEN",
+          "wenn": ["geloest:R3_P2", "!geloest:R3_P3"],
+          "aktionen": [{"raetsel": "R3_P3"}]
+        }
+      }
+    ]
+  },
+  "D_SPICKZETTEL": {
+    "titel": "Konrads Spickzettel",
+    "papier": "neu",
+    "vorlesen": ["R3_SPICK"],
+    "bloecke": [
+      {"kopf": "DATIERUNGSHILFEN PROVENIENZFORSCHUNG"},
+      {
+        "hand": "Postleitzahlen: vor 1941 keine · 1941 zweistellige Leitgebiete · 1962 vierstellig (z. B. 2000 Hamburg) · seit 1.7.1993 fünfstellig"
+      },
+      {
+        "hand": "Papier: optische Aufheller ab ca. 1950. Unter UV leuchtet modernes Papier hell bläulich-weiß, altes Papier bleibt matt."
+      },
+      {"hand": "Reichsmark: 1924–1948"},
+      {"hand": "„Fernruf“ = Telefon, bis in die 1950er üblich"}
+    ]
+  },
+  "D_VERTRAEGE": {
+    "titel": "Einlieferungsverträge Kerber",
+    "papier": "neu",
+    "bloecke": [
+      {
+        "tabelle": {
+          "kopf": ["#", "Jahr", "Werk", "Einlieferer", "Gutachten", "Auszahlungskonto"],
+          "zeilen": [
+            [
+              "1",
+              "2017",
+              "Elbstrand-Studie",
+              "Familie Petersen, Hamburg",
+              "Prof. Hollmann",
+              "DE12 2005 0550 1234 5678 90"
+            ],
+            [
+              "2",
+              "2018",
+              "Zeichnung „Fischer“",
+              "Galerie Nordlicht, Kiel",
+              "Dr. M. Sander",
+              "DE44 2004 0000 0987 6543 21"
+            ],
+            [
+              "3",
+              "2019",
+              "Hafenkräne",
+              "Nordisk Kunstforvaltning ApS, København",
+              "Dr. M. Sander",
+              "DK50 0040 0440 1162 43"
+            ],
+            ["4", "2020", "Aquarell „Alster“", "Privat, München", "Prof. Hollmann", "DE71 7015 0000 0011 2233 44"],
+            [
+              "5",
+              "2022",
+              "Bildnis M.",
+              "Lund Kunst ApS (Nachlass Ingrid Lund)",
+              "Dr. M. Sander",
+              "DK50 0040 0440 1162 43"
+            ],
+            [
+              "6",
+              "2024",
+              "Holzschnitt „Möwen“",
+              "Nachlass Brandt, Lübeck",
+              "Dr. M. Sander",
+              "DE27 2305 0101 0000 4455 66"
+            ],
+            [
+              "7",
+              "2026",
+              "Nachtfähre",
+              "Lund Kunst ApS (Nachlass Ingrid Lund)",
+              "Dr. M. Sander",
+              "DK50 0040 0440 1162 43"
+            ],
+            [
+              "8",
+              "2026",
+              "Skizzenbuch",
+              "Lundgren & Søn, Aarhus (Nachlass Lundgren)",
+              "Prof. Hollmann",
+              "DK18 5301 0004 8827 91"
+            ]
+          ]
+        }
+      },
+      {"hand": "Vertrag 7: Konto prüfen! Wo noch? – K."}
+    ]
+  },
+  "D_CVR": {
+    "titel": "Fax: CVR-Auszug",
+    "papier": "fax",
+    "vorlesen": ["R3_CVR"],
+    "bloecke": [
+      {"kopf": "CVR – DET CENTRALE VIRKSOMHEDSREGISTER · FAX FR 16:40"},
+      {
+        "daten": [
+          "Navn: Lund Kunst ApS",
+          "Tidligere navn: Nordisk Kunstforvaltning ApS (indtil 14.06.2021)",
+          "Direktør: Henrik Lund",
+          "Stiftet: 2018",
+          "Formål: Handel med kunst og antikviteter"
+        ]
+      },
+      {"hand": "tidligere navn = früherer Name – K."}
+    ]
+  },
+  "D_WERKVERZEICHNIS": {
+    "titel": "Johannes Kerber: Werkverzeichnis",
+    "papier": "neu",
+    "vorlesen": ["R3_LOOK_WERKVERZEICHNIS"],
+    "bloecke": [
+      {"kopf": "JOHANNES KERBER (1881–1917) · WERKVERZEICHNIS · DR. MIRIAM SANDER · 2016"},
+      {"hand": "Für Henrik. Ohne dich gäbe es dieses Buch nicht."}
+    ]
+  },
+  "D_GAESTE2022": {
+    "titel": "Gästeliste Vorbesichtigung 2022",
+    "papier": "neu",
+    "vorlesen": ["R3_LOOK_GAESTE2022"],
+    "bloecke": [
+      {"kopf": "VORBESICHTIGUNG 18. NOVEMBER 2022 · LOS 12 „BILDNIS M.“"},
+      {
+        "daten": [
+          "G-11  Dr. Hans Petersen",
+          "G-12  Margarete Petersen",
+          "G-13  Dr. Miriam Sander, Begleitung: Henrik Lund",
+          "G-14  Prof. Klaus Hollmann",
+          "G-15  Ines Wohlers (Hamburger Abendblatt)",
+          "…"
+        ]
+      }
+    ]
+  },
+  "D_BANKBRIEF": {
+    "titel": "Schreiben der Elbe-Kreditbank",
+    "papier": "neu",
+    "vorlesen": ["R3_OPT_BANK"],
+    "bloecke": [
+      {"kopf": "ELBE-KREDITBANK · 01.12."},
+      {
+        "p": "Sehr geehrter Herr Wolff, wir erinnern Sie an die Fälligkeit Ihres Darlehens über 2,1 Mio. € zum 31.12. Eine Verlängerung ist ohne zusätzliche Sicherheiten nicht möglich."
+      },
+      {"hand": "Rückruf Fr. Krüger, Fr. 20:45 – Verlängerung?!"}
+    ]
+  },
+  "D_INVEST": {
+    "titel": "Angebot der NordInvest Kunst GmbH",
+    "papier": "neu",
+    "vorlesen": ["R3_OPT_INVEST"],
+    "bloecke": [
+      {"kopf": "NORDINVEST KUNST GMBH · AN HERRN JONAS ALBERS"},
+      {"p": "Wir bieten 6 Mio. € für 51 % der Anteile an der Albers & Wolff Kunstauktionen GmbH."},
+      {"hand": "NIEMALS. – K."}
+    ]
+  },
+  "D_EINBRUCH": {
+    "titel": "Anzeige Einbruch 2011",
+    "papier": "neu",
+    "vorlesen": ["R3_OPT_EINBRUCH"],
+    "bloecke": [
+      {"kopf": "POLIZEI HAMBURG · STRAFANZEIGE · 2011"},
+      {"p": "Einbruch in das Auktionshaus Albers & Wolff. Die Täter kannten den Tresorcode."},
+      {"hand": "Nie wieder Codes auf Papier. – K."}
+    ]
+  },
+  "D_DOSSIER": {
+    "titel": "Dossier Sander–Lund",
+    "papier": "neu",
+    "bloecke": [
+      {"kopf": "DOSSIER SANDER – LUND"},
+      {
+        "daten": [
+          "Dr. Miriam Sander → Henrik Lund (Gästeliste 2022, Widmung im Werkverzeichnis)",
+          "Henrik Lund → Lund Kunst ApS (CVR-Auszug, Direktør)",
+          "Lund Kunst ApS → „Hafenkräne“ 2019, „Bildnis M.“ 2022, „Nachtfähre“ 2026 (Einlieferungsverträge, Konto DK50 0040 0440 1162 43)"
+        ]
+      },
+      {
+        "p": "Sander hat Bilder als echt bestätigt, die ihr Lebensgefährte eingeliefert hat. 3,6 Mio. € schon kassiert, rund 4 Mio. € erwartet."
+      }
+    ]
+  },
+  "D_ZUTRITT": {
+    "titel": "Zutrittsprotokoll vom Freitag",
+    "papier": "bildschirm",
+    "bloecke": [
+      {
+        "tabelle": {
+          "kopf": ["Zeit", "Tür", "Richtung", "Karte"],
+          "zeilen": [
+            ["08:12", "Drehkreuz", "EIN", "M-01 (K. Albers)"],
+            ["08:38", "Garage", "EIN", "M-02 (V. Wolff)"],
+            ["08:56", "Drehkreuz", "EIN", "M-14 (E. Demir)"],
+            ["09:03", "Drehkreuz", "EIN", "M-07 (J. Albers)"],
+            ["17:18", "Drehkreuz", "EIN", "C-01 bis C-04 (Catering)"],
+            ["17:45–18:10", "Drehkreuz", "EIN", "G-01 bis G-40 (Gäste)"],
+            ["17:52", "Drehkreuz", "EIN", "G-07"],
+            ["19:30", "Drehkreuz", "AUS", "M-14 (E. Demir)"],
+            ["19:55", "Drehkreuz", "EIN", "M-20 (B. Kowalski)"],
+            ["20:45–20:58", "Drehkreuz", "AUS + Rückgabe", "G-01 bis G-40 außer G-07"],
+            ["21:05", "Garage", "AUS", "M-02 (V. Wolff)"],
+            ["21:10", "Drehkreuz", "AUS", "C-01 bis C-04 (Catering)"],
+            ["21:40", "Drehkreuz", "AUS", "M-07 (J. Albers)"],
+            ["22:35", "Drehkreuz", "EIN", "M-07 (J. Albers)"],
+            ["22:38", "Drehkreuz", "AUS", "M-07 (J. Albers)"]
+          ]
+        }
+      },
+      {"p": "M-01 (K. Albers): kein AUS. M-20 (B. Kowalski): im Dienst."}
+    ]
+  },
+  "D_ALARME": {
+    "titel": "Alarmprotokoll vom Freitag",
+    "papier": "bildschirm",
+    "bloecke": [
+      {
+        "tabelle": {
+          "kopf": ["Zeit", "Ereignis"],
+          "zeilen": [
+            ["21:22:10", "Codeschloss Werkstatt – Fehlversuch 1"],
+            ["21:22:31", "Codeschloss Werkstatt – Fehlversuch 2"],
+            ["21:22:52", "Codeschloss Werkstatt – Fehlversuch 3"],
+            ["21:44", "Tresormodus aktiviert (Admin K. Albers) – Ende Sa 09:00"],
+            ["22:19", "Notausgang Ost geöffnet"],
+            ["22:20", "Alarm quittiert (Loge)"]
+          ]
+        }
+      }
+    ]
+  },
+  "D_WAECHTER": {
+    "titel": "Wächterprotokoll von B. Kowalski",
+    "papier": "bildschirm",
+    "bloecke": [
+      {
+        "tabelle": {
+          "kopf": ["Zeit", "Kontrollpunkt"],
+          "zeilen": [
+            ["21:00", "Loge"],
+            ["21:09", "EG Saal"],
+            ["21:18", "2. OG West"],
+            ["21:22:30", "1. OG Mitte"],
+            ["21:25", "1. OG Ost"],
+            ["21:30", "Loge"],
+            ["22:02", "Loge"],
+            ["22:08", "UG Lager West"],
+            ["22:12", "UG Tresorvorraum"],
+            ["22:16", "UG Lager Ost"],
+            ["22:23", "EG Notausgang Ost"],
+            ["22:30", "Loge"],
+            ["22:41", "2. OG Ost"]
+          ]
+        }
+      }
+    ]
+  },
+  "D_WLAN": {
+    "titel": "WLAN-Protokoll vom Freitag",
+    "papier": "bildschirm",
+    "bloecke": [
+      {
+        "tabelle": {
+          "kopf": ["Gerät", "verbunden", "getrennt"],
+          "zeilen": [
+            ["iPhone von Konrad", "08:13", "22:21"],
+            ["iPhone von Miriam", "17:54", "22:21"],
+            ["Galaxy-JA", "09:05 · 22:35", "21:41 · 22:38"],
+            ["VW-iPhone", "08:40", "21:05"],
+            ["Pixel 8", "08:58", "19:31"],
+            ["KB-Dienst", "19:56", "(verbunden)"],
+            ["android-7f3a, android-22c1, iPad-Catering", "17:20", "21:10"],
+            ["37 weitere Gastgeräte", "ab 17:45", "bis 20:58"]
+          ]
+        }
+      }
+    ]
+  },
+  "D_KARTENLESER": {
+    "titel": "Kartenleser",
+    "papier": "bildschirm",
+    "vorlesen": ["R4_P2_SOLVED_01"],
+    "bloecke": [
+      {
+        "daten": [
+          "G-07 · ausgegeben 17:52",
+          "an: Dr. Miriam Sander (Ausweis geprüft)",
+          "Drehkreuz EIN: 17:52",
+          "Drehkreuz AUS: —",
+          "Rückgabe: —"
+        ]
+      }
+    ]
+  },
+  "D_WACHBUCH": {
+    "titel": "Kopie aus Bernds Wachbuch",
+    "papier": "neu",
+    "vorlesen": ["R4_OPT_WACHBUCH"],
+    "bloecke": [
+      {"hand": "Mo 23:10 Notausgang Ost Alarm – Sturm, Tür zu."},
+      {"hand": "Mi 02:40 dto."},
+      {"hand": "Fr 22:23 Notausgang Ost kontrolliert – Fehlalarm (Sturm?) – B. K."}
+    ]
+  },
+  "D_NACHTFAEHRE": {
+    "titel": "„Nachtfähre“ (angeblich Johannes Kerber, 1913)",
+    "papier": "foto",
+    "vorlesen": ["R5_LOOK_BILD"],
+    "bloecke": [{"bild": "ART_NACHTFAEHRE"}]
+  }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Hörproben – Der letzte Zuschlag</title>
+<style>
+  :root{--n900:#0B1324;--n800:#14213D;--n700:#1E2F52;--n600:#2A3F69;--t1:#F4F6FB;--t2:#A9B6D3;--gelb:#FFB020;--gelbk:#C98500}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--n900);color:var(--t1);font:16px/1.5 "Nunito",system-ui,sans-serif}
+  main{max-width:960px;margin:0 auto;padding:32px 20px 80px}
+  h1{margin:0 0 4px;font-size:28px} h2{margin:40px 0 12px;font-size:20px}
+  .sub{color:var(--t2);margin:0 0 8px}
+  .zeile{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;background:var(--n800);border-radius:14px;padding:10px 14px;margin:8px 0;cursor:pointer;border:2px solid transparent}
+  .zeile:hover{border-color:var(--n600)} .zeile.spielt{border-color:var(--gelb)}
+  .chip{font-weight:800;font-size:13px;text-align:center;border-radius:8px;padding:3px 0;color:var(--n900)}
+  .text{font-size:15px} .id{color:var(--t2);font:12px "JetBrains Mono",monospace}
+  .dauer{color:var(--t2);font-size:13px;white-space:nowrap}
+  .knopf{background:var(--gelb);color:var(--n900);border:0;border-radius:12px;padding:8px 14px;font-weight:800;box-shadow:0 4px 0 var(--gelbk);cursor:pointer}
+  .filter{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+  .filter button{background:var(--n700);color:var(--t1);border:0;border-radius:10px;padding:6px 12px;font-weight:700;cursor:pointer}
+  .filter button.an{outline:2px solid var(--gelb)}
+  input{background:var(--n800);color:var(--t1);border:2px solid var(--n600);border-radius:10px;padding:8px 12px;font:inherit;width:100%;max-width:360px}
+  #spieler{position:fixed;left:0;right:0;bottom:0;background:var(--n700);padding:10px 20px;display:flex;gap:12px;align-items:center}
+  #spieler audio{flex:1}
+</style>
+</head>
+<body>
+<main>
+  <h1>Hörproben</h1>
+  <p class="sub">Klick auf eine Zeile spielt sie ab. „Abspielen ab hier“ spielt eine Szene am Stück. Die Untertitel zeigen den Text aus dem Textbuch.</p>
+
+  <h2>Eine Probe je Figur</h2>
+  <div id="figuren"></div>
+
+  <h2>Schlüsselszenen</h2>
+  <div id="szenen"></div>
+
+  <h2>Alle Zeilen</h2>
+  <div class="filter" id="filter"></div>
+  <input id="suche" placeholder="Suche in ID oder Text …">
+  <p class="sub" id="anzahl"></p>
+  <div id="alle"></div>
+</main>
+<div id="spieler"><span id="jetzt" class="id">–</span><audio id="audio" controls></audio></div>
+
+<script>
+const FARBE={ERZ:"#A9B6D3",HAN:"#2EC4C9",BER:"#FFB020",WOL:"#7FA7FF",JON:"#3DCC7A",ELI:"#FF8FB1",SAN:"#9B7BFF",KON:"#E5533D"};
+const NAME={ERZ:"Erzähler",HAN:"Hanne Voss",BER:"Bernd Kowalski",WOL:"Viktor Wolff",JON:"Jonas Albers",ELI:"Elif Demir",SAN:"Dr. Miriam Sander",KON:"Konrad Albers"};
+const SZENEN=[
+  ["Prolog: der Anruf", /^PRO_/],
+  ["Konrads Notizbuch", /^R1_NOTIZ_/],
+  ["Elif am Telefon", /^R2_ELIF_/],
+  ["Konfrontation im Auktionssaal", /^R5_C(_INTRO|_HAN_01|_WOL|_HAN_02|1|1_OK|2|2_OK_0[12])$/],
+  ["Das Geständnis", /^R5_GEST_/],
+  ["Epilog", /^EPI_/],
+];
+const audio=document.getElementById("audio"); let warteschlange=[], aktiv=null;
+
+function zeile(id,z,liste){
+  const d=document.createElement("div"); d.className="zeile"; d.dataset.id=id;
+  d.innerHTML=`<span class="chip" style="background:${FARBE[z.sprecher]}" title="${NAME[z.sprecher]}">${z.sprecher}</span>
+    <span><div class="text"></div><div class="id">${id}</div></span><span class="dauer">${z.dauer.toFixed(1)} s</span>`;
+  d.querySelector(".text").textContent=z.untertitel;
+  d.onclick=()=>spielen(id, liste? liste.slice(liste.indexOf(id)+1):[]);
+  return d;
+}
+function spielen(id,rest){
+  warteschlange=rest; const z=M[id];
+  audio.src="../media/audio/"+z.datei; audio.play();
+  document.getElementById("jetzt").textContent=id+" · "+NAME[z.sprecher];
+  aktiv?.forEach(e=>e.classList.remove("spielt"));
+  aktiv=[...document.querySelectorAll(`.zeile[data-id="${id}"]`)]; aktiv.forEach(e=>e.classList.add("spielt"));
+}
+audio.onended=()=>{ if(warteschlange.length) spielen(warteschlange[0], warteschlange.slice(1)); };
+
+let M={};
+fetch("../media/audio/manifest.json").then(r=>r.json()).then(m=>{
+  M=m; const ids=Object.keys(m);
+  // je Figur die längste Zeile zwischen 5 und 15 s
+  const fig=document.getElementById("figuren");
+  for(const k of Object.keys(NAME)){
+    const kand=ids.filter(i=>m[i].sprecher===k);
+    const gut=kand.filter(i=>m[i].dauer>=5&&m[i].dauer<=15);
+    const wahl=(gut.length?gut:kand).sort((a,b)=>m[b].dauer-m[a].dauer)[0];
+    if(wahl) fig.append(zeile(wahl,m[wahl]));
+  }
+  const sz=document.getElementById("szenen");
+  for(const [titel,re] of SZENEN){
+    const liste=ids.filter(i=>re.test(i));
+    const h=document.createElement("h3"); h.textContent=titel+" ";
+    const b=document.createElement("button"); b.className="knopf"; b.textContent="Abspielen ab hier";
+    b.onclick=()=>spielen(liste[0],liste.slice(1)); h.append(b); sz.append(h);
+    liste.forEach(i=>sz.append(zeile(i,m[i],liste)));
+  }
+  let filterK=null; const f=document.getElementById("filter");
+  const zeichnen=()=>{
+    const q=document.getElementById("suche").value.toLowerCase();
+    const liste=ids.filter(i=>(!filterK||m[i].sprecher===filterK)&&(!q||i.toLowerCase().includes(q)||m[i].untertitel.toLowerCase().includes(q)));
+    const a=document.getElementById("alle"); a.replaceChildren(...liste.map(i=>zeile(i,m[i],liste)));
+    document.getElementById("anzahl").textContent=liste.length+" Zeilen";
+  };
+  for(const k of [null,...Object.keys(NAME)]){
+    const b=document.createElement("button"); b.textContent=k?NAME[k]:"Alle"; if(!k) b.className="an";
+    b.onclick=()=>{filterK=k; f.querySelectorAll("button").forEach(x=>x.classList.remove("an")); b.classList.add("an"); zeichnen();};
+    f.append(b);
+  }
+  document.getElementById("suche").oninput=zeichnen; zeichnen();
+});
+</script>
+</body>
+</html>
