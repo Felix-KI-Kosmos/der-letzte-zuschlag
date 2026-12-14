@@ -56,6 +56,16 @@ Begründung für „Smartphone nur quer“: Die Szenen sind 3:2-Querbilder mit �
   - Fallpfad, Start, Bericht und Konfrontation nutzen die Höhe.
 - **Telefon hoch:** Der Hinweis „Bitte quer halten“ ist im Stil des Spiels gestaltet (docs/13), mit Dreh-Symbol. Die Pause-Mechanik bleibt wie bisher.
 - **Sichere Bereiche:** `viewport-fit=cover` und `env(safe-area-inset-*)` für alle Bedienelemente am Rand. Auf dem iPhone quer betrifft das links und rechts die Dynamic Island und unten den Home-Balken.
+  - Safari meldet die Ränder beim Laden manchmal verspätet und ohne `resize`. Das Spiel misst deshalb nach `load`, `pageshow`, Drehen und Wiedersichtbarwerden mehrmals nach (bis 3 s) und baut nur um, wenn sich die Werte geändert haben (Schleife 17, Befund 100).
+- **Telefon quer mit Safari-Tableiste (874 × 292, Bühne 804 × 288):** Verhalten seit Schleife 17 (Befunde 94 bis 99):
+  - Die Knopfzeile eines Sheets klebt unten und deckt alles darunter ab. Das aktive Eingabefeld wird immer über sie gescrollt.
+  - Kopf, Aufgabe und Abstände sind enger. Beim Brief scrollen Aufgabe und Papier zusammen. Drehscheiben und Konfrontation haben einen eigenen, breiteren Aufbau.
+  - Raster, Kette und Beweiswand haben keine eigene Knopfzeile: PRÜFEN steht im Kopf neben „Hanne anrufen“, die Unterlagen stehen als Spalte rechts. So bleiben mindestens zwei Zeilen Inhalt sichtbar.
+  - Meldungen stehen bei offenem Dialog über der Knopfzeile, nicht über dem Titel. Meldet sich Hanne bei offenem Dialog, erscheint ihr Satz als Untertitel, nach einer Rückmeldung erst, wenn diese geschlossen ist.
+  - Das Menü zeigt alle Einträge ohne Scrollen (drei Spalten).
+  - Im Hanne-Anruf scrollt nur das Gespräch; „Auflegen“ steht fest darunter.
+  - Untertitel liegen über dem Kopf des Sheets und ersetzen dort den Titel; sie überdecken weder Knöpfe noch Inhalt.
+- **Tablet hoch, schmale Geräte (iPad mini, 744 px):** Die Spielleiste kürzt bei Platzmangel den Raumnamen mit Auslassungspunkten; Zähler, Uhr und Knöpfe überdecken sich nicht (Schleife 17, Befund 101).
 - **Viewport:**
   - Die Größe kommt aus `visualViewport` bzw. `dvh`/`svh`, und auf `resize`/`orientationchange` wird reagiert.
   - Kein Springen, wenn die Safari-Leisten ein- oder ausfahren.
@@ -87,9 +97,10 @@ Begründung für „Smartphone nur quer“: Die Szenen sind 3:2-Querbilder mit �
   - Auf iOS wird Audio beim ersten Tipp entsperrt.
   - Bei `visibilitychange`/`pagehide` (App-Wechsel, Sperrbildschirm) halten Ton, Spielzeit und Sequenzen an und laufen danach exakt weiter. Dafür die bestehende Pausenuhr nutzen.
 - **Vollbild:**
-  - Wo die Fullscreen API existiert (Android Chrome, iPadOS Safari), gibt es einen Knopf „Vollbild“ im Menü.
+  - Wo die Fullscreen API existiert, gibt es einen Knopf „Vollbild“ im Menü: am Desktop und in Android-Browsern.
+  - **Nicht in Safari auf iPhone und iPad** (geändert in Schleife 17, Befunde 92 und 93). Auf dem iPad verschob das Vollbild die Bühne, ein Wisch beendete es, und der Schließen-Knopf des Systems lag über der Spielleiste. Dort steht stattdessen der Hinweis „Zum Home-Bildschirm“ (`UI_HOMESCREEN_HINWEIS`) in Menü und Einstellungen.
   - Für das iPhone gibt es ein Web-App-Manifest (`display: fullscreen`, `orientation: any`; Tablet hoch ist voll spielbar, Telefon hoch zeigt ohnehin den Dreh-Hinweis. Geändert in Mobil-Feedbackschleife 1, Befund 91; vorher `landscape`) mit `apple-mobile-web-app-capable` und `apple-touch-icon`. Die Icons werden nur aus dem vorhandenen Logo abgeleitet, und zwar nach `spiel/assets/`.
-  - Optional ist ein Hinweis „Zum Home-Bildschirm hinzufügen“ in den Einstellungen.
+- **Alte Browser** (Schleife 17, Befund 105): Wer das Spiel nicht ausführen kann (vor Safari 16, Chrome/Edge 117, Firefox 121), sieht eine Meldung statt einer leeren Seite.
 - **Leistung:**
   - Raumwechsel auf einem Mittelklasse-Telefon (Playwright, CPU-Drosselung 4×, „Fast 4G“) brauchen höchstens 3 s, bis man bedienen kann.
   - Nur der nächste Raum wird vorgeladen.
@@ -137,6 +148,13 @@ Begründung für „Smartphone nur quer“: Die Szenen sind 3:2-Querbilder mit �
 - Vertonte Hanne-Zeilen mit „Maus“/„Klick“ sind geräteneutral neu vertont (docs/10 §11).
 - Ladezeit: Raum 1–5 bei Fast 4G und CPU 4× zwischen 0,57 und 2,10 s. Raum 4 misst seit der Korrektur das erste sichtbare Bild (Sequenzbild, 1,74 s); das verdeckte Szenenbild folgt nach etwa 3,5 s, wird aber erst nach der Intro gebraucht.
 - Nicht mehr geprüft: Mobil-Ansichten und Touch-Durchläufe nach den letzten Korrekturen (Nutzerwunsch). Desktop, Logik, E2E und Gegenprobe sind grün.
+
+## 5b. Stand nach Schleife 17 (14.12.2026)
+
+- Auslöser: Meldung des Nutzers, das Spiel laufe in Safari auf dem iPad nicht und „skippe“ schnell durch.
+- Befunde 92 bis 120 aus echtem Safari im iOS-Simulator. Änderungen, Prüfungen und Ergebnisse stehen in docs/10 §13.2 (Ton) und §13.6, das Protokoll in docs/11.
+- Offen: 102 (sehr schnelle Doppeltipps, vermutlich Werkzeug), 104 (`?test=1` ist auch auf der veröffentlichten Seite aktiv), 106 (leere Fläche unten im Tablet-Hochformat). 104 und 106 entscheidet der Nutzer.
+- Nicht geprüft: echtes Gerät, ältere iOS-Versionen, hörbarer Ton, iPad mini und iPad (A16) per Finger.
 
 ## 6. Quellen
 

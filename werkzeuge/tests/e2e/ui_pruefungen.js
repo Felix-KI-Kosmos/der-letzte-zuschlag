@@ -222,6 +222,13 @@ export function pruefeUeberlauf() {
   const buehne = document.querySelector(".buehne").getBoundingClientRect();
   const befunde = [];
   const name = (el) => `${el.tagName.toLowerCase()}.${[...el.classList].join(".")} „${el.textContent.trim().slice(0, 24)}“`;
+  // Nächster Vorfahr, der wirklich scrollt oder abschneidet. Ein .scrollbereich ohne eigenes Scrollen (niedriges Telefon:
+  // Aufgabe und Papier scrollen zusammen im Dialoginhalt) zählt nicht; dann gilt der Bereich darüber.
+  const scrollVorfahr = (e) => {
+    let s = e?.closest(".dialog-inhalt, .scrollbereich, .karten");
+    while (s && getComputedStyle(s).overflowY === "visible") s = s.parentElement?.closest(".dialog-inhalt, .scrollbereich, .karten");
+    return s ?? null;
+  };
   for (const el of document.querySelectorAll(".buehne button, .buehne h1, .buehne h2, .buehne h3, .buehne p, .buehne .feld, .buehne .knoten .name, .buehne .dialog-inhalt, .buehne .dialog-inhalt > *")) {
     if (el.closest(".szene, [hidden], .feedback:not(.offen), .konfetti") || el.offsetParent === null) continue;
     const s = getComputedStyle(el);
@@ -231,8 +238,8 @@ export function pruefeUeberlauf() {
     if (r.width <= 2 || el.closest(".unsichtbar") || getComputedStyle(el).clip === "rect(0px, 0px, 0px, 0px)") continue;
     // Inhalt in Scrollbereichen darf außerhalb des Sichtfelds liegen (waagerecht: z. B. Unterlagen auf dem Telefon).
     let senkrechtGescrollt = false;
-    if (el.parentElement?.closest(".dialog-inhalt, .scrollbereich, .karten")) {
-      const sb = el.parentElement.closest(".dialog-inhalt, .scrollbereich, .karten").getBoundingClientRect();
+    if (scrollVorfahr(el.parentElement)) {
+      const sb = scrollVorfahr(el.parentElement).getBoundingClientRect();
       if (r.bottom < sb.top || r.top > sb.bottom) continue;
       // Teilweise weggescrollt (Telefon: Sheet scrollt): senkrecht zählt nur der Scrollbereich selbst
       senkrechtGescrollt = r.top < sb.top - 0.5 || r.bottom > sb.bottom + 0.5;
@@ -244,7 +251,16 @@ export function pruefeUeberlauf() {
     }
     const tol = 0.5;
     if (r.left < buehne.left - tol || r.right > buehne.right + tol || (!senkrechtGescrollt && (r.top < buehne.top - tol || r.bottom > buehne.bottom + tol))) befunde.push(`${name(el)} ragt aus der Bühne`);
-    if (["hidden", "clip"].includes(s.overflowX) && el.scrollWidth > el.clientWidth + 1) befunde.push(`${name(el)} schneidet Text ab`);
+    // Ausnahmen: Namen, die bewusst mit Auslassungspunkten gekürzt sind (Breiten in wirksamen Pixeln).
+    // a) Raumname in der Spielleiste (Feedback 101, 115): nur lange Namen (ungekürzt über 170 px, z. B.
+    //    „Restaurierungswerkstatt“), und mindestens 110 px bleiben zu lesen. Kurze Namen wie „Konrads Büro“ müssen ganz
+    //    dastehen. Der ganze Name steht im Raumziel, das ein Tipp auf den Namen zeigt.
+    // b) Unterlagen in der Knopfzeile am Telefon (Feedback 107): mindestens 64 px des Namens bleiben zu lesen.
+    const ellipse = s.textOverflow === "ellipsis" && s.whiteSpace === "nowrap";
+    const massstab = el.offsetWidth ? r.width / el.offsetWidth : 1;
+    const gekuerzterRaumname = el.matches(".hud .raumname") && ellipse && s.display === "block" && r.width >= 110 && el.scrollWidth * massstab > 170;
+    const gekuerzteUnterlage = el.matches(".format-kompakt .raetsel-leiste .unterlagen .knopf span") && ellipse && r.width >= 64;
+    if (["hidden", "clip"].includes(s.overflowX) && el.scrollWidth > el.clientWidth + 1 && !gekuerzterRaumname && !gekuerzteUnterlage) befunde.push(`${name(el)} schneidet Text ab`);
     // Knopftexte brechen nicht um (z. B. NOCH EINMAL SPIELEN bei großer Schrift): eigene Textknoten auf einer Zeile.
     if (el.matches(".knopf")) {
       const zeilenOben = new Set([...el.childNodes].filter((k) => k.nodeType === 3 && k.textContent.trim()).flatMap((k) => {
@@ -297,14 +313,22 @@ export function pruefeTextUeberlappung() {
   ];
   const wurzeln = gruppen.map(([name, sel]) => { const el = document.querySelector(sel); if (el) el.dataset.ueberlappGruppe = name; return el; }).filter(Boolean);
   const teile = [];
+  // Ein Sheet (Telefon: Dialog über die ganze Bühne) verdeckt Spielleiste und Bildschirm darunter vollständig. Text, der
+  // ganz unter dem deckenden Dialog liegt, ist nicht zu sehen und kann den Untertitel darüber nicht überlagern.
+  const oben = document.querySelector(".dialog-huelle:last-child .dialog");
+  const deckend = oben && !/rgba\(.*, 0(\.\d+)?\)$|transparent/.test(getComputedStyle(oben).backgroundColor) ? oben.getBoundingClientRect() : null;
+  const DARUNTER = new Set(["hud", "start", "status", "abschluss", "bericht"]); // Ebenen unter den Dialogen
+  const verdeckt = (wurzel, q) => deckend && DARUNTER.has(wurzel.dataset.ueberlappGruppe) && !wurzel.contains(oben)
+    && q.left >= deckend.left && q.right <= deckend.right && q.top >= deckend.top && q.bottom <= deckend.bottom;
   for (const wurzel of wurzeln) {
     for (const el of wurzel.querySelectorAll("*")) {
       if (!el.getClientRects().length || el.closest("[hidden], .unsichtbar, svg, option, select")) continue;
       const s = getComputedStyle(el);
       if (s.visibility === "hidden" || Number(s.opacity) === 0 || s.clip === "rect(0px, 0px, 0px, 0px)" || el.closest(".hanne-dialog .dialog-kopf")) continue;
-      // sichtbarer Ausschnitt: Schnitt mit allen scrollenden oder abschneidenden Vorfahren
+      // sichtbarer Ausschnitt: Schnitt mit allen scrollenden oder abschneidenden Vorfahren und mit dem Element selbst
+      // (mit Auslassungspunkten gekürzte Namen: Der Text ist länger als das, was zu sehen ist)
       let sicht = { l: -1e9, t: -1e9, r: 1e9, b: 1e9 };
-      for (let e = el.parentElement; e && e !== document.body; e = e.parentElement) {
+      for (let e = el; e && e !== document.body; e = e.parentElement) {
         const es = getComputedStyle(e);
         if (es.overflowY !== "visible" || es.overflowX !== "visible") {
           const q = e.getBoundingClientRect();
@@ -322,7 +346,7 @@ export function pruefeTextUeberlappung() {
         r.selectNodeContents(k);
         for (const q of r.getClientRects()) {
           const l = Math.max(q.left, sicht.l); const t = Math.max(q.top, sicht.t); const rr = Math.min(q.right, sicht.r); const b = Math.min(q.bottom, sicht.b);
-          if (rr - l > 1 && b - t > 1) teile.push({ el, wurzel: wurzel.dataset.ueberlappGruppe, l, t, r: rr, b, text: k.textContent.trim().slice(0, 20) });
+          if (rr - l > 1 && b - t > 1 && !verdeckt(wurzel, q)) teile.push({ el, wurzel: wurzel.dataset.ueberlappGruppe, l, t, r: rr, b, text: k.textContent.trim().slice(0, 20) });
         }
       }
     }
@@ -399,13 +423,50 @@ export function pruefeRaetselOhneScrollen() {
   const name = dialog.querySelector(".dialog-titel")?.textContent ?? "?";
   const befunde = [];
   const bereich = dialog.querySelector(".dialog-inhalt");
+  // Hochformat (Feedback 118): Bild und Körper stehen untereinander, beide über die volle Breite des Inhalts.
+  const koerper = bereich.querySelector(":scope > .raetsel-koerper");
+  if (koerper && document.documentElement.classList.contains("format-hoch")) {
+    const s = getComputedStyle(bereich);
+    const frei = bereich.clientWidth - parseFloat(s.paddingLeft) - parseFloat(s.paddingRight);
+    if (koerper.offsetWidth < frei - 2) befunde.push(`Panel „${name}“: Inhalt nur ${koerper.offsetWidth} von ${Math.round(frei)} px breit (steht links)`);
+  }
   // Telefon quer (.format-kompakt): Das Panel ist ein Vollbild-Sheet; sein Inhalt darf scrollen, wenn die Knopfleiste
   // fest unten steht (sticky). Dann gilt: PRÜFEN ohne Scrollen sichtbar und antippbar, jedes Bedienelement nach
   // Hineinscrollen antippbar und nicht von der Leiste verdeckt.
   if (document.documentElement.classList.contains("format-kompakt") && bereich.scrollHeight > bereich.clientHeight + 1) {
     const leiste = dialog.querySelector(".raetsel-leiste, .konfrontation .aktionen, .beweisstapel");
-    if (!leiste || !["sticky", "fixed"].includes(getComputedStyle(leiste).position) && !leiste.closest(".beweisstapel")) {
+    // Sehr niedrige Telefone (Feedback 96): PRÜFEN steht fest im Kopf des Sheets (absolut am Dialog, außerhalb des
+    // Scrollbereichs), die Unterlagen kleben als Spalte rechts. Das gilt wie eine feste Knopfleiste.
+    const pruefOben = dialog.querySelector("[data-pruefen]");
+    const imKopf = Boolean(pruefOben) && getComputedStyle(pruefOben).position === "absolute" && pruefOben.offsetParent === dialog
+      && pruefOben.getBoundingClientRect().bottom <= bereich.getBoundingClientRect().top + 1;
+    if (!imKopf && (!leiste || !["sticky", "fixed"].includes(getComputedStyle(leiste).position) && !leiste.closest(".beweisstapel"))) {
       befunde.push(`Panel „${name}“ scrollt (${bereich.scrollHeight - bereich.clientHeight} px) ohne feste Knopfleiste`);
+    }
+    if (imKopf) {
+      // PRÜFEN liegt ganz im Sheet, über keinem anderen Knopf des Kopfs und nicht über dem Titel
+      const rp = pruefOben.getBoundingClientRect();
+      const rd = dialog.getBoundingClientRect();
+      if (rp.left < rd.left - 0.5 || rp.right > rd.right + 0.5 || rp.top < rd.top - 0.5) befunde.push(`Panel „${name}“: PRÜFEN im Kopf ragt aus dem Sheet`);
+      const schneidet = (q) => Math.min(rp.right, q.right) - Math.max(rp.left, q.left) > 0.5 && Math.min(rp.bottom, q.bottom) - Math.max(rp.top, q.top) > 0.5;
+      for (const k of dialog.querySelectorAll(".dialog-kopf button")) if (schneidet(k.getBoundingClientRect())) befunde.push(`Panel „${name}“: PRÜFEN im Kopf liegt über „${(k.getAttribute("aria-label") ?? k.textContent).trim()}“`);
+      const titel = dialog.querySelector(".dialog-titel");
+      if (titel) {
+        const rg = document.createRange();
+        rg.selectNodeContents(titel);
+        if ([...rg.getClientRects()].some(schneidet)) befunde.push(`Panel „${name}“: PRÜFEN im Kopf liegt über dem Titel`);
+      }
+      // Die Unterlagen-Spalte bleibt beim Scrollen stehen und ragt nicht unten aus dem Scrollbereich
+      const spalte = dialog.querySelector(".unterlagen");
+      if (spalte?.children.length) {
+        const vorher = bereich.scrollTop;
+        const oben0 = spalte.getBoundingClientRect().top;
+        bereich.scrollTop = bereich.scrollHeight;
+        const rs = spalte.getBoundingClientRect();
+        if (Math.abs(rs.top - oben0) > 1.5) befunde.push(`Panel „${name}“: Unterlagen-Spalte wandert beim Scrollen (${(rs.top - oben0).toFixed(1)} px)`);
+        if (rs.bottom > bereich.getBoundingClientRect().bottom + 0.5) befunde.push(`Panel „${name}“: Unterlagen-Spalte ragt ${(rs.bottom - bereich.getBoundingClientRect().bottom).toFixed(1)} px unten aus dem Scrollbereich`);
+        bereich.scrollTop = vorher;
+      }
     }
     const start = bereich.scrollTop;
     // Hineinscrollen nur in den Scrollbereichen des Panels (scrollIntoView würde auch Vorfahren wie die Bühne verschieben)
@@ -433,7 +494,7 @@ export function pruefeRaetselOhneScrollen() {
     if (pruef) {
       const r = pruef.getBoundingClientRect();
       const t = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
-      const rb = bereich.getBoundingClientRect();
+      const rb = imKopf ? dialog.getBoundingClientRect() : bereich.getBoundingClientRect();
       if (!(t === pruef || pruef.contains(t)) || r.bottom > rb.bottom + 1 || r.top < rb.top - 1) befunde.push(`Panel „${name}“: PRÜFEN ohne Scrollen nicht antippbar`);
     }
     for (const el of dialog.querySelectorAll("button, input, select")) {
@@ -776,7 +837,9 @@ export function pruefeSchriftgroesse() {
       const r = rg.getBoundingClientRect();
       if (r.width < 1 || r.right < 0 || r.bottom < 0 || r.left > innerWidth || r.top > innerHeight) continue;
       // In Scrollbereichen nur das, was gerade zu sehen ist
-      const scroll = el.closest(".dialog-inhalt, .scrollbereich, .karten");
+      let scroll = el.closest(".dialog-inhalt, .scrollbereich, .karten");
+      // ein .scrollbereich, der selbst nicht scrollt, zählt nicht (siehe pruefeUeberlauf)
+      while (scroll && getComputedStyle(scroll).overflowY === "visible") scroll = scroll.parentElement?.closest(".dialog-inhalt, .scrollbereich, .karten");
       if (scroll) { const sb = scroll.getBoundingClientRect(); if (r.bottom < sb.top || r.top > sb.bottom) continue; }
       // Maßstab aller Transformationen bis hierher: Breite im Fenster ÷ Layoutbreite
       const bezug = el.offsetWidth ? el : el.closest("[style], div, span, p, button") ?? el;
@@ -823,7 +886,9 @@ export function pruefeZielgroesse() {
   const name = (el) => `${el.tagName.toLowerCase()}.${[...el.classList].join(".")} „${(el.getAttribute("aria-label") ?? el.textContent).trim().slice(0, 24)}“`;
   const imBild = rechtecke.filter(({ el, r }) => {
     // Nur was im Fenster liegt (in Scrollbereichen: im sichtbaren Teil)
-    const scroll = el.parentElement?.closest(".dialog-inhalt, .scrollbereich, .karten");
+    let scroll = el.parentElement?.closest(".dialog-inhalt, .scrollbereich, .karten");
+    // ein .scrollbereich, der selbst nicht scrollt, zählt nicht (siehe pruefeUeberlauf)
+    while (scroll && getComputedStyle(scroll).overflowY === "visible") scroll = scroll.parentElement?.closest(".dialog-inhalt, .scrollbereich, .karten");
     if (scroll) {
       const sb = scroll.getBoundingClientRect();
       // Unter einer festen (sticky) Knopfleiste liegt verdeckter, weggescrollter Inhalt: erst nach Scrollen ein Ziel
@@ -834,8 +899,10 @@ export function pruefeZielgroesse() {
           unten = Math.min(unten, leiste.getBoundingClientRect().top, ...[...leiste.querySelectorAll("button")].map((k) => k.getBoundingClientRect().top));
         }
       }
-      // Wie unten unter der Leiste: Liegt die Mitte oben aus dem Bild gescrollt, ist es erst nach Scrollen ein Ziel
-      if (r.top + r.height / 2 <= sb.top || r.top + r.height / 2 >= unten) return false;
+      // Wie unten unter der Leiste: Liegt die Mitte oben aus dem Bild gescrollt, ist es erst nach Scrollen ein Ziel.
+      // 1 px Spielraum: Auf skalierten Bühnen liegen die Kanten auf Bruchteilen von Pixeln, und der Treffertest des
+      // Browsers rundet (gemessen auf 800 × 360: Mitte 0,57 px über der Leiste, getroffen wird die Leiste).
+      if (r.top + r.height / 2 <= sb.top + 1 || r.top + r.height / 2 >= unten - 1) return false;
     }
     const wisch = el.parentElement?.closest(".waagerecht-scroll");
     if (wisch) { const sb = wisch.getBoundingClientRect(); if (r.left < sb.left - 0.5 || r.right > sb.right + 0.5) return false; }
@@ -1003,7 +1070,9 @@ export function pruefeSichereFlaeche(sicher) {
     if (el.closest("[hidden], .feedback:not(.offen), .unsichtbar") || !el.getClientRects().length) continue;
     if (el.closest(".buehne") && hinweis && !hinweis.hidden) continue;
     const r = el.getBoundingClientRect();
-    const scroll = el.parentElement?.closest(".dialog-inhalt, .scrollbereich, .karten");
+    let scroll = el.parentElement?.closest(".dialog-inhalt, .scrollbereich, .karten");
+    // ein .scrollbereich, der selbst nicht scrollt, zählt nicht (siehe pruefeUeberlauf)
+    while (scroll && getComputedStyle(scroll).overflowY === "visible") scroll = scroll.parentElement?.closest(".dialog-inhalt, .scrollbereich, .karten");
     let q = r;
     if (scroll) {
       const sb = scroll.getBoundingClientRect();
@@ -1013,6 +1082,174 @@ export function pruefeSichereFlaeche(sicher) {
     const wisch = el.parentElement?.closest(".waagerecht-scroll");
     if (wisch) { const sb = wisch.getBoundingClientRect(); if (r.left < sb.left - 0.5 || r.right > sb.right + 0.5) continue; }
     if (ausserhalb(q)) befunde.push(`Außerhalb der sicheren Fläche: ${el.tagName.toLowerCase()}.${[...el.classList].join(".")} „${el.textContent.trim().slice(0, 24)}“`);
+  }
+  return befunde;
+}
+
+// ---------- Schleife 17: Spielleiste, feste Knopfleisten, Untertitel über Sheets ----------
+
+/**
+ * Spielleiste (Feedback 101): Menüknopf, Raumname, Spurenbalken, Spurenzähler und alles rechts (Uhr, Punkte, Tür,
+ * Fallpfad, Hanne) liegen nebeneinander, keines über einem anderen, und alle innerhalb der Bühne. Geprüft werden die
+ * Rechtecke der Elemente (nicht nur Text): So fällt auch ein Zähler auf, den das Zifferblatt der Uhr verdeckt.
+ */
+export function pruefeSpielleiste() {
+  const hud = document.querySelector(".hud");
+  if (!hud || hud.closest("[hidden]") || !hud.getClientRects().length) return [];
+  const buehne = document.querySelector(".buehne").getBoundingClientRect();
+  const teile = [...hud.querySelectorAll(".hud-links > *, .spuren .balken, .spuren b, .hud-rechts > *")]
+    .filter((el) => el.getClientRects().length && getComputedStyle(el).visibility !== "hidden")
+    .map((el) => ({ el, r: el.getBoundingClientRect() }));
+  const kurz = (el) => `${[...el.classList].join(".") || el.tagName.toLowerCase()} „${(el.getAttribute("aria-label") ?? el.textContent).trim().slice(0, 16)}“`;
+  const befunde = [];
+  for (const { el, r } of teile) {
+    if (r.left < buehne.left - 0.5 || r.right > buehne.right + 0.5) befunde.push(`Spielleiste: ${kurz(el)} ragt seitlich aus der Bühne`);
+  }
+  for (let i = 0; i < teile.length; i += 1) {
+    for (let j = i + 1; j < teile.length; j += 1) {
+      const a = teile[i]; const b = teile[j];
+      const x = Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left);
+      const y = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top);
+      if (x > 0.5 && y > 0.5) befunde.push(`Spielleiste: Überdeckung ${kurz(a.el)} ↔ ${kurz(b.el)} (${x.toFixed(0)}×${y.toFixed(0)} px)`);
+    }
+  }
+  // Sicherungsfeld (Telefon): Das Feld und seine Anzeigen weichen „Zurück“, Hanne und „Fallakte“ aus. Nach den Schaltern
+  // und Knöpfen selbst gemessen, der Rahmen des Feldes darf unter einen Knopf reichen.
+  const feste = [...document.querySelectorAll(".zurueck-ebene .knopf, .hud .knopf, .inventar .knopf")].filter((el) => el.getClientRects().length);
+  for (const el of document.querySelectorAll(".schalter-feld button, .schalter-anzeige, .schalter-knoepfe button")) {
+    if (!el.getClientRects().length) continue;
+    const r = el.getBoundingClientRect();
+    for (const k of feste) {
+      const q = k.getBoundingClientRect();
+      const x = Math.min(r.right, q.right) - Math.max(r.left, q.left);
+      const y = Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top);
+      if (x > 0.5 && y > 0.5) befunde.push(`Sicherungsfeld: ${kurz(k)} überdeckt ${kurz(el)} (${x.toFixed(0)}×${y.toFixed(0)} px)`);
+    }
+  }
+  return befunde;
+}
+
+/**
+ * Feste Knopfleisten in Sheets und Hanne-Anruf (oberster Dialog; Feedback 94, 95, 98):
+ * 1. Ein Scrollbereich mit klebender Leiste (.raetsel-leiste, .dokument-leiste) hat oben und unten keinen Innenabstand.
+ *    Safari zieht ihn vom Bezugsrahmen klebender Elemente ab; die Leiste stünde dort zu hoch, Inhalt schiene unter ihr
+ *    durch. (Chrome tut das nicht, deshalb prüft der Test die Ursache und nicht das Foto.)
+ * 2. Die Leiste schließt unten mit dem Scrollbereich ab, und ihr deckender Schatten in Flächenfarbe ist vorhanden.
+ * 3. Das aktive Wertefeld (Touch) steht ganz im sichtbaren Teil, über der Leiste, und ist an seiner Mitte antippbar.
+ * 4. „Auflegen“ im Hanne-Anruf ist ohne Scrollen ganz zu sehen und antippbar.
+ */
+export function pruefeFesteLeiste() {
+  const dialog = document.querySelector(".dialog-huelle:last-child .dialog");
+  if (!dialog || document.querySelector(".feedback.offen")) return [];
+  const name = dialog.querySelector(".dialog-titel")?.textContent ?? "?";
+  const befunde = [];
+  const trifft = (el) => {
+    const r = el.getBoundingClientRect();
+    const t = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+    return t === el || el.contains(t);
+  };
+  for (const leiste of dialog.querySelectorAll(".raetsel-leiste, .dokument-leiste")) {
+    const sl = getComputedStyle(leiste);
+    if (sl.position !== "sticky" || !leiste.getClientRects().length) continue;
+    let bereich = leiste.parentElement;
+    while (bereich && bereich !== dialog && getComputedStyle(bereich).overflowY === "visible") bereich = bereich.parentElement;
+    if (!bereich || bereich === dialog) continue;
+    const sb = getComputedStyle(bereich);
+    const innen = parseFloat(sb.paddingTop) + parseFloat(sb.paddingBottom);
+    if (innen > 0.5) befunde.push(`Dialog „${name}“: Scrollbereich mit klebender Leiste hat ${innen.toFixed(0)} px senkrechten Innenabstand (Safari stellt die Leiste um diesen Betrag zu hoch)`);
+    const rb = bereich.getBoundingClientRect();
+    const rl = leiste.getBoundingClientRect();
+    // Nur wenn der Bereich wirklich scrollt und ganz nach oben gescrollt ist, muss die Leiste unten kleben
+    if (bereich.scrollHeight > bereich.clientHeight + 1 && Math.abs(rl.bottom - rb.bottom) > 1.5 && bereich.scrollHeight - bereich.scrollTop - bereich.clientHeight > rl.height) {
+      befunde.push(`Dialog „${name}“: klebende Leiste endet ${(rb.bottom - rl.bottom).toFixed(1)} px über dem unteren Rand des Scrollbereichs`);
+    }
+    if (sl.boxShadow === "none") befunde.push(`Dialog „${name}“: klebende Leiste ohne deckenden Schatten nach unten`);
+    // Wirkung (Rest von Feedback 95): Unter und neben der Leiste ist kein Inhalt des Scrollbereichs zu treffen. Geprüft
+    // wird per Treffertest in den untersten 3 Pixeln des Scrollbereichs und an beiden Seitenrändern auf Höhe der
+    // Leiste, bei gescrolltem Inhalt (in der Mitte, damit Inhalt darunter liegt). Erlaubt sind die Leiste selbst und
+    // alles außerhalb des Scrollbereichs (der feste Streifen des Sheets).
+    if (bereich.scrollHeight > bereich.clientHeight + 1) {
+      const vorher = bereich.scrollTop;
+      bereich.scrollTop = Math.max(0, (bereich.scrollHeight - bereich.clientHeight) / 2);
+      const q = bereich.getBoundingClientRect();
+      const l = leiste.getBoundingClientRect();
+      const punkte = [];
+      for (let i = 1; i < 16; i += 1) for (const dy of [0.5, 1.5, 2.5]) punkte.push([q.left + (q.width * i) / 16, q.bottom - dy]);
+      for (let y = l.top + 2; y < q.bottom; y += 6) punkte.push([q.left + 1, y], [q.left + 3, y], [q.right - 1.5, y], [q.right - 3, y]);
+      const durch = punkte.map(([x, y]) => [x, y, document.elementFromPoint(x, y)]).find(([, , t]) => t && bereich.contains(t) && t !== bereich && !leiste.contains(t));
+      if (durch) {
+        const [x, y, t] = durch;
+        befunde.push(`Dialog „${name}“: Inhalt scheint an der festen Leiste durch (${t.className || t.tagName} bei ${(x - q.left).toFixed(0)}/${(q.bottom - y).toFixed(1)} px vom unteren Rand des Scrollbereichs)`);
+      }
+      bereich.scrollTop = vorher;
+    }
+  }
+  const aktiv = dialog.querySelector(".wertfeld input.aktiv");
+  if (aktiv) {
+    const bereich = dialog.querySelector(".dialog-inhalt");
+    const rb = bereich.getBoundingClientRect();
+    let unten = rb.bottom;
+    for (const leiste of bereich.querySelectorAll(".raetsel-leiste")) if (getComputedStyle(leiste).position === "sticky") unten = Math.min(unten, leiste.getBoundingClientRect().top);
+    const r = aktiv.getBoundingClientRect();
+    if (r.top < rb.top - 1 || r.bottom > unten + 1 || !trifft(aktiv)) befunde.push(`Dialog „${name}“: aktives Eingabefeld „${aktiv.dataset.feld}“ liegt nicht im sichtbaren Bereich über der Knopfleiste`);
+  }
+  const auflegen = dialog.querySelector(".auflegen");
+  if (auflegen) {
+    const r = auflegen.getBoundingClientRect();
+    const b = document.querySelector(".buehne").getBoundingClientRect();
+    if (r.top < b.top - 0.5 || r.bottom > b.bottom + 0.5 || !trifft(auflegen)) befunde.push("Hanne-Anruf: „Auflegen“ ist nicht ohne Scrollen erreichbar");
+    for (const el of dialog.querySelectorAll(".hanne-verlauf")) {
+      if (getComputedStyle(el).overflowY !== "visible" && el.contains(auflegen)) befunde.push("Hanne-Anruf: „Auflegen“ steht im scrollenden Gespräch");
+    }
+  }
+  return befunde;
+}
+
+/**
+ * Untertitel über einem Vollbild-Sheet (Telefon quer; Feedback 99): Der Kasten liegt oben über dem Titel. Er überdeckt
+ * weder die Knöpfe im Kopf noch Text des Inhalts (Aufgabe, Papier), der Titel darunter ist so lange ausgeblendet, und der
+ * Weiter-Hinweis liegt im Kasten und nicht über dessen Text.
+ */
+export function pruefeUntertitelImSheet() {
+  const kasten = document.querySelector(".untertitel:not([hidden]) .untertitel-box");
+  const dialog = document.querySelector(".dialog-huelle:last-child .dialog");
+  if (!kasten || !dialog || !document.documentElement.classList.contains("format-kompakt")
+    || !dialog.matches(".dokument-dialog, .mappe-dialog, .fallakte-dialog, .raetsel-dialog, .konfrontation-dialog")) return [];
+  const befunde = [];
+  const k = kasten.getBoundingClientRect();
+  const schneidet = (r) => Math.min(k.right, r.right) - Math.max(k.left, r.left) > 1 && Math.min(k.bottom, r.bottom) - Math.max(k.top, r.top) > 1;
+  // Knöpfe im Kopf; dazu PRÜFEN, wenn es auf sehr niedrigen Telefonen im Kopf steht (Feedback 96)
+  const kopfUnten = dialog.querySelector(".dialog-kopf").getBoundingClientRect().bottom;
+  const imKopf = [...dialog.querySelectorAll("[data-pruefen]")].filter((el) => el.getClientRects().length && el.getBoundingClientRect().top < kopfUnten);
+  for (const knopf of [...dialog.querySelectorAll(".dialog-kopf button"), ...imKopf]) {
+    if (schneidet(knopf.getBoundingClientRect())) befunde.push(`Untertitel überdeckt den Kopfknopf „${(knopf.getAttribute("aria-label") ?? knopf.textContent).trim()}“`);
+  }
+  const titel = dialog.querySelector(".dialog-titel");
+  if (titel && schneidet(titel.getBoundingClientRect()) && getComputedStyle(titel).visibility !== "hidden") befunde.push("Untertitel liegt über dem sichtbaren Dialogtitel");
+  const inhalt = dialog.querySelector(".dialog-inhalt");
+  const gaenger = document.createTreeWalker(inhalt, NodeFilter.SHOW_TEXT);
+  let gemeldet = false;
+  for (let knoten = gaenger.nextNode(); knoten && !gemeldet; knoten = gaenger.nextNode()) {
+    if (!knoten.textContent.trim() || !knoten.parentElement.getClientRects().length) continue;
+    const rg = document.createRange();
+    rg.selectNodeContents(knoten);
+    for (const q of rg.getClientRects()) {
+      // nur Text, der im Scrollbereich zu sehen ist
+      const ib = inhalt.getBoundingClientRect();
+      if (q.bottom <= ib.top || q.top >= ib.bottom || q.width < 1) continue;
+      if (schneidet(q)) { befunde.push(`Untertitel überdeckt Text des Dialogs („${knoten.textContent.trim().slice(0, 24)}“)`); gemeldet = true; break; }
+    }
+  }
+  const hinweis = kasten.querySelector(".weiter-hinweis");
+  const text = kasten.querySelector("p");
+  if (hinweis && text) {
+    const h = hinweis.getBoundingClientRect();
+    if (h.left < k.left - 0.5 || h.right > k.right + 0.5 || h.top < k.top - 0.5 || h.bottom > k.bottom + 0.5) befunde.push("Weiter-Hinweis ragt aus dem Untertitel-Kasten");
+    const rg = document.createRange();
+    rg.selectNodeContents(text);
+    for (const q of rg.getClientRects()) {
+      if (Math.min(h.right, q.right) - Math.max(h.left, q.left) > 1 && Math.min(h.bottom, q.bottom) - Math.max(h.top, q.top) > 3) { befunde.push("Weiter-Hinweis liegt über dem Untertiteltext"); break; }
+    }
   }
   return befunde;
 }

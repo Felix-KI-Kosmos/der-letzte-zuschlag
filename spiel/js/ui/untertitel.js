@@ -52,6 +52,13 @@ export class Untertitel {
     this.einstellungen = einstellungen;
     this.blasenZeilen = new Set();
     this.blasenTimer = null;
+    // Höhe des Untertitels als --untertitel-h an der Bühne (Bühnenpixel, 0 ohne Untertitel). Auf dem Telefon liegt er
+    // über dem Kopf eines Sheets; ist er höher als der Kopf, wächst der Kopf mit, damit er nie über dem Inhalt liegt
+    // (mobil.css, Feedback 99).
+    if (typeof ResizeObserver === "function") {
+      const buehne = element.closest(".buehne");
+      new ResizeObserver(() => buehne?.style.setProperty("--untertitel-h", `${element.offsetHeight}px`)).observe(element);
+    }
   }
 
   zeige(id) {
@@ -62,12 +69,15 @@ export class Untertitel {
       this.element.hidden = true;
       return;
     }
-    if (this.blasenZeilen.has(id)) {
-      this.blasenZeilen.delete(id);
+    // Hanne meldet sich ungefragt: als Sprechblase. Ist ein Dialog offen, läge die Blase unter ihm (Feedback 111, nach
+    // drei Fehlversuchen im Rätsel). Dann steht die Zeile wie jede andere Sprachzeile als Untertitel beim Dialog, und
+    // zwar auch, wenn Untertitel abgeschaltet sind: Sonst ginge die Meldung bei „Ton aus“ verloren.
+    const meldung = this.blasenZeilen.delete(id);
+    if (meldung && !offeneDialoge()) {
       this.#blase(id);
       return;
     }
-    if (!this.einstellungen.untertitel) return;
+    if (!meldung && !this.einstellungen.untertitel) return;
     const sprecher = sprecherVon(id);
     const text = h("span");
     this.element.replaceChildren(h("div", { class: "untertitel-box", dataset: { zeile: id } },

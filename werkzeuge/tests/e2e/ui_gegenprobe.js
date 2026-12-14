@@ -10,7 +10,8 @@ import { chromium } from "playwright-core";
 import { neuerZustand, SPEICHER_SCHLUESSEL } from "../../../spiel/js/zustand.js";
 import { pruefeKontraste, pruefeKontrastPixel, pruefeUeberlauf, pruefeFallpfad, pruefeTextUeberlappung, pruefeDokumentDialog, pruefeRaetselOhneScrollen,
   pruefePrimaeraktion, pruefeGrosseSchrift, pruefeFokusring, pruefeRundeBedienelemente,
-  pruefeSchriftgroesse, pruefeZielgroesse, pruefeHotspotFlaechen, pruefeHoverRegeln, pruefeSeiteFest, pruefeSichereFlaeche } from "./ui_pruefungen.js";
+  pruefeSchriftgroesse, pruefeZielgroesse, pruefeHotspotFlaechen, pruefeHoverRegeln, pruefeSeiteFest, pruefeSichereFlaeche,
+  pruefeSpielleiste, pruefeFesteLeiste, pruefeUntertitelImSheet } from "./ui_pruefungen.js";
 import { GERAETE, kontextOptionen, sicherSkript } from "./geraete.js";
 
 const WURZEL = fileURLToPath(new URL("../../../", import.meta.url));
@@ -97,6 +98,7 @@ async function mobilPruefungen() {
     ...(await page.evaluate(pruefeZielgroesse)), ...(await page.evaluate(pruefeHotspotFlaechen)),
     ...(await page.evaluate(pruefeRaetselOhneScrollen)), ...(await page.evaluate(pruefeUeberlauf)),
     ...(await page.evaluate(pruefeRundeBedienelemente)),
+    ...(await page.evaluate(pruefeSpielleiste)), ...(await page.evaluate(pruefeFesteLeiste)), ...(await page.evaluate(pruefeUntertitelImSheet)),
   ];
 }
 const r1Tisch = { ...r1, ansichten: ["R1_SCHREIBTISCH"] };
@@ -104,6 +106,19 @@ const TELEFON = "telefon-quer-844x390";
 const TABLET = "tablet-hoch-768x1024";
 const NIEDRIG = "telefon-quer-874x292-leisten";
 // [Prüfung, Gerät, Spielstand, Ansicht öffnen, eingeschleuster Fehler, erwartete Meldung]
+// Rätsel-Sheet öffnen und einen Untertitel darüber zeigen, sobald das Spiel still ist (eine Sprachzeile des Panels
+// würde ihn sonst wieder ausblenden)
+const UNTERTITEL_IM_SHEET = `ui.raetselPanel('R4_P4');
+  return new Promise((fertig) => {
+    let still = 0;
+    const warte = () => {
+      still = window.spielTest.ruhig() ? still + 1 : 0;
+      if (still < 5) { setTimeout(warte, 100); return; }
+      ui.untertitel.zeige('H_GEN_EXPLORE');
+      fertig();
+    };
+    setTimeout(warte, 300);
+  });`;
 const MOBIL_FAELLE = [
   ["Touch: Fließtext unter 14 px", TELEFON, r1, "ui.raetselPanel('R1_P2')", { css: ".raetsel-dialog .aufgabe { font-size: 12px !important; }" }, /Schrift [\d.]+ px < 14 px \(Fließtext\)/],
   ["Touch: Beschriftung unter 12 px", TABLET, r1, "", { css: ".hud .raumname { font-size: 10px !important; }" }, /Schrift [\d.]+ px < 12 px/],
@@ -125,6 +140,23 @@ const MOBIL_FAELLE = [
   ["Touch: runder Inventar-Schalter oval", TELEFON, r1, "", { css: ".format-kompakt .inventar .inventar-schalter { width: 45px !important; height: 51px !important; }" }, /nicht kreisrund .*inventar-schalter/],
   ["Touch: Einstellungszeile mit Umschalter unter 44 px", TELEFON, r1, "ui.oeffneEinstellungen()", { css: ".buehne .einstellung:has(> .umschalter) { min-height: 0 !important; margin-block: 0 !important; }" }, /Ziel \d+ × \d+ px < 44 px: label\.einstellung/],
   ["Touch: Mitte eines Hotspots unter einem Bedienelement", TELEFON, r1, "", { js: "const h = document.querySelector('.szene:not([hidden]) .szene-ui:last-child > .hotspot:not(.teil)'); const r = h.getBoundingClientRect(); const b = document.createElement('button'); b.textContent = 'x'; Object.assign(b.style, { position: 'fixed', left: `${r.left + r.width / 2 - 15}px`, top: `${r.top + r.height / 2 - 15}px`, width: '30px', height: '30px', zIndex: 99 }); document.body.append(b);" }, /Mitte verdeckt von button/],
+  // Schleife 17: Spielleiste, feste Knopfleisten, aktives Feld, „Auflegen“, Untertitel über einem Sheet
+  ["Spielleiste: Zähler unter der Uhr (Feedback 101)", TABLET, r1, "", { css: ".hud .uhr { transform: translateX(-90px) !important; }" }, /Spielleiste: Überdeckung .*uhr/],
+  ["Spielleiste: langer Raumname ohne Kürzung liegt über Balken und Zähler", TABLET, r1, "", { css: ".hud .raumname { min-width: 520px !important; flex: none !important; }" }, /Spielleiste: Überdeckung raumname .* ↔ (balken|b) /],
+  ["Spielleiste: Knopf ragt aus der Bühne", TABLET, r1, "", { css: ".hud .hud-rechts { margin-right: -60px !important; }" }, /Spielleiste: .* ragt seitlich aus der Bühne/],
+  ["Feste Leiste: Scrollbereich mit Innenabstand (Feedback 95)", NIEDRIG, r1, "ui.raetselPanel('R2_P2')", { css: ".raetsel-dialog .dialog-inhalt { padding-top: 10px !important; }" }, /Scrollbereich mit klebender Leiste hat 10 px senkrechten Innenabstand/],
+  ["Feste Leiste: steht zu hoch", NIEDRIG, r1, "ui.raetselPanel('R2_P2')", { css: ".raetsel-leiste { bottom: 12px !important; }" }, /klebende Leiste endet 1\d\.\d px über dem unteren Rand/],
+  ["Werte: aktives Feld unter der Leiste (Feedback 94)", NIEDRIG, r1, "ui.raetselPanel('R2_P2')", { js: "document.querySelectorAll('.wertfeld input')[1].focus(); document.querySelector('.raetsel-dialog .dialog-inhalt').scrollTop = 0;" }, /aktives Eingabefeld .* liegt nicht im sichtbaren Bereich/],
+  ["Hanne: „Auflegen“ erst nach Scrollen (Feedback 98)", NIEDRIG, r1, "ui.oeffneHanne()", { css: ".hanne-verlauf { overflow: visible !important; flex: none !important; min-height: 520px !important; }" }, /„Auflegen“ ist nicht ohne Scrollen erreichbar/],
+  ["Untertitel über dem Aufgabentext (Feedback 99)", NIEDRIG, r1, UNTERTITEL_IM_SHEET, { css: ".untertitel { top: 40px !important; } .dialog-kopf { min-height: 0 !important; }" }, /Untertitel überdeckt Text des Dialogs/],
+  ["Untertitel über sichtbarem Titel", NIEDRIG, r1, UNTERTITEL_IM_SHEET, { css: ".dialog-titel { visibility: visible !important; }" }, /Untertitel liegt über dem sichtbaren Dialogtitel/],
+  ["Untertitel über den Kopfknöpfen", NIEDRIG, r1, UNTERTITEL_IM_SHEET, { css: ".untertitel { right: 60px !important; }" }, /Untertitel überdeckt den Kopfknopf/],
+  // Zweite Runde: Wirkung der festen Leiste, PRÜFEN im Kopf und Unterlagen-Spalte (Feedback 95, 96)
+  ["Feste Leiste: Inhalt scheint am unteren Rand durch (Rest von 95)", NIEDRIG, r1, "ui.raetselPanel('R2_P2')", { css: ".raetsel-leiste { clip-path: inset(0 0 5px 0) !important; } .raetsel-dialog::after { content: none !important; }" }, /Inhalt scheint an der festen Leiste durch/],
+  ["PRÜFEN im Kopf über „Hanne anrufen“", NIEDRIG, r1, "ui.raetselPanel('R4_P4')", { css: ".aktionen-oben .raetsel-leiste > .knopf { right: 150px !important; }" }, /PRÜFEN im Kopf liegt über „/],
+  ["PRÜFEN im Kopf über dem Titel", NIEDRIG, r1, "ui.raetselPanel('R4_P4')", { css: ".aktionen-oben .raetsel-leiste > .knopf { right: auto !important; left: 40px !important; }" }, /PRÜFEN im Kopf liegt über dem Titel/],
+  ["Hochformat: Tür-Panel nach links gerückt (Befund 118)", TABLET, r1, "ui.raetselPanel('R1_T')", { css: ".raetsel-dialog .dialog-inhalt { align-items: flex-start !important; }" }, /Inhalt nur \d+ von \d+ px breit/],
+  ["Unterlagen-Spalte wandert beim Scrollen", NIEDRIG, r1, "ui.raetselPanel('R4_P4')", { css: ".aktionen-oben .unterlagen { position: relative !important; top: 0 !important; }" }, /Unterlagen-Spalte wandert beim Scrollen/],
 ];
 
 // [Prüfung, Spielstand, Ansicht öffnen, eingeschleuster Fehler (CSS oder Skript), erwartete Meldung]

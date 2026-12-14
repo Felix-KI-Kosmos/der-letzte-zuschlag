@@ -1,7 +1,7 @@
 // Hanne anrufen: gestufte Hinweise zum aktuell sinnvollen Rätsel.
 import { daten, t, bildPfad } from "../daten.js";
 import { hinweisZeilen } from "../logik/wertung.js";
-import { h, icon, ersetze } from "./dom.js";
+import { h, icon, ersetze, holeInSicht } from "./dom.js";
 import { oeffneDialog } from "./dialog.js";
 
 const STUFEN = ["UI_DENKANSTOSS", "UI_KONKRET", "UI_LOESUNG"];
@@ -17,15 +17,18 @@ export function zeigeHanne(spiel) {
     h("img", { class: "portraet", src: bildPfad("P_HANNE_TELEFON"), alt: "" }),
     h("b", { class: "name", text: t("UI_HANNE_TITEL") }),
     h("p", { class: "rolle", text: t("UI_HANNE_ROLLE") }));
-  const spalte = (...kinder) => h("div", { class: "hanne-spalte" }, ...kinder);
+  // Gespräch (Blasen und Hinweisstufen) und darunter „Auflegen“ in einer eigenen Zeile: Auf dem Telefon scrollt nur das
+  // Gespräch, „Auflegen“ bleibt ohne Scrollen sichtbar (Feedback 98). In der Zeile steht auch die Marke „Nach unten scrollen“.
+  const spalte = (...kinder) => h("div", { class: "hanne-spalte" },
+    h("div", { class: "hanne-verlauf scrollbereich" }, ...kinder),
+    h("div", { class: "hanne-fuss aktionszeile" }, auflegen(dialog)));
 
   if (!ziel) {
     const zeile = spiel.hanneOhneZiel();
     const offen = spiel.z.phase === "raum" ? spiel.offeneSpuren() : "";
     ersetze(dialog.inhalt, figur, spalte(
       h("div", { class: "blase benutzt", text: t(zeile) }),
-      offen ? h("p", { class: "hinweis-ziel", dataset: { offeneSpuren: "" }, text: t("UI_OFFENE_SPUREN", { spuren: offen }) }) : null,
-      auflegen(dialog)));
+      offen ? h("p", { class: "hinweis-ziel", dataset: { offeneSpuren: "" }, text: t("UI_OFFENE_SPUREN", { spuren: offen }) }) : null));
     spiel.sage([zeile]);
     return dialog.ergebnis.then(() => spiel.klang.stoppe());
   }
@@ -53,8 +56,11 @@ export function zeigeHanne(spiel) {
           gesperrtBis = performance.now() + SPERRE_MS;
           const kauf = spiel.kaufeHinweis(ziel);
           zeichne();
-          // Fokus auf den eben aufgedeckten Hinweis, nicht auf die nächste kostenpflichtige Stufe.
-          dialog.panel.querySelector(`[data-hinweis-text="${i + 1}"]`)?.focus({ preventScroll: true });
+          // Fokus auf den eben aufgedeckten Hinweis, nicht auf die nächste kostenpflichtige Stufe; der Hinweis wird in
+          // den sichtbaren Teil des Gesprächs geholt.
+          const hinweis = dialog.panel.querySelector(`[data-hinweis-text="${i + 1}"]`);
+          hinweis?.focus({ preventScroll: true });
+          holeInSicht(hinweis);
           await kauf;
         },
       }, offen ? null : icon("schloss"), h("span", { text: t(text) }), h("small", { text: `−${daten.spiel.punkte.hinweis[i]}` }));
@@ -64,8 +70,7 @@ export function zeigeHanne(spiel) {
     dialog.inhalt.replaceChildren(figur, spalte(
       h("div", { class: "blase hinweis-ziel", text: t("UI_HINWEIS_ZU", { titel }) }),
       ...gekaufteBlasen,
-      knoepfe.length ? h("div", { class: "stufen" }, knoepfe) : null,
-      auflegen(dialog)));
+      knoepfe.length ? h("div", { class: "stufen" }, knoepfe) : null));
   };
   zeichne();
   return dialog.ergebnis.then(() => spiel.klang.stoppe());

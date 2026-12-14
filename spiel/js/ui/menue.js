@@ -1,10 +1,13 @@
 // Spielmenü, Einstellungen und Sicherheitsabfragen.
 import { t } from "../daten.js";
-import { h, knopf, icon, tastaturBenutzt, touchEingabe } from "./dom.js";
+import { h, knopf, icon, tastaturBenutzt, touchEingabe, touchWebkit } from "./dom.js";
 import { oeffneDialog } from "./dialog.js";
 
-// Vollbild, wo der Browser es anbietet (Desktop, Android, iPad; nicht Safari auf dem iPhone).
-const vollbildMoeglich = () => Boolean(document.fullscreenEnabled || document.webkitFullscreenEnabled);
+// Vollbild, wo der Browser es anbietet und es beim Spielen hält (Desktop, Android). Nicht in Safari auf iPhone und iPad
+// (Feedback 92, 93): Das iPhone hat keine Vollbild-Schnittstelle, und auf dem iPad legt Safari im Vollbild ein
+// Schließen-Kreuz über den Menüknopf und beendet das Vollbild bei jeder Ziehbewegung nach unten (Drehscheiben). Das ist
+// eine Geste des Systems und nicht abstellbar; dort steht stattdessen der Hinweis auf den Home-Bildschirm.
+const vollbildMoeglich = () => Boolean(document.fullscreenEnabled || document.webkitFullscreenEnabled) && !touchWebkit();
 const imVollbild = () => Boolean(document.fullscreenElement || document.webkitFullscreenElement);
 function schalteVollbild() {
   const el = document.documentElement;
@@ -13,6 +16,10 @@ function schalteVollbild() {
 }
 // Als Web-App vom Home-Bildschirm gestartet? Dann gibt es keine Browserleisten mehr.
 const alsApp = () => Boolean(window.navigator.standalone) || window.matchMedia?.("(display-mode: standalone), (display-mode: fullscreen)").matches;
+
+/** Hinweis „Zum Home-Bildschirm“: auf Touch-Geräten ohne Vollbild, solange das Spiel im Browser läuft (nicht als App). */
+const homescreenHinweis = () => (!vollbildMoeglich() && (touchEingabe() || touchWebkit()) && !alsApp()
+  ? h("p", { class: "tastenhilfe homescreen-hinweis", text: t("UI_HOMESCREEN_HINWEIS") }) : null);
 
 /** Tastenhilfe nur, wenn eine Tastatur benutzt wurde (am Touch-Gerät erst nach dem ersten Tastendruck). */
 const tastenhilfe = () => (tastaturBenutzt() ? h("p", { class: "tastenhilfe", text: t("UI_TASTEN") }) : null);
@@ -68,8 +75,8 @@ export function zeigeEinstellungen({ einstellungen, aendern, zuruecksetzen }) {
       const eingabe = h("input", { id: "schalter-vollbild", class: "umschalter", type: "checkbox", role: "switch", checked: imVollbild(), onchange: () => schalteVollbild() });
       return h("label", { class: "einstellung" }, h("span", { text: t("UI_VOLLBILD") }), eingabe);
     })() : null,
-    // Ohne Vollbild-Schnittstelle (iPhone) und im Browser: Hinweis auf den Home-Bildschirm.
-    !vollbildMoeglich() && touchEingabe() && !alsApp() ? h("p", { class: "tastenhilfe homescreen-hinweis", text: t("UI_HOMESCREEN_HINWEIS") }) : null,
+    // Ohne Vollbild (iPhone, iPad) und im Browser: Hinweis auf den Home-Bildschirm.
+    homescreenHinweis(),
     zuruecksetzen ? h("div", { class: "aktionen" }, h("button", {
       type: "button", class: "textknopf rot", onclick: async () => {
         if (await frage(t("UI_RESET_FRAGE"), t("UI_RESET"))) { dialog.schliessen(null); zuruecksetzen(); }
@@ -95,6 +102,8 @@ export function zeigeMenue({ imRaum, status, raumziel, fallpfad, einstellungen, 
     eintrag("UI_EINSTELLUNGEN", einstellungen),
     vollbildMoeglich() ? eintrag(imVollbild() ? "UI_VOLLBILD_BEENDEN" : "UI_VOLLBILD", schalteVollbild) : null,
     eintrag("UI_HAUPTMENUE", hauptmenue)),
+  // Wo sonst „Vollbild“ stünde (iPhone, iPad): der Hinweis auf den Home-Bildschirm
+  homescreenHinweis(),
   tastenhilfe()].filter(Boolean)); // append() schriebe null als Text
   return dialog.ergebnis;
 }

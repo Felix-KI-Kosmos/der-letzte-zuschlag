@@ -289,7 +289,10 @@ export class Spiel {
     this.aendere((z) => { z.fehlversuche[id] = (z.fehlversuche[id] ?? 0) + 1; });
     if (this.z.fehlversuche[id] >= daten.spiel.fehlversuche_bis_hanne && !this.z.flags[`hanne_angeboten:${id}`]) {
       this.setze(`hanne_angeboten:${id}`);
-      nachZeit(() => this.hanneMeldetSich(daten.spiel.allgemeine_hinweise.fehlversuche), this.testmodus ? 0 : 1800);
+      // Solange „Das passt noch nicht“ offen ist, wäre Hannes Satz nicht zu sehen, und „Nochmal“ bräche ihn ab (Feedback
+      // 117). Sie wartet deshalb das Schließen ab und meldet sich kurz danach; ist das Rätsel dann gelöst, gar nicht.
+      const melden = () => { if (!this.z?.geloest[id]) this.hanneMeldetSich(daten.spiel.allgemeine_hinweise.fehlversuche); };
+      nachZeit(() => this.ui.nachRueckmeldung(() => nachZeit(melden, this.testmodus ? 0 : 400)), this.testmodus ? 0 : 1400);
     }
   }
 

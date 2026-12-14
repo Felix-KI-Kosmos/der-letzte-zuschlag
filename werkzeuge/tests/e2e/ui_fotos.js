@@ -13,7 +13,8 @@ import { chromium } from "playwright-core";
 import { neuerZustand, SPEICHER_SCHLUESSEL, EINSTELLUNGEN_SCHLUESSEL } from "../../../spiel/js/zustand.js";
 import { pruefeKontraste, pruefeKontrastPixel, pruefeUeberlauf, pruefeFallpfad, pruefeTextUeberlappung, pruefeDokumentDialog, pruefeRaetselOhneScrollen,
   pruefePrimaeraktion, pruefeGrosseSchrift, pruefeFokusring, pruefeRundeBedienelemente,
-  pruefeSchriftgroesse, pruefeZielgroesse, pruefeHotspotFlaechen, pruefeHoverRegeln, pruefeSeiteFest, pruefeSichereFlaeche } from "./ui_pruefungen.js";
+  pruefeSchriftgroesse, pruefeZielgroesse, pruefeHotspotFlaechen, pruefeHoverRegeln, pruefeSeiteFest, pruefeSichereFlaeche,
+  pruefeSpielleiste, pruefeFesteLeiste, pruefeUntertitelImSheet } from "./ui_pruefungen.js";
 import { GERAETE, kontextOptionen, sicherSkript } from "./geraete.js";
 
 const GROSS = Boolean(process.env.GROSS);
@@ -55,6 +56,10 @@ const basis = `http://127.0.0.1:${server.address().port}/spiel/?test=1`;
 const spielDaten = await json("spiel/daten/spiel.json");
 const raetsel = await json("spiel/daten/raetsel.json");
 const start = spielDaten.startinventar;
+// Zeile mit der längsten ersten Untertitel-Seite (für die Ansicht „Untertitel über einem Rätsel“)
+const { seiten } = await import("../../../spiel/js/ui/untertitel.js");
+const LAENGSTE_ZEILE = Object.entries(await json("spiel/assets/audio/untertitel.json"))
+  .map(([id, zeile]) => [id, seiten(zeile.text)[0].length]).sort((a, b) => b[1] - a[1])[0][0];
 const ALLE_BEWEISE = ["I_PRISMA", "I_NOTIZBUCH", "I_G07", "I_EMAIL", "I_RFA", "I_PROVENIENZ", "I_CVR", "I_DOSSIER", "I_ZUTRITT", "I_WLAN"];
 const geloestBis = (raeume) => Object.fromEntries(Object.entries(raetsel).filter(([, r]) => raeume.includes(r.raum)).map(([id]) => [id, true]));
 const flagsBetreten = (raeume) => Object.fromEntries(raeume.map((r) => [`betreten:${r}`, true]));
@@ -154,6 +159,10 @@ async function foto(name, { maus = [4, HOEHE - 4] } = {}) {
   const sicher = GERAET?.sicher ?? { l: 0, r: 0, o: 0, u: 0 };
   for (const b of await page.evaluate(pruefeSeiteFest)) befunde.push(`${name}: ${b}`);
   for (const b of await page.evaluate(pruefeSichereFlaeche, sicher)) befunde.push(`${name}: ${b}`);
+  // Schleife 17: Spielleiste ohne Überdeckung, feste Knopfleisten (auch „Auflegen“), Untertitel über Sheets
+  for (const b of await page.evaluate(pruefeSpielleiste)) befunde.push(`${name}: ${b}`);
+  for (const b of await page.evaluate(pruefeFesteLeiste)) befunde.push(`${name}: ${b}`);
+  for (const b of await page.evaluate(pruefeUntertitelImSheet)) befunde.push(`${name}: ${b}`);
   if (TOUCH) {
     for (const b of await page.evaluate(pruefeSchriftgroesse)) befunde.push(`${name}: ${b}`);
     for (const b of await page.evaluate(pruefeHoverRegeln)) befunde.push(`${name}: ${b}`);
@@ -233,6 +242,24 @@ const ANSICHTEN = [
   ["53_pausenmenue_einstellungen", "r1", async () => { await tippe(page.locator('[data-hud="menue"]')); await ruhe(); await tippe(page.getByRole("button", { name: /Einstellungen/i }).last()); }],
   // Feedback 89: Raum mit Hotspots oben in der Mitte (Notlicht unter der Spielleiste?)
   ["54_raum_r4", "r4", async () => { await page.waitForTimeout(4300); }],
+  // Schleife 17 (Feedback 94, 98, 99): zweites Wertefeld aktiv, langer Hanne-Anruf, Untertitel über Dokument und Rätsel
+  ["55_r2p2_zweites_feld", "r1", async () => {
+    await mitUi("ui.raetselPanel('R2_P2')");
+    await ruhe();
+    if (TOUCH) for (const z of "1938") await tippe(page.locator(`[data-wert-taste="${z}"]`));
+    else { await page.locator(".wertfeld input").first().fill("1938"); await page.locator(".wertfeld input").nth(1).focus(); }
+  }],
+  ["56_hanne_zwei_hinweise", "r1", async () => {
+    await tippe(page.locator('[data-hud="hanne"]'));
+    for (const stufe of [1, 2]) { await ruhe(); await page.waitForTimeout(700); await tippe(page.locator(`[data-stufe="${stufe}"]`)); }
+  }],
+  ["57_dok_brief_untertitel", "r3", async () => { await mitUi("ui.dokument('D_PROVENIENZ')"); await ruhe(); await mitUi("ui.untertitel.zeige('H_GEN_EXPLORE')"); }],
+  ["58_raetsel_untertitel_lang", "r5", async () => {
+    await mitUi("ui.raetselPanel('R3_P3')");
+    await ruhe();
+    // Längste Seite aller Untertitel (bis 170 Zeichen): Der Kasten darf auch dann nichts vom Inhalt verdecken
+    await mitUi("ui.untertitel.zeige(arg)", LAENGSTE_ZEILE);
+  }],
 ];
 
 if (!process.env.NUR) await rm(AUSGABE, { recursive: true, force: true }); // mit NUR nur einzelne Fotos ersetzen

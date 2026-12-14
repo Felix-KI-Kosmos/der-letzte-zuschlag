@@ -1,5 +1,5 @@
 // Modale Dialoge als Stapel: Fokusfalle, Escape schließt den obersten, Fokus kehrt danach zurück.
-import { h, icon, wiederfindSelektor, fokussiere } from "./dom.js";
+import { h, icon, wiederfindSelektor, fokussiere, holeInSicht } from "./dom.js";
 
 const stapel = [];
 let ebene = null;
@@ -73,8 +73,11 @@ export function oeffneDialog({ klasse = "", titel = "", schliessbar = true, schl
 function beobachteUeberlauf(panel, inhalt) {
   const marke = h("div", { class: "mehr-marke", "aria-hidden": "true" }, icon("zurueck", "i pfeil"), h("span", { text: mehrText }));
   const pruefe = () => {
-    const bereich = inhalt.querySelector(".scrollbereich") ?? inhalt;
-    const mehr = bereich.scrollHeight - bereich.scrollTop - bereich.clientHeight > 2;
+    const bereich = scrollbereichVon(inhalt);
+    // Der untere Innenabstand des Scrollbereichs zählt nicht als Inhalt (Feedback 116: Im Hanne-Anruf stand die Marke
+    // noch da, obwohl die letzte Antwort ganz zu sehen war und nur noch der Rand unter ihr fehlte).
+    const rand = parseFloat(getComputedStyle(bereich).paddingBottom) || 0;
+    const mehr = bereich.scrollHeight - bereich.scrollTop - bereich.clientHeight > 2 + rand;
     const ueberlauf = bereich.scrollHeight > bereich.clientHeight + 1;
     lesbarPerTastatur(panel, bereich, ueberlauf);
     const zeile = inhalt.querySelector(".aktionszeile");
@@ -84,6 +87,8 @@ function beobachteUeberlauf(panel, inhalt) {
     marke.hidden = !mehr;
     panel.classList.toggle("ueberlauf", mehr);
     for (const el of panel.querySelectorAll(".hat-mehr")) if (el !== bereich) el.classList.remove("hat-mehr");
+    // Wechselt der Scrollbereich (anderes Format nach Drehen oder Größenänderung), gibt der alte Tastaturfokus und Rolle ab
+    for (const el of [inhalt, ...inhalt.querySelectorAll("[data-scroll-fokus]")]) if (el !== bereich) lesbarPerTastatur(panel, el, false);
     // Der Streifen bleibt frei, solange der Bereich überhaupt scrollt (nicht nur, solange unten noch etwas liegt):
     // Sonst wüchse der Bereich am Ende um den Streifen, und der Inhalt spränge unter dem Finger bzw. dem Fokus.
     bereich.classList.toggle("hat-mehr", ueberlauf && !zeile);
@@ -125,24 +130,22 @@ function lesbarPerTastatur(panel, bereich, ueberlauf) {
   }
 }
 
+/**
+ * Der Scrollbereich eines Dialoginhalts: das Element mit der Klasse .scrollbereich (z. B. das Papier eines Dokuments),
+ * sonst der ganze Inhalt. Auf sehr niedrigen Bühnen scrollt bei Dokumenten der ganze Inhalt samt Aufgabe (mobil.css,
+ * Feedback 96); der innere Bereich hat dann overflow: visible und zählt nicht.
+ */
+function scrollbereichVon(inhalt) {
+  const innen = inhalt.querySelector(".scrollbereich");
+  return innen && ["auto", "scroll"].includes(getComputedStyle(innen).overflowY) ? innen : inhalt;
+}
+
 /** Nächster überlaufender Scrollbereich um das Element herum (innerhalb des Dialogs), sonst der des Dialogs. */
 function scrollbereichFuer(dialog, el) {
   const scrollt = (e) => ["auto", "scroll"].includes(getComputedStyle(e).overflowY) && e.scrollHeight > e.clientHeight + 1;
   for (let e = el; e && e !== dialog.panel; e = e.parentElement) if (e instanceof HTMLElement && scrollt(e)) return e;
-  const bereich = dialog.inhalt.querySelector(".scrollbereich") ?? dialog.inhalt;
+  const bereich = scrollbereichVon(dialog.inhalt);
   return scrollt(bereich) ? bereich : null;
-}
-
-/** Holt ein per Tab fokussiertes Element in den sichtbaren Teil seines Scrollbereichs (focus läuft mit preventScroll). */
-function sichtbarMachen(dialog, el) {
-  for (let e = el.parentElement; e && e !== dialog.panel.parentElement; e = e.parentElement) {
-    if (!["auto", "scroll"].includes(getComputedStyle(e).overflowY) || e.scrollHeight <= e.clientHeight) continue;
-    const r = el.getBoundingClientRect();
-    const b = e.getBoundingClientRect();
-    const massstab = b.height / e.offsetHeight || 1;
-    if (r.top < b.top) e.scrollTop -= (b.top - r.top) / massstab + 8;
-    else if (r.bottom > b.bottom) e.scrollTop += (r.bottom - b.bottom) / massstab + 8;
-  }
 }
 
 const SCROLL_TASTEN = new Set(["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End"]);
@@ -202,8 +205,10 @@ export function dialogTaste(ereignis) {
         ? (drin ? liste.filter((el) => !nach(el)).at(-1) : null) ?? liste[liste.length - 1]
         : (drin ? liste.find(nach) : null) ?? liste[0];
     }
+    // focus läuft mit preventScroll: das Ziel selbst in den sichtbaren Teil seines Scrollbereichs holen (über eine
+    // klebende Knopfleiste, Feedback 94)
     ziel.focus({ preventScroll: true });
-    sichtbarMachen(oben, ziel);
+    holeInSicht(ziel);
     return true;
   }
   // Lesen per Tastatur: Pfeile, Bild↑/↓, Pos1 und Ende scrollen den Scrollbereich des obersten Dialogs, auch wenn der

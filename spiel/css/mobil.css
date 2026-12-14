@@ -131,29 +131,74 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
 .format-kompakt :is(.dokument-dialog, .mappe-dialog, .fallakte-dialog, .raetsel-dialog, .konfrontation-dialog) {
   width: 100% !important; height: 100%; min-height: 0; max-height: none; border-radius: 0; }
 .format-kompakt :is(.dokument-dialog, .mappe-dialog, .fallakte-dialog, .raetsel-dialog, .konfrontation-dialog) .dialog-inhalt { flex: 1; }
-/* Feste Knopfleiste: bleibt beim Scrollen unten im Sheet stehen */
-.format-kompakt :is(.raetsel-leiste, .dokument-leiste) { position: sticky; bottom: -14px; z-index: 2; background: var(--flaeche); padding: 8px 0 14px; margin-bottom: -14px; }
+/* Feste Knopfleiste: bleibt beim Scrollen unten im Sheet stehen. Der Scrollbereich um sie hat oben und unten keinen
+   Innenabstand (Feedback 95): Safari zieht ihn vom Bezugsrahmen klebender Elemente ab, die Leiste stünde dort um diesen
+   Betrag zu hoch, und Inhalt schiene unter ihr durch. Der Abstand liegt deshalb an den Kindern (oben) und in der Leiste
+   (unten). Zusätzlich deckt ein Schatten in Flächenfarbe alles zu, was unter der Leiste noch zu sehen wäre; er ragt
+   aus dem Scrollbereich und ist sonst unsichtbar. Die Leiste ist seitlich 10 px breiter als der Inhalt und reicht damit
+   bis an den Rand des Scrollbereichs: Kanten, Schatten und der 8 px breite Leuchtrahmen des Briefs unter der UV-Lampe
+   laufen unter ihr durch und blitzen an ihren Rändern nicht hervor. */
+.format-kompakt :is(.raetsel-leiste, .dokument-leiste) { position: sticky; bottom: 0; z-index: 2; --leiste-flaeche: var(--flaeche); background: var(--leiste-flaeche);
+  box-shadow: 0 24px 0 var(--leiste-flaeche); padding: 8px 10px 14px; margin-inline: -10px; }
+.format-kompakt .dialog-inhalt:has(> .dokument-leiste) { padding-block: 0; }
+.format-kompakt .dialog-inhalt:has(> .dokument-leiste) > :first-child { margin-top: 10px; }
 /* Scrollbereich im Sheet: ringsum 10 px Rand im Sheet, darin liegt sein Fokusring (die feste Leiste endet am
    Scrollbereich und verdeckt ihn nicht); Fokus hält beim Scrollen Abstand zur festen Leiste */
-.format-kompakt :is(.raetsel-dialog, .konfrontation-dialog) .dialog-inhalt { margin: 0 10px 10px; padding: 10px 10px 0; }
-.format-kompakt :is(.raetsel-dialog, .konfrontation-dialog) .raetsel-leiste { bottom: 0; margin-bottom: 0; padding-bottom: 4px; }
+.format-kompakt :is(.raetsel-dialog, .konfrontation-dialog) .dialog-inhalt { margin: 0 10px 10px; padding: 0 10px; }
+.format-kompakt :is(.raetsel-dialog, .konfrontation-dialog) .dialog-inhalt > * { margin-top: 10px; }
+.format-kompakt :is(.raetsel-dialog, .konfrontation-dialog) .raetsel-leiste { padding-bottom: 4px; }
+/* Safari stellt die klebende Leiste nach dem Scrollen mit dem Finger bis zu 2 px zu hoch und zeichnet ihren Schatten
+   dort nicht: Am unteren Rand des Scrollbereichs schien ein Streifen Inhalt durch (Rest von Feedback 95). Deshalb liegt
+   dort ein fester Streifen in Flächenfarbe über den untersten 3 px des Scrollbereichs (und 1 px darunter). Er gehört
+   zum Sheet, nicht zum Scrollbereich, und hängt so nicht davon ab, wohin der Browser die Leiste rundet. Er liegt im
+   unteren Innenabstand der Leiste (mindestens 4 px) und über keinem Knopf; der Fokusring des Scrollbereichs beginnt
+   erst darunter. */
+.format-kompakt .raetsel-dialog::after, .niedrig .dokument-dialog:has(.dialog-inhalt > .aufgabe)::after { content: ""; position: absolute; left: 10px; right: 10px; bottom: 9px; height: 4px;
+  z-index: 3; background: var(--flaeche); }
 .format-kompakt .dialog-inhalt:has(.raetsel-leiste, .dokument-leiste) { scroll-padding: 4px 0 72px; }
 /* Jede Dialogebene eigener Stapelkontext: die feste Leiste eines Rätsels liegt nie über einem Dialog darüber (Hanne) */
 .dialog-huelle { isolation: isolate; }
-.format-kompakt .fallakte-dialog .dokument-leiste { background: var(--papier); }
-/* Bei offenem Dialog: Untertitel und Meldungen oben über dem Titel (die Knöpfe im Kopf bleiben frei), so bleibt die ganze Höhe für den Inhalt */
-.format-kompakt .buehne:has(.dialog-huelle) .untertitel { left: 8px; right: 240px; top: 4px; bottom: auto; width: auto; }
-.format-kompakt .buehne:has(.dialog-huelle) .toasts { left: 8px; top: 6px; bottom: auto; width: auto; max-width: calc(100% - 260px); transform: none; align-items: stretch; }
-.format-kompakt .buehne:has(.dialog-huelle) .untertitel-box { font-size: var(--t-klein); padding: 6px 12px; }
+.format-kompakt .fallakte-dialog .dokument-leiste { --leiste-flaeche: var(--papier); }
+/* Bei offenem Dialog: Untertitel und Meldungen oben über dem Titel, so bleibt die ganze Höhe für den Inhalt. Die Knöpfe
+   im Kopf bleiben frei: „Hanne anrufen“ und das Kreuz brauchen bei 804 px Bühnenbreite 241 px, dazu gut 20 px Vorrat
+   für breiter laufende Schriften. */
+.format-kompakt .buehne:has(.dialog-huelle) .untertitel { left: 8px; right: 264px; top: 2px; bottom: auto; width: auto; }
+/* Ohne weitere Knöpfe im Kopf (Dokumente) reicht der Untertitel bis vor das Schließen-Kreuz */
+.format-kompakt .buehne:has(.dialog-huelle:last-child .dialog-kopf > .schliessen:nth-child(2)) .untertitel { right: 76px; }
+/* Meldungen bei offenem Dialog (Feedback 114): mittig über der Knopfzeile statt oben über dem Titel. So verdecken sie
+   weder Titel und Kopfknöpfe noch die Knopfzeile (ihre Oberkante liegt samt Rand höchstens 86 px über dem unteren
+   Bühnenrand, die Rückmeldung nach PRÜFEN 70 px). Sie liegen kurz über dem Inhalt und fangen keine Tipps ab. */
+.format-kompakt .buehne:has(.dialog-huelle) .toasts { left: 50%; top: auto; bottom: 92px; width: max-content; max-width: calc(100% - 32px); transform: translateX(-50%); align-items: center; }
+/* Der Untertitel ersetzt dort den Titel, statt halb durchsichtig über ihm zu liegen (Feedback 99): deckende Fläche, der
+   Titel des Sheets darunter ist so lange ausgeblendet. Der Text läuft über die ganze Breite, der Weiter-Hinweis steht am
+   Ende der letzten Zeile (oder, wenn dort kein Platz ist, in einer eigenen). */
+.format-kompakt .buehne:has(.dialog-huelle) .untertitel-box { display: flow-root; font-size: var(--t-klein); line-height: 1.25; padding: 3px 12px 4px; background: rgb(11, 19, 36); }
+.format-kompakt .buehne:has(.dialog-huelle) .untertitel-box p { display: inline; }
+.format-kompakt .buehne:has(.dialog-huelle) .untertitel-box .weiter-hinweis { float: right; margin-left: var(--a3); line-height: 1.4; }
+/* Während einer Rückmeldung ist der Untertitel ausgeblendet, der Titel bleibt dann stehen */
+.format-kompakt .buehne:has(.untertitel-box):not(:has(.feedback-ebene.aktiv)) :is(.dokument-dialog, .mappe-dialog, .fallakte-dialog, .raetsel-dialog, .konfrontation-dialog) .dialog-titel { visibility: hidden; }
+/* Ist der Untertitel höher als der Kopf (lange Zeile, schmales Telefon, breitere Schrift), wächst der Kopf so lange mit:
+   2 px über dem Kasten, 4 px Kante, darunter 6 px für den Fokusring eines scrollenden Inhalts (der liegt so lange
+   1 px statt 6 px außen). Bei zwei Zeilen Untertitel ändert sich der Kopf damit nicht. --untertitel-h setzt ui/untertitel.js. */
+.format-kompakt .buehne:has(.untertitel-box) :is(.dokument-dialog, .mappe-dialog, .fallakte-dialog, .raetsel-dialog, .konfrontation-dialog) .dialog-kopf { min-height: calc(var(--untertitel-h, 0px) + 12px); }
+.format-kompakt .buehne:has(.untertitel-box) :is(.dokument-dialog, .mappe-dialog, .raetsel-dialog, .konfrontation-dialog) .dialog-inhalt:focus-visible { outline-offset: 1px; }
 /* Leiste mit Marke „Nach unten scrollen“ in einer Zeile */
 .format-kompakt .raetsel-leiste { display: flex; align-items: center; gap: var(--a3); }
-/* Unterlagen in einer Zeile, bei Bedarf seitlich wischen */
-/* 10 px Innenabstand: Platz für den Fokusring der Knöpfe im seitlich scrollenden Streifen */
+/* Mit zwei oder mehr Unterlagen ist die Zeile voll: Die Marke zeigt dann nur den Pfeil, damit sie den Unterlagen nicht
+   den Platz nimmt und deren Knöpfe nicht mitten im Wort enden (Feedback 107) */
+.format-kompakt .raetsel-leiste:has(.unterlagen > :nth-child(2)) .mehr-marke { padding: 6px; border-radius: 50%; }
+.format-kompakt .raetsel-leiste:has(.unterlagen > :nth-child(2)) .mehr-marke span { display: none; }
+/* Unterlagen in einer Zeile. Reicht der Platz nicht, geben alle Knöpfe gleichmäßig nach, und ihre Namen enden mit
+   Auslassungspunkten statt mitten im Wort am Rand (Feedback 107); der Anfang jedes Namens bleibt lesbar (mindestens
+   96 px je Knopf). Ab drei Unterlagen entfällt dafür das Blatt-Symbol. Erst wenn auch das nicht reicht, lässt sich der
+   Streifen seitlich wischen. */
+/* 10 px Innenabstand: Platz für den Fokusring der Knöpfe im Streifen */
 /* Oben nur 8 px über die Leiste hinaus (= ihr Innenabstand): Der Streifen ragt nicht über ihre Oberkante und fängt dort keine Tipps ab */
-.format-kompakt .raetsel-leiste .unterlagen { flex: 1; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 10px; margin: -8px -10px -10px; scroll-padding-inline: 10px 36px; }
+.format-kompakt .raetsel-leiste .unterlagen { flex: 1; min-width: 0; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding: 10px; margin: -8px -10px -10px; scroll-padding-inline: 10px; }
 .format-kompakt .raetsel-leiste .unterlagen::-webkit-scrollbar { display: none; }
-.format-kompakt .raetsel-leiste .unterlagen { -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
-.format-kompakt .raetsel-leiste .unterlagen .knopf { flex: none; white-space: nowrap; }
+.format-kompakt .raetsel-leiste .unterlagen .knopf { flex: 0 1 auto; min-width: 96px; white-space: nowrap; }
+.format-kompakt .raetsel-leiste .unterlagen .knopf span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.format-kompakt .raetsel-leiste .unterlagen:has(> :nth-child(3)) svg.i { display: none; }
 .format-kompakt .raetsel-leiste > .knopf { order: 2; }
 /* Rätsel */
 .format-kompakt .raetsel-dialog .dialog-inhalt { gap: var(--a4); }
@@ -180,6 +225,9 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
 .niedrig .raetsel-dialog:is(.typ-code, .typ-werte):not(.format-alnum) .tasten { grid-template-columns: repeat(6, var(--ziel)); gap: 6px; }
 .niedrig .raetsel-dialog:is(.typ-code, .typ-werte):not(.format-alnum) :is(.taste, .taste-leer) { width: var(--ziel); height: var(--ziel); }
 .niedrig .raetsel-dialog:is(.typ-code, .typ-werte) .taste-leer { display: none; }
+/* Das Tastenfeld bleibt oben stehen, wenn die linke Spalte scrollt (Feedback 94: Das aktive Wertefeld wird über die
+   feste Leiste geholt, die Tasten bleiben dabei ohne Scrollen antippbar) */
+.niedrig .raetsel-dialog:is(.typ-code, .typ-werte):not(.format-alnum) .tasten { position: sticky; top: 10px; }
 /* Buchstabenschloss: eine Tastatur mit 10 Spalten (Ziffern, A–J, K–T, U–Z und ‹) rechts; Anzeige, Unterlagen und
    PRÜFEN links daneben statt einer Leiste darunter */
 .niedrig .raetsel-dialog.format-alnum .raetsel-koerper { grid-template-columns: minmax(0, 1fr) repeat(10, var(--ziel)); grid-auto-rows: var(--ziel); gap: 5px; column-gap: 5px; }
@@ -188,7 +236,7 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
 .niedrig .raetsel-dialog.format-alnum .taste[data-taste="loeschen"] { order: 1; }
 .niedrig .raetsel-dialog.format-alnum .anzeige { grid-column: 1; grid-row: 1; align-self: stretch; margin-right: var(--a3); font-size: var(--t-2); letter-spacing: .12em; }
 .niedrig .raetsel-dialog.format-alnum .raetsel-koerper > .raetsel-leiste { grid-column: 1; grid-row: 2 / span 3; position: static; margin: 0 var(--a3) 0 0; padding: 0;
-  flex-direction: column; align-items: stretch; justify-content: space-between; gap: 6px; background: none; }
+  flex-direction: column; align-items: stretch; justify-content: space-between; gap: 6px; background: none; box-shadow: none; }
 .niedrig .raetsel-dialog.format-alnum .raetsel-leiste .unterlagen { flex: none; margin: -10px; }
 .niedrig .raetsel-dialog.format-alnum .raetsel-leiste > .knopf { min-width: 0; }
 /* Platz für den Fokusring der untersten Tastenreihe im Scrollbereich */
@@ -207,7 +255,7 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
 .format-kompakt .scheibe-rahmen .scheibe { grid-area: scheibe; width: 112px; height: 112px; }
 .format-kompakt .scheibe-rahmen .scheibe-name { grid-area: name; text-align: center; }
 /* Sicherungsfeld: Bedienteil über fast die ganze Bildbreite (die Prozent-Kästen im Bild wären zu klein) */
-:is(.format-kompakt, .format-hoch) .schalter-anzeige { left: 24% !important; top: 18% !important; width: 30% !important; height: 11% !important; }
+:is(.format-kompakt, .format-hoch) .schalter-anzeige { left: 24% !important; top: 18% !important; width: 30% !important; height: 11% !important; white-space: nowrap; }
 .angepasst .schalter-anzeige small { font-size: var(--t-mini); opacity: 1; }
 :is(.format-kompakt, .format-hoch) .schalter-anzeige b { font-size: var(--t-2); }
 :is(.format-kompakt, .format-hoch) .schalter-anzeige.heizt { padding: 2px 10px; }
@@ -248,9 +296,14 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
 /* Hanne */
 .format-kompakt .dialog-huelle:has(.hanne-dialog) { padding: 8px 16px; }
 .format-kompakt .hanne-dialog { width: min(640px, 100%); }
-.format-kompakt .hanne-dialog .dialog-inhalt { grid-template-columns: 96px 1fr; gap: var(--a4); overflow: auto; max-height: 100%; }
+/* Nur das Gespräch scrollt; „Auflegen“ steht darunter fest und ist immer ohne Scrollen erreichbar (Feedback 98). Die
+   Innenabstände des Gesprächs halten Sprechblasen-Spitze (links), Kanten und Fokusringe im Scrollbereich sichtbar. */
+.format-kompakt .hanne-dialog .dialog-inhalt { grid-template-columns: 96px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); gap: var(--a4); overflow: visible; max-height: 100%; }
 .format-kompakt .hanne-figur .portraet { width: 88px; height: 88px; }
-.format-kompakt .hanne-spalte { padding-top: var(--a2); }
+.format-kompakt .hanne-spalte { padding-top: 0; align-self: stretch; min-height: 0; gap: var(--a1); }
+.format-kompakt .hanne-verlauf { overflow: auto; flex: 0 1 auto; min-height: 0; padding: 12px 12px 12px 14px; margin: 0 -12px 0 -14px; }
+.format-kompakt .hanne-fuss { flex: none; }
+.format-kompakt .hanne-fuss .mehr-marke { margin: 0 0 0 auto; }
 .format-kompakt .knopf.stufe { padding-top: 12px; padding-bottom: 12px; }
 /* Gegenstand */
 .format-kompakt .gegenstand-dialog { width: min(640px, 100%); }
@@ -292,6 +345,82 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
 .format-kompakt .werte { margin: var(--a2) 0; }
 
 /* ---------- Niedrig: kleine Telefone quer, Safari-Leisten, Tableiste (logische Höhe unter 390 px, gemessen bis 288 px) ---------- */
+/* Sheets (Feedback 96, gemessen bei 804 × 288 Bühnenpixeln): mehr Höhe für den Inhalt. Der Kopf ist flacher (10 px
+   oben reichen für den Fokusring der Kopfknöpfe), Abstände und Zeilen der Aufgabe sind enger. */
+.niedrig .dialog-kopf { padding-top: 10px; }
+.niedrig :is(.raetsel-dialog, .dokument-dialog) .aufgabe { line-height: 1.3; }
+.niedrig .raetsel-koerper { gap: var(--a2); }
+/* (Die Rätsel-Leiste behält oben 8 px: Der Unterlagen-Streifen ragt sonst 2 px über sie hinaus und fängt dort Tipps ab.) */
+.niedrig .dokument-leiste { padding-top: 6px; }
+/* Dokument mit Aufgabe (Brief): Aufgabe und Papier scrollen zusammen, die Knopfzeile klebt unten. So bleibt nach dem
+   ersten Wisch die ganze Höhe für das Papier (vorher: Aufgabe fest, darunter nur ein Streifen von gut 90 px). */
+.niedrig .dokument-dialog .dialog-inhalt:has(> .aufgabe) { display: block; overflow: auto; }
+.niedrig .dokument-dialog .dialog-inhalt:has(> .aufgabe) > .scrollbereich { overflow: visible; }
+/* Wie beim Rätsel-Sheet: ringsum 10 px Rand, darin liegt der Fokusring des scrollenden Inhalts (das Bild bleibt fast
+   gleich: 20 px bis zum Papier, 16 px unter den Knöpfen). Der Fokusring der Knöpfe liegt enger an (2 px), damit er
+   unten in die Leiste passt. */
+.niedrig .dokument-dialog .dialog-inhalt:has(> .aufgabe) { margin: 0 10px 10px; padding-inline: 10px; }
+.niedrig .dokument-dialog .dialog-inhalt:has(> .aufgabe) > .dokument-leiste { padding-bottom: 6px; }
+.niedrig .dokument-dialog .dialog-inhalt:has(> .aufgabe) > .dokument-leiste :focus-visible { outline-offset: 2px; }
+.niedrig .dokument-dialog .aufgabe { margin-bottom: var(--a2); }
+/* Rätsel mit langen Listen (Kette, Raster, Beweiswand; .aktionen-oben aus ui/raetsel/panel.js; Rest von Feedback 96,
+   gemessen bei 804 × 288): Die Knopfzeile nimmt keine eigene Zeile mehr ein, der Inhalt bekommt ihre Höhe.
+   - PRÜFEN steht im Kopf links neben „Hanne anrufen“ (fest am Sheet, außerhalb des Scrollbereichs). „Hanne anrufen“
+     und das Kreuz brauchen 241 px; mit 262 px bleibt Vorrat für breiter laufende Schriften.
+   - Die Unterlagen stehen als Spalte rechts neben dem Inhalt und bleiben beim Scrollen oben stehen. Ihre Namen
+     brechen um (zwei Zeilen), das Blatt-Symbol entfällt.
+   - Die Marke „Nach unten scrollen“ ist ein Pfeil links neben PRÜFEN.
+   Reihenfolge mit der Tabulatortaste: Inhalt, Unterlagen, PRÜFEN, „Hanne anrufen“, Schließen (einmal im Kreis). */
+.niedrig .raetsel-dialog.aktionen-oben::after { content: none; }
+.niedrig .raetsel-dialog.aktionen-oben .raetsel-leiste { display: contents; position: static; }
+.niedrig .raetsel-dialog.aktionen-oben .raetsel-leiste > .knopf { position: absolute; top: 10px; right: 262px; width: 124px; min-width: 0; height: 44px; padding: 0 8px; }
+.niedrig .raetsel-dialog.aktionen-oben .dialog-titel { margin-right: 136px; }
+.niedrig .raetsel-dialog.aktionen-oben .mehr-marke.in-zeile { position: absolute; left: auto; top: 18px; right: 396px; margin: 0; padding: 6px; border-radius: 50%; }
+.niedrig .raetsel-dialog.aktionen-oben .mehr-marke span { display: none; }
+.niedrig .raetsel-dialog.aktionen-oben .dialog-titel:has(~ * .mehr-marke) { margin-right: 176px; }
+/* Unten nur 5 px Rand statt 10, damit die vierte Unterlage samt Fokusring passt. Beide Ringe (Scrollbereich und
+   Unterlagen) liegen dafür enger an (1 px statt 6). */
+.niedrig .raetsel-dialog.aktionen-oben .dialog-inhalt { margin-bottom: 5px; scroll-padding: 4px 0 8px; }
+.niedrig .buehne .raetsel-dialog.aktionen-oben :is(.dialog-inhalt, .unterlagen .knopf):focus-visible { outline-offset: 1px; }
+.niedrig .raetsel-dialog.aktionen-oben .raetsel-koerper { display: grid; grid-template-columns: minmax(0, 1fr) 150px; column-gap: var(--a3); align-content: start; padding-bottom: 0; }
+/* Der untere Abstand liegt am Inhalt, nicht am Raster: Innenabstand zählt nicht zum Bereich der klebenden Spalte, sie
+   rutschte am Ende des Scrollwegs um diesen Betrag nach oben */
+.niedrig .raetsel-dialog.aktionen-oben .raetsel-koerper > :not(.aufgabe, .raetsel-leiste) { margin-bottom: 8px; }
+.niedrig .raetsel-dialog.aktionen-oben .raetsel-koerper:not(:has(.unterlagen > *)) { grid-template-columns: minmax(0, 1fr); }
+.niedrig .raetsel-dialog.aktionen-oben .raetsel-koerper > * { grid-column: 1; }
+.niedrig .raetsel-dialog.aktionen-oben .unterlagen { grid-column: 2; grid-row: 1 / span 2; align-self: start; position: sticky; top: 10px;
+  flex-direction: column; flex-wrap: nowrap; gap: 3px; overflow: visible; padding: 0; margin: 0; }
+.niedrig .raetsel-dialog.aktionen-oben .unterlagen:empty { display: none; }
+.niedrig .raetsel-dialog.aktionen-oben .unterlagen .knopf { flex: none; min-width: 0; width: 100%; min-height: var(--ziel); padding: 3px 8px; margin-bottom: 3px; font-size: var(--t-mini); line-height: 1.15; white-space: normal; text-wrap: balance; }
+.niedrig .raetsel-dialog.aktionen-oben .unterlagen .knopf span { overflow: visible; overflow-wrap: anywhere; hyphens: auto; }
+.niedrig .raetsel-dialog.aktionen-oben .unterlagen svg.i { display: none; }
+/* Wächst der Kopf unter einem dreizeiligen Untertitel, bleiben „Hanne anrufen“ und das Kreuz neben PRÜFEN oben stehen
+   (Feedback 120) */
+.niedrig .raetsel-dialog.aktionen-oben .dialog-kopf { align-items: flex-start; }
+.niedrig .raetsel-dialog.aktionen-oben .dialog-titel { display: grid; align-content: center; min-height: 46px; }
+/* Der Untertitel über dem Kopf lässt auch PRÜFEN frei */
+.niedrig .buehne:has(.dialog-huelle:last-child .raetsel-dialog.aktionen-oben) .untertitel { right: 398px; }
+/* Raster: schmalere Namensspalte und engere Chips, damit die drei Antworten je Person neben der Unterlagen-Spalte in
+   einer Zeile bleiben (auch mit breiter laufender Schrift) */
+.niedrig .raetsel-dialog.aktionen-oben .raster-zeile:not(.frage) { grid-template-columns: 128px 1fr; }
+.niedrig .raetsel-dialog.aktionen-oben .raster-zeile .chip-wahl { padding-inline: 5px; }
+.niedrig .buehne .raetsel-dialog.aktionen-oben .raster-zeile .chips { column-gap: 6px; }
+/* Drehscheiben: ohne Türbild, Aufgabe links und beide Scheiben rechts daneben; so passt das Panel ohne Scrollen */
+.niedrig .raetsel-dialog.typ-drehscheiben .raetsel-bild { display: none; }
+.niedrig .raetsel-dialog.typ-drehscheiben .raetsel-koerper { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: var(--a4); align-items: center; }
+.niedrig .raetsel-dialog.typ-drehscheiben .raetsel-koerper > .raetsel-leiste { grid-column: 1 / -1; }
+.niedrig .drehscheiben { gap: 20px; }
+.niedrig .scheibe-rahmen { gap: 4px 8px; }
+.niedrig .scheibe-rahmen .scheibe { width: 96px; height: 96px; }
+/* Konfrontation: Die Beweismittel stehen rechts über die ganze Höhe (neben Stand und Sprechblase statt unter dem
+   Stand), unten ohne den Rand für einen Scrollbereich (hier scrollen nur die Karten). So sind zwei Kartenreihen zu sehen. */
+.niedrig .konfrontation-dialog .dialog-inhalt { margin-bottom: 0; padding-bottom: 8px; }
+.niedrig .konfrontation:not(:has(.wort)) { display: grid; grid-template-columns: 1.05fr 1fr; grid-template-rows: auto minmax(0, 1fr); column-gap: var(--a5); row-gap: var(--a2); }
+.niedrig .konfrontation:not(:has(.wort)) .konf-buehne { display: contents; }
+.niedrig .konfrontation:not(:has(.wort)) .konf-stand { grid-column: 1; grid-row: 1; white-space: nowrap; }
+.niedrig .konfrontation:not(:has(.wort)) .konf-stand li { width: 28px; }
+.niedrig .konfrontation:not(:has(.wort)) .links { grid-column: 1; grid-row: 2; min-height: 0; }
+.niedrig .konfrontation:not(:has(.wort)) .beweisstapel { grid-column: 2; grid-row: 1 / span 2; min-height: 0; }
 /* Rosette und Sicherungsfeld liegen über den Hotspots: Ihre Knöpfe sind in Bühnenpixeln gleich groß, das Bild ist
    kleiner, so reichen sie in benachbarte Hotspots hinein */
 .angepasst .szene-ui:has(.rosette-pruefen, .rosettenfeld, .schalter-feld) { z-index: 1; }
@@ -299,23 +428,40 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
    als am Desktop und verdeckte auf niedrigen Telefonen die Mitte der Plakette (Hotspot „plakette“, 874 × 292) */
 .angepasst .rosette-pruefen { top: 80.5% !important; transform: translate(-50%, 0); }
 /* Sicherungsfeld: Anzeige und Knöpfe rechts neben dem Bild (über „Fallakte“), das Feld selbst rückt nach oben */
-.niedrig.seitenrand .schalter-anzeige { left: calc(100% + 12px) !important; top: 62px !important; width: calc(var(--szene-x) - 24px) !important; height: 38px !important; gap: 0; }
-.niedrig.seitenrand .schalter-knoepfe { left: calc(100% + 12px) !important; right: auto; top: 106px !important; width: calc(var(--szene-x) - 24px) !important;
+/* Die Anzeige beginnt unter dem Hanne-Knopf (endet samt Kante bei ca. 62 px) und ist hoch genug für Beschriftung und
+   Wert. Der Wert bricht nie um; seine Schrift richtet sich nach der Spaltenbreite (bis zu 11 Zeichen, auch in einer
+   breiten Festbreitenschrift mit 0,62 em je Zeichen; Feedback 97).
+   Die Spalte steht 12 px vor dem rechten Bühnenrand und ist so breit wie der freie Rand, mindestens aber 120 px
+   (Feedback 110): Je höher die Bühne, desto breiter das Bild und desto schmaler der Rand (874 × 338: 78 px), und
+   „Zurücksetzen“ ragte aus dem Knopf (in Safari 99 px breit). Ist der Rand schmaler, reicht die Spalte ins Bild, und
+   das Feld endet 12 px vor ihr (es bleibt dabei breiter als bei 874 × 292). Die Knöpfe haben 14 px Schrift und nur
+   4 px Innenabstand: „Zurücksetzen“ hat so gut 20 px Vorrat. */
+.niedrig.seitenrand :is(.schalter-anzeige, .schalter-knoepfe) { --spalte: max(calc(var(--szene-x) - 24px), 120px); }
+.niedrig.seitenrand .schalter-anzeige { left: auto !important; right: calc(12px - var(--szene-x)); top: 66px !important; width: var(--spalte) !important; height: 40px !important; gap: 0; line-height: 1.15; }
+.niedrig.seitenrand .schalter-anzeige b { font-size: clamp(13px, calc((var(--spalte) - 8px) / 7.2), var(--t-2)); }
+.niedrig.seitenrand .schalter-knoepfe { left: auto !important; right: calc(12px - var(--szene-x)); top: 112px !important; width: var(--spalte) !important;
   flex-direction: column; align-items: stretch; gap: 6px; }
-.niedrig.seitenrand .schalter-knoepfe .knopf { line-height: 1.1; padding-block: 4px; text-wrap: balance; }
-/* Das Feld rückt nach oben; links bleibt es frei von „Zurück“ (Knopf endet bei ca. 124 Bühnenpixeln) */
-.niedrig.seitenrand .schalter-feld { top: 66px !important; --feld-l: max(2%, calc(132px - var(--szene-x))); left: var(--feld-l) !important; width: calc(98% - var(--feld-l)) !important; }
+.niedrig.seitenrand .schalter-knoepfe .knopf { font-size: 14px; line-height: 1.1; padding: 4px; text-wrap: balance; }
+/* Das Feld rückt nach oben; links bleibt es frei von „Zurück“ (Knopf endet bei ca. 124 Bühnenpixeln), rechts von der
+   Spalte (120 px breit, je 12 px Abstand zum Feld und zum Bühnenrand) */
+.niedrig.seitenrand .schalter-feld { top: 66px !important; --feld-l: max(2%, calc(132px - var(--szene-x))); left: var(--feld-l) !important;
+  width: calc(min(98%, 100% + var(--szene-x) - 144px) - var(--feld-l)) !important; }
+/* „Zurück“ ist hier schmaler: Mit den üblichen Innenabständen endete der Knopf erst bei 149 Bühnenpixeln und lag auf
+   Schalter 1, sobald die Bühne höher und der Rand schmaler ist (874 × 338) */
+.niedrig .buehne:has(.schalter-feld) .zurueck-ebene .knopf { width: 112px; min-width: 0; padding-inline: 8px; }
 /* Überlast heizt: Das Thermometer ist höher, es steht links unter „Zurück“ */
-.niedrig.seitenrand .schalter-anzeige.heizt { left: calc(12px - var(--szene-x)) !important; top: 122px !important; height: auto !important; padding: 6px 10px; }
+.niedrig.seitenrand .schalter-anzeige.heizt { --spalte: max(calc(var(--szene-x) - 24px), 112px); left: calc(12px - var(--szene-x)) !important; right: auto; top: 122px !important; height: auto !important; padding: 6px 10px; }
 /* Ohne breiten Rand (Szene fast so breit wie die Bühne, z. B. 667 × 320): Anzeige und Knöpfe links unter „Zurück“,
    das Feld rechts daneben ab der Spielleiste */
 .niedrig:not(.seitenrand) .schalter-feld { top: 66px !important; --feld-l: max(2%, calc(132px - var(--szene-x))); left: var(--feld-l) !important; width: calc(98% - var(--feld-l)) !important; height: auto !important; padding: 8px; gap: 6px; }
 .niedrig:not(.seitenrand) .schalter-anzeige { left: calc(12px - var(--szene-x)) !important; top: 124px !important; width: 112px !important; height: 34px !important; gap: 0; white-space: nowrap; }
-.niedrig:not(.seitenrand) .schalter-anzeige b { font-size: var(--t-text); }
+/* 112 px Breite: bis zu 11 Zeichen passen auch in einer breiten Festbreitenschrift (0,62 em je Zeichen) */
+.niedrig:not(.seitenrand) .schalter-anzeige b { font-size: var(--t-klein); }
 .niedrig:not(.seitenrand) .schalter-anzeige.heizt { height: auto !important; padding: 4px 8px; }
 .niedrig:not(.seitenrand) .schalter-knoepfe { left: calc(12px - var(--szene-x)) !important; right: auto; top: 166px !important; width: 112px !important;
   flex-direction: column; align-items: stretch; gap: 6px; }
-.niedrig:not(.seitenrand) .schalter-knoepfe .knopf { line-height: 1.1; padding-block: 4px; padding-inline: 8px; text-wrap: balance; }
+/* 14 px Schrift, 4 px Innenabstand: „Zurücksetzen“ passt auch mit breiter laufender Schrift (Feedback 110) */
+.niedrig:not(.seitenrand) .schalter-knoepfe .knopf { font-size: 14px; line-height: 1.1; padding: 4px; text-wrap: balance; }
 /* Hannes Sprechblase: bei eingeklappter Leiste ganz unten neben dem Schalter, so bleibt die Bildmitte frei */
 .niedrig .sprechblase { bottom: 8px; left: 76px; }
 .niedrig .buehne:has(.inventar .slots:not([hidden])) .sprechblase { bottom: 74px; left: 12px; }
@@ -372,18 +518,38 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
 /* ---------- Tablet hoch ---------- */
 /* Spielleiste schmaler Formate: runde Knöpfe nie stauchen, Spurenbalken gibt nach */
 .angepasst .hud .knopf { flex: none; }
-.format-breit .hud .spuren .balken { width: 160px; }
-.format-hoch .hud { height: 76px; grid-template-columns: auto minmax(0, 1fr) auto; }
-.format-hoch .hud-mitte { justify-content: center; }
-.format-hoch .hud .raumname { max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.format-hoch .hud .spuren { min-width: 0; }
-.format-hoch .hud .spuren .balken { width: auto; flex: 1 1 140px; min-width: 64px; max-width: 160px; }
+/* Spielleiste quer (Tablet, kleines Fenster; derselbe Fehler wie Feedback 101, gefunden von pruefeSpielleiste auf
+   1024 × 768 mit „Fallpfad“-Knopf: Uhr über dem Spurenzähler). Die rechte Seite behält ihre Breite, die linke gibt nach:
+   Der Raumname wird notfalls mit Auslassungspunkten gekürzt, der Balken richtet sich nach der Bühnenbreite. */
+.format-breit .hud { grid-template-columns: minmax(0, 1fr) auto minmax(max-content, 1fr); }
+.format-breit .hud .raumname { display: block; flex: 0 1 auto; min-width: 72px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.format-breit .hud .spuren .balken { width: clamp(48px, calc(var(--buehne-b) - 864px), 160px); }
+/* Spielleiste hoch (Feedback 101): eine Zeile, in der nichts über etwas anderem liegt. Rechts (Uhr, Tür, Hanne) und die
+   Mitte (Balken, Zähler) haben feste Breiten und werden nie gestaucht; der Balken ist auf schmalen Bühnen kürzer
+   (48 px bei 744, 160 px ab 856 Bühnenpixeln). Reicht der Platz dann nicht, wird der Raumname gekürzt
+   (Auslassungspunkte; der ganze Name steht im Raumziel, das ein Tipp auf den Namen zeigt). */
+.format-hoch .hud { height: 76px; display: flex; gap: 12px; }
+.format-hoch .hud-links { flex: 0 1 auto; }
+.format-hoch .hud-mitte { flex: 1 0 auto; justify-content: center; }
+.format-hoch .hud-rechts { flex: none; }
+.format-hoch .hud .raumname { display: block; flex: 0 1 auto; min-width: 72px; max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.format-hoch .hud .spuren { flex: none; }
+.format-hoch .hud .spuren b { flex: none; white-space: nowrap; }
+.format-hoch .hud .spuren .balken { flex: none; width: clamp(48px, calc(var(--buehne-b) - 696px), 160px); }
 .format-hoch .hud .punkte { display: none; }
+/* Mit dem Knopf „Fallpfad“ ist der Balken 44 px kürzer, damit „Konrads Büro“ auch bei 820 px ganz zu lesen ist */
+.format-hoch .hud:has([data-hud="fallpfad"]) .spuren .balken { width: clamp(48px, calc(var(--buehne-b) - 740px), 160px); }
+/* Schmal (Bühne unter 820 px breit, z. B. 744) mit dem Knopf „Fallpfad“ (Feedback 115): Das Wort „Spuren“ hinter dem
+   Zähler entfällt, damit kurze Raumnamen ganz zu lesen sind. Balken und Zähler bleiben, der Knopf heißt weiter
+   „Spuren zeigen“. */
+.schmal .hud:has([data-hud="fallpfad"]) .spuren b small { display: none; }
 .format-hoch .inventar { top: calc(var(--szene-unten) + 16px); bottom: auto; flex-wrap: wrap; }
 .format-hoch .auswahlleiste { position: static; order: 5; flex-basis: 100%; max-width: none; }
 .format-hoch .banner-ebene { top: calc(var(--szene-y) + 12px); }
 .format-hoch .sprechblase { bottom: auto; top: calc(var(--szene-unten) + 104px); }
 .format-hoch .untertitel { bottom: 24px; width: calc(100% - 48px); }
+/* Bei offenem Dialog über die ganze Breite unter dem Dialog statt unten rechts in der Ecke (Feedback 107) */
+.format-hoch .buehne:has(.dialog-huelle) .untertitel { left: 24px; right: 24px; bottom: 24px; }
 /* Im Raum steht der Untertitel direkt unter dem Inventar statt am unteren Rand (Feedback 85); mit Auswahlleiste
    (zweite Inventarzeile) eine Zeile tiefer. In Dialogen und Bildschirmen bleibt er unten im freien Streifen. */
 .format-hoch .buehne:not(:has(.dialog-huelle, .bildschirm:not([hidden]))) .untertitel { bottom: auto; top: calc(var(--szene-unten) + 104px); }
@@ -391,7 +557,8 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
 .format-hoch .toasts { top: calc(var(--szene-y) + 12px); }
 .format-hoch .dialog-huelle { padding: 24px 24px 96px; }
 .format-hoch .dialog { max-height: 100%; }
-.format-hoch .raetsel-dialog .dialog-inhalt { flex-direction: column; }
+/* stretch: Bild, Tasten und PRÜFEN gehen über die volle Breite, sonst stünde alles links (Feedback 118) */
+.format-hoch .raetsel-dialog .dialog-inhalt { flex-direction: column; align-items: stretch; }
 .format-hoch .raetsel-bild { width: 100%; height: 220px; }
 .format-hoch .klassifizieren { grid-template-columns: repeat(2, 1fr); }
 .format-hoch .konf-buehne { grid-template-columns: 1fr; }
@@ -425,6 +592,12 @@ html:not(.eingabe-zeiger).format-kompakt .dialog:not(.fallakte-dialog) .dialog-k
 .format-kompakt .menue-liste { display: grid; grid-template-columns: 1fr 1fr; gap: var(--a2) var(--a3); }
 .format-kompakt .menue-liste > :first-child { grid-column: 1 / -1; }
 .format-kompakt .menue-liste > :last-child:nth-child(even) { grid-column: 1 / -1; }
+/* Niedrig (Feedback 113, gemessen bei 804 × 288): alle Einträge ohne Scrollen. Drei Spalten, „Weiter“ ist das erste
+   Feld statt einer eigenen Zeile; der Hinweis auf den Home-Bildschirm steht dort nur in den Einstellungen. */
+.niedrig .menue-dialog { width: 720px; }
+.niedrig .menue-liste { grid-template-columns: repeat(3, 1fr); }
+.niedrig .menue-liste > :first-child, .niedrig .menue-liste > :last-child:nth-child(even) { grid-column: auto; }
+.niedrig .menue-dialog .homescreen-hinweis { display: none; }
 .format-kompakt .einstellungen-dialog { width: 760px; }
 .format-kompakt .einstellungen-dialog .dialog-inhalt { display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--a6); align-items: center; }
 .format-kompakt .einstellungen-dialog .einstellung { margin: 4px 0; }

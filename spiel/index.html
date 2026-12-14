@@ -20,6 +20,37 @@
 <link rel="stylesheet" href="css/raetsel.css">
 <link rel="stylesheet" href="css/bildschirme.css">
 <link rel="stylesheet" href="css/mobil.css">
+<script>
+/*
+ * Schutz für alte Browser (Feedback 105): klassisches Skript in alter Schreibweise, damit es überall läuft. Das Spiel
+ * braucht Module mit privaten Klassenelementen, :has() und Subgrid (Safari ab 16, Chrome und Edge ab 117, Firefox ab
+ * 121). Fehlt etwas davon oder ist das Modul js/main.js nach dem Laden der Seite nicht gestartet (es setzt
+ * window.spielModulLaeuft), erscheint statt einer leeren Seite die Meldung #alter-browser. Ein Ladefehler (Netz) zählt
+ * nicht als alter Browser. In aktuellen Browsern passiert hier nichts; es läuft kein Zeitgeber.
+ */
+(function () {
+  var ladefehler = false;
+  var kann = false;
+  try {
+    kann = "noModule" in document.createElement("script") && !!window.CSS && !!CSS.supports
+      && CSS.supports("selector(:has(*))") && CSS.supports("grid-template-columns", "subgrid");
+  } catch (fehler) { kann = false; }
+  function zeige() {
+    var meldung = document.getElementById("alter-browser");
+    var buehne = document.getElementById("buehne");
+    if (!meldung) return;
+    meldung.style.display = "block";
+    if (buehne) buehne.style.display = "none";
+  }
+  document.addEventListener("error", function (e) {
+    if (e.target && e.target.tagName === "SCRIPT") ladefehler = true;
+  }, true);
+  if (!kann) document.addEventListener("DOMContentLoaded", zeige);
+  window.addEventListener("load", function () {
+    if (!window.spielModulLaeuft && !ladefehler) zeige();
+  });
+})();
+</script>
 <script type="module" src="js/main.js"></script>
 </head>
 <body>
@@ -45,6 +76,11 @@
     <h2 id="zu-klein-titel">Bitte Fenster vergrößern</h2>
     <p id="zu-klein-text">Das Spiel braucht mindestens 960 × 540 Pixel im Querformat. Vergrößere das Fenster oder halte dein Gerät quer. Dein Spiel wartet so lange und geht danach genau hier weiter.</p>
   </div>
+</div>
+<!-- Meldung für alte Browser (siehe Skript im Kopf): ohne Stylesheet-Regeln und Variablen, damit sie überall gleich aussieht. -->
+<div id="alter-browser" role="alert" style="display: none; position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 200; overflow: auto; padding: 48px 24px; background: #0B1324; color: #F4F6FB; font: 17px/1.5 system-ui, sans-serif; text-align: center;">
+  <h2 style="margin: 0 0 12px; color: #FFB020; font-size: 28px; line-height: 1.2;">Dieser Browser ist zu alt</h2>
+  <p style="max-width: 520px; margin: 0 auto;">„Der letzte Zuschlag“ braucht einen aktuellen Browser: Safari ab Version 16 (iPhone und iPad ab iOS 16), Chrome oder Edge ab Version 117, Firefox ab Version 121. Bitte aktualisiere deinen Browser oder öffne das Spiel in einem anderen.</p>
 </div>
 </body>
 </html>

@@ -4,12 +4,19 @@ import { h, icon, knopf } from "./dom.js";
 
 let ebene = null;
 let offen = null;
+let wartende = []; // siehe nachFeedback()
 
 export function initFeedback(container) {
   ebene = container;
 }
 
 export const feedbackOffen = () => offen !== null;
+
+/** Führt fn aus, sobald keine Rückmeldung offen ist: sofort oder gleich nach dem Schließen. */
+export function nachFeedback(fn) {
+  if (offen) wartende.push(fn);
+  else fn();
+}
 
 /** Zeigt die Leiste und wartet auf WEITER bzw. NOCHMAL. */
 export function zeigeFeedback({ richtig, text, knopfText }) {
@@ -39,6 +46,9 @@ export function zeigeFeedback({ richtig, text, knopfText }) {
       ebene.replaceChildren();
       if (vorher?.isConnected) vorher.focus({ preventScroll: true });
       erfuellen();
+      const faellig = wartende;
+      wartende = [];
+      faellig.forEach((fn) => fn());
     };
   });
 }

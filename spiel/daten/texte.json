@@ -100,6 +100,8 @@
   "UI_LAUT_ATMO": "Lautstärke Atmosphäre",
   "UI_LAUT_EFFEKTE": "Lautstärke Effekte",
   "UI_STUMM": "Ton aus",
+  "UI_TON_TIPPEN": "Kein Ton? Tippe einmal auf den Bildschirm.",
+  "UI_TON_KLICKEN": "Kein Ton? Klicke einmal ins Spiel.",
   "UI_UNTERTITEL_AN": "Untertitel",
   "UI_TEXTGROESSE": "Textgröße",
   "UI_TEXT_NORMAL": "Normal",

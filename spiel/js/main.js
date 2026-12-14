@@ -5,7 +5,7 @@ import { Klang } from "./audio.js";
 import { anhalten, weiterlaufen } from "./pausenuhr.js";
 import { Spiel } from "./spiel.js";
 import { Oberflaeche } from "./ui/oberflaeche.js";
-import { wiederfindSelektor, fokussiere } from "./ui/dom.js";
+import { wiederfindSelektor, fokussiere, touchEingabe } from "./ui/dom.js";
 import { dialogTaste, offeneDialoge } from "./ui/dialog.js";
 import { feedbackOffen, schliesseFeedback } from "./ui/feedback.js";
 
@@ -14,6 +14,8 @@ const HOEHE = 720;
 
 const testmodus = new URLSearchParams(location.search).get("test") === "1";
 const buehne = document.getElementById("buehne");
+// Zeichen für den Schutz in index.html: Das Modul und alles, was es einbindet, ist in diesem Browser lauffähig.
+window.spielModulLaeuft = true;
 
 /*
  * Bühne und Geräte (docs/10, Abschnitt 13): Die Bühne bekommt eine logische Größe, die die sichere Fläche des Fensters
@@ -26,6 +28,7 @@ const S_MIN = 0.94; // darunter wäre Fließtext (15 px) kleiner als 14 px
 const TELEFON_MAX = 600; // kürzere Seite des Geräts (screen) darunter: Telefon
 const KOMPAKT_HOEHE = 560; // logische Höhe darunter: kompakter Aufbau (Telefon quer)
 const NIEDRIG_HOEHE = 390; // darunter zusätzlich „niedrig“ (kleine Telefone, Safari-Leisten, Tableiste): noch dichter
+const SCHMAL_BREITE = 820; // Format „hoch“ darunter zusätzlich „schmal“ (kleines Tablet hochkant, 744 px)
 const HOCH_KOPF = 76;
 const GROB = matchMedia("(pointer: coarse)"); // Hochformat: Spielleiste über der Szene
 // Kleiner ist das Spiel nicht bedienbar. 270 logische Pixel Höhe: iPhone quer in Safari mit Tableiste (iOS 27, im
@@ -38,6 +41,7 @@ let fokusVorherSelektor = null;
 let klangRef = null;
 let zuKleinGrund = null;
 let geplant = false;
+let letzteMessung = "";
 
 export const fensterZuKlein = () => document.body.classList.contains("fenster-zu-klein");
 
@@ -64,6 +68,11 @@ function skaliere() {
   const fb = vv ? vv.width : window.innerWidth;
   const fh = vv ? vv.height : window.innerHeight;
   const rand = sichereRaender();
+  // Nur umbauen, wenn sich etwas geändert hat: skaliere() läuft auch beim Nachmessen (siehe nachmessen), und dabei
+  // darf nichts flackern oder neu gezeichnet werden, solange Fenster, sichere Ränder, Gerät und Zeigerart gleich sind.
+  const messung = [fb, fh, rand.o, rand.r, rand.u, rand.l, screen.width, screen.height, GROB.matches].join("|");
+  if (messung === letzteMessung) return;
+  letzteMessung = messung;
   const b = Math.max(1, fb - rand.l - rand.r);
   const hh = Math.max(1, fh - rand.o - rand.u);
   const s0 = Math.min(b / BREITE, hh / HOEHE);
@@ -108,6 +117,8 @@ function skaliere() {
   setzeFormat(format);
   wurzel.classList.toggle("geraet-telefon", telefon);
   wurzel.classList.toggle("niedrig", format === "kompakt" && H < NIEDRIG_HOEHE);
+  // Schmale Bühne hochkant (kleines Tablet, 744 px): Die Spielleiste lässt dort mehr weg (mobil.css, Feedback 115)
+  wurzel.classList.toggle("schmal", format === "hoch" && B < SCHMAL_BREITE);
   // Freier Rand neben der eingepassten Szene (mindestens 70 Bühnenpixel): Dort können Bedienteile stehen (Sicherungsfeld)
   wurzel.classList.toggle("seitenrand", format === "kompakt" && sx >= 70);
   // Telefon hoch (Touchgerät): bitte drehen. Sonst zu klein, wenn die logische Bühne unter das Mindestmaß fällt.
@@ -152,6 +163,18 @@ function planeSkalierung() {
   requestAnimationFrame(() => { geplant = false; skaliere(); });
 }
 
+/**
+ * Sichere Ränder nachmessen (Feedback 100): Safari liefert env(safe-area-inset-*) beim Laden im Querformat gelegentlich
+ * erst nach dem ersten Bild und meldet das nicht als Größenänderung. Deshalb wird kurz nach dem Start, nach dem Laden,
+ * nach dem Drehen und beim Zurückkommen aus dem Hintergrund mehrmals nachgemessen. skaliere() baut nur um, wenn sich
+ * die Werte wirklich geändert haben.
+ */
+const NACHMESSEN_MS = [80, 300, 800, 1600, 3000];
+function nachmessen() {
+  planeSkalierung();
+  for (const ms of NACHMESSEN_MS) setTimeout(planeSkalierung, ms);
+}
+
 let datenGeladen = false;
 
 async function ladeIcons() {
@@ -173,12 +196,17 @@ function lokalerSpeicher() {
 async function starte() {
   skaliere();
   window.addEventListener("resize", planeSkalierung);
-  window.addEventListener("orientationchange", planeSkalierung);
+  window.addEventListener("orientationchange", nachmessen);
   window.visualViewport?.addEventListener("resize", planeSkalierung);
+  // Die Probe ist so groß wie die sicheren Ränder (nur Innenabstand): Ändern sie sich ohne Größenänderung des Fensters,
+  // meldet das der Beobachter. Die verzögerten Messungen in nachmessen() fangen Browser ab, die das nicht melden.
+  if (typeof ResizeObserver === "function") new ResizeObserver(planeSkalierung).observe(probe, { box: "border-box" });
+  window.addEventListener("load", nachmessen);
+  nachmessen();
   // App-Wechsel, Sperrbildschirm, Tab im Hintergrund: Ton, Spielzeit (spiel.ticke) und Abläufe halten genau an.
-  document.addEventListener("visibilitychange", pausiereWennNoetig);
+  document.addEventListener("visibilitychange", () => { pausiereWennNoetig(); if (!document.hidden) nachmessen(); });
   window.addEventListener("pagehide", () => { anhalten(); klangRef?.pausieren(); });
-  window.addEventListener("pageshow", pausiereWennNoetig);
+  window.addEventListener("pageshow", () => { pausiereWennNoetig(); nachmessen(); });
   await Promise.all([ladeDaten(), ladeIcons()]);
   datenGeladen = true;
   const grund = zuKleinGrund;
@@ -191,7 +219,11 @@ async function starte() {
   const einstellungen = speicher.ladeEinstellungen();
   const stand = new Spielstand(speicher);
   let ui = null;
-  const klang = new Klang({ testmodus, einstellungen, beiZeile: (id) => ui.untertitelZeigen(id) });
+  const klang = new Klang({
+    testmodus, einstellungen, beiZeile: (id) => ui.untertitelZeigen(id),
+    // Der Browser hat die Sprachausgabe abgelehnt (Autoplay-Sperre): sagen, dass eine Berührung den Ton einschaltet.
+    beiTonGesperrt: () => ui.toast(touchEingabe() ? "UI_TON_TIPPEN" : "UI_TON_KLICKEN"),
+  });
   const spiel = new Spiel({ stand, klang, testmodus });
   klangRef = klang;
   pausiereWennNoetig();
@@ -223,13 +255,12 @@ async function starte() {
     },
   };
   ui.zeigeStart(ui.startAktionen);
-  // Ton freigeben: bei jeder Berührung, jedem Klick und jeder Taste, bis es geklappt hat (iOS braucht touchend/click).
-  const ENTSPERR_EREIGNISSE = ["pointerdown", "pointerup", "touchend", "click", "keydown"];
-  const entsperren = () => {
-    klang.entsperren();
-    if (klang.entsperrt) for (const typ of ENTSPERR_EREIGNISSE) document.removeEventListener(typ, entsperren, true);
-  };
-  for (const typ of ENTSPERR_EREIGNISSE) document.addEventListener(typ, entsperren, true);
+  // Ton freigeben: bei jeder Berührung, jedem Klick und jeder Taste (iOS zählt nur touchend, click und Tasten als
+  // Geste). Die Lauscher bleiben für immer: Nach einem Anruf oder App-Wechsel hält Safari den Ton wieder an, und eine
+  // abgelehnte Sprachzeile startet mit der nächsten Berührung neu (audio.js).
+  for (const typ of ["pointerdown", "pointerup", "touchend", "click", "keydown"]) {
+    document.addEventListener(typ, () => klang.entsperren(), true);
+  }
   document.addEventListener("keydown", (e) => tastatur(e, spiel, ui));
   setInterval(() => spiel.ticke(performance.now()), 5000);
   if (testmodus) {
@@ -254,6 +285,8 @@ function tastatur(e, spiel, ui) {
   }
   const inEingabe = Boolean(e.target.closest("input, select, textarea"));
   if (offeneDialoge()) {
+    // Gehaltenes Escape (Tastenwiederholung, Feedback 103) überspringt keine weiteren Zeilen und schließt nichts.
+    if (e.key === "Escape" && e.repeat) { e.preventDefault(); return; }
     // Escape beendet zuerst eine laufende Sprachzeile, erst danach schließt es den Dialog.
     if (e.key === "Escape" && spiel.klang.aktuell) { spiel.klang.weiter(); e.preventDefault(); return; }
     if ((e.key === "h" || e.key === "H") && !inEingabe && ui.raetselOffen()) { ui.oeffneHanne(); e.preventDefault(); return; }
@@ -262,10 +295,11 @@ function tastatur(e, spiel, ui) {
   }
   const weiterTaste = e.key === " " || e.key === "Enter" || e.key === "Escape";
   if (ui.sequenzLaeuft || spiel.beschaeftigt) {
-    if (weiterTaste && !e.target.closest("[data-ueberspringen]")) { spiel.klang.weiter(); e.preventDefault(); }
+    // Eine gehaltene Taste zählt einmal: Die Wiederholung überspringt keine weiteren Zeilen (Feedback 103).
+    if (weiterTaste && !e.target.closest("[data-ueberspringen]")) { if (!e.repeat) spiel.klang.weiter(); e.preventDefault(); }
     return;
   }
-  if (!ui.imRaum || inEingabe) return;
+  if (!ui.imRaum || inEingabe || e.repeat) return;
   if (e.key === "Escape") {
     if (ui.gewaehltesItem) ui.waehleItem(null);
     else spiel.zurueck();

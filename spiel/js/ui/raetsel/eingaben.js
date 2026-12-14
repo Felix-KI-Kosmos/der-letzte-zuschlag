@@ -1,6 +1,6 @@
 // Eingaben für Zahlenschlösser, Auswahlkarten, Wertefelder und Drehscheiben.
 import { t } from "../../daten.js";
-import { h, icon, svg } from "../dom.js";
+import { h, icon, svg, holeInSicht } from "../dom.js";
 
 const BUCHSTABEN = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
@@ -86,6 +86,9 @@ function werteEingabe(raetsel) {
   function waehle(input) {
     aktiv = input;
     if (touch) felder.forEach((x) => x.input.classList.toggle("aktiv", x.input === input));
+    // Das aktive Feld samt Beschriftung steht immer im sichtbaren Teil des Panels, über der festen Knopfleiste
+    // (Feedback 94: Nach der vierten Ziffer springt die Eingabe ins nächste Feld, das sonst verdeckt bliebe).
+    holeInSicht(input.closest(".wertfeld"));
   }
   const tippe = (z) => {
     if (!aktiv) return;
@@ -111,13 +114,16 @@ function werteEingabe(raetsel) {
 }
 
 const ZUG_SCHRITT = 24;
+/** Ganze Schritte für einen Zugweg in Bildschirmpixeln (nach oben positiv); der Rest bleibt für das nächste Ereignis. */
+export const zugSchritte = (weg, massstab = 1) => Math.trunc(weg / (ZUG_SCHRITT * massstab)) || 0;
 
 function drehscheibenEingabe(raetsel, { spiel }) {
   const werte = raetsel.scheiben.map(() => 0);
   const scheiben = raetsel.scheiben.map((s, i) => {
     const anzeige = h("output", { class: "scheibenwert", text: "00" });
     const drehe = (schritt) => {
-      werte[i] = (werte[i] + schritt + s.max + 1) % (s.max + 1);
+      const stufen = s.max + 1;
+      werte[i] = (((werte[i] + schritt) % stufen) + stufen) % stufen;
       anzeige.textContent = String(werte[i]).padStart(2, "0");
       scheibe.setAttribute("aria-valuenow", werte[i]);
       scheibe.style.setProperty("--winkel", `${(werte[i] / (s.max + 1)) * 360}deg`);
@@ -131,7 +137,8 @@ function drehscheibenEingabe(raetsel, { spiel }) {
         if (e.key === "ArrowDown" || e.key === "ArrowLeft") { drehe(-1); e.preventDefault(); }
       },
       onwheel: (e) => { drehe(e.deltaY < 0 ? 1 : -1); e.preventDefault(); },
-      // Finger oder Maus: senkrecht ziehen dreht (nach oben +1, alle 24 px ein Schritt). Tipp-Alternative: + und −.
+      // Finger oder Maus: senkrecht ziehen dreht (nach oben +1, alle 24 px ein Schritt; ein schneller Wisch dreht je
+      // Ereignis so viele Schritte, wie der Weg hergibt). Tipp-Alternative: + und −.
       onpointerdown: (e) => {
         if (e.button !== 0) return;
         scheibe.setPointerCapture?.(e.pointerId);
@@ -140,8 +147,8 @@ function drehscheibenEingabe(raetsel, { spiel }) {
       onpointermove: (e) => {
         if (!zug || e.pointerId !== zug.id) return;
         const massstab = scheibe.getBoundingClientRect().height / scheibe.offsetHeight || 1;
-        const schritte = Math.trunc((zug.y - e.clientY) / (ZUG_SCHRITT * massstab));
-        if (schritte) { drehe(Math.sign(schritte)); zug.y -= Math.sign(schritte) * ZUG_SCHRITT * massstab; }
+        const schritte = zugSchritte(zug.y - e.clientY, massstab);
+        if (schritte) { drehe(schritte); zug.y -= schritte * ZUG_SCHRITT * massstab; }
       },
       onpointerup: () => { zug = null; },
       onpointercancel: () => { zug = null; },

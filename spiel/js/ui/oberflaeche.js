@@ -5,7 +5,7 @@ import { h, icon, knopf } from "./dom.js";
 import { pflichtspuren, raumGeloest } from "../logik/bedingungen.js";
 import { raumSterne } from "../logik/wertung.js";
 import { initDialoge, oeffneDialog, schliesseAlleDialoge } from "./dialog.js";
-import { initFeedback } from "./feedback.js";
+import { initFeedback, nachFeedback } from "./feedback.js";
 import { renderSzene, fokusInSzene } from "./szene.js";
 import { renderHud, renderInventar, raumUhrzeit } from "./hud.js";
 import { Untertitel } from "./untertitel.js";
@@ -175,6 +175,11 @@ export class Oberflaeche {
 
   untertitelZeigen(id) {
     this.untertitel.zeige(id);
+  }
+
+  /** Wartet, bis die Rückmeldung zu einer Eingabe geschlossen ist (ohne offene Rückmeldung sofort). */
+  nachRueckmeldung(fn) {
+    nachFeedback(fn);
   }
 
   hanneBlase(id) {

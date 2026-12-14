@@ -3,7 +3,9 @@
 //    ui_fotos.js mit GERAET=<name>, Fotos und Befunde in testausgabe/mobil/<gerät>/.
 // 2. Ganzer Durchlauf per Antippen (durchspielen.js) auf Telefon quer und Tablet hoch.
 // 3. Ladezeit: Raumwechsel bei 4× gedrosselter CPU und „Fast 4G“ ≤ 3 s, für jeden Raum auf Telefon und Tablet.
-// Optional: NUR_GERAETE=<Regex> schränkt die Geräte ein, OHNE=fotos,durchlauf,ladezeit lässt Teile weg.
+// 4. Verhalten, das Fotos nicht zeigen (mobil_verhalten.js): spät gemeldete sichere Ränder, aktives Eingabefeld,
+//    Tastenwiederholung, Drehscheibe, Vollbild nur außerhalb von Safari auf iPhone und iPad, Meldung für alte Browser.
+// Optional: NUR_GERAETE=<Regex> schränkt die Geräte ein, OHNE=fotos,durchlauf,ladezeit,verhalten lässt Teile weg.
 import { spawn } from "node:child_process";
 import { createServer } from "node:http";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
@@ -142,6 +144,15 @@ if (!ohne.has("ladezeit")) {
     await browser.close();
     server.close();
   }
+}
+
+// ---------- 4. Verhalten ----------
+if (!ohne.has("verhalten")) {
+  const { code, text } = await lauf("werkzeuge/tests/e2e/mobil_verhalten.js", [], {}, join(AUSGABE, "verhalten.txt"));
+  const zeilen = text.split("\n").filter((z) => /^[✓✗] /.test(z));
+  if (code !== 0 || !zeilen.length) fehlgeschlagen = true;
+  for (const zeile of zeilen) { ergebnisse.push(zeile.replace(/^([✓✗]) /, "$1 Verhalten: ")); console.log(ergebnisse.at(-1)); }
+  if (!zeilen.length) { ergebnisse.push(`✗ Verhalten: keine Ergebnisse (Exit ${code})`); console.log(ergebnisse.at(-1)); console.log(text.split("\n").slice(-20).join("\n")); }
 }
 
 await writeFile(join(AUSGABE, "ergebnis.txt"), `${ergebnisse.join("\n")}\n`);

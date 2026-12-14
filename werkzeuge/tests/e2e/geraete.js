@@ -17,6 +17,7 @@ export const GERAETE = {
   "telefon-quer-844x340-leisten": { klasse: "telefon-quer", breite: 844, hoehe: 340, dpr: 3, sicher: { ...iPhoneNotch, u: 0 }, name: "iPhone 14 mit Safari-Leisten" },
   // Gemessen im iOS-Simulator (iPhone 17, iOS 27): Safari quer mit Adressleiste und Tableiste (mehrere Tabs offen)
   "telefon-quer-874x292-leisten": { klasse: "telefon-quer", breite: 874, hoehe: 292, dpr: 3, sicher: { ...iPhoneInsel, u: 21 }, name: "iPhone 17 mit Safari-Tableiste" },
+  "telefon-quer-874x338-leisten": { klasse: "telefon-quer", breite: 874, hoehe: 338, dpr: 3, sicher: { ...iPhoneInsel, u: 21 }, name: "iPhone 17 mit Safari-Adressleiste" },
   // Telefon hoch (Hinweis „Bitte quer halten“)
   "telefon-hoch-375x667": { klasse: "telefon-hoch", breite: 375, hoehe: 667, dpr: 2, sicher: keiner, name: "iPhone SE" },
   "telefon-hoch-390x844": { klasse: "telefon-hoch", breite: 390, hoehe: 844, dpr: 3, sicher: { l: 0, r: 0, o: 47, u: 34 }, name: "iPhone 14" },

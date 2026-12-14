@@ -679,12 +679,37 @@ try {
     log("Bilderwand per Esc verlassen: Fokus auf dem Hotspot der Bilderwand");
     await page.keyboard.press("Escape");
     await ruhe();
-    const ring = () => page.evaluate(() => { const a = document.activeElement; return getComputedStyle(a).borderTopColor !== "rgba(0, 0, 0, 0)"; }); // Marke = gelber Rahmen
+    // Marke = gelber Rahmen des Hotspots (oder ein Umriss des Browsers)
+    const ring = () => page.evaluate(() => {
+      const s = getComputedStyle(document.activeElement);
+      return s.borderTopColor !== "rgba(0, 0, 0, 0)" || (s.outlineStyle !== "none" && parseFloat(s.outlineWidth) > 0);
+    });
     if (!(await fokusAuf('[data-hotspot="wand"]'))) befunde.add("Nach Esc aus der Bilderwand liegt der Fokus nicht auf ihrem Hotspot");
     else if (!(await ring())) befunde.add("Nach Esc aus der Bilderwand fehlt die Fokusmarke am Hotspot");
     else log("✓ Esc: Fokus mit Marke auf dem Hotspot der Bilderwand");
+    // Befund 112: „Zurück“ liegt über dem Hotspot der Bilderwand. Bleibt die Maus nach dem Klick dort stehen, zeigt der
+    // Hotspot zu Recht seinen Hover-Rahmen, und der sieht aus wie die Fokusmarke. Der Browser meldet diesen Hover erst mit
+    // einem späteren Bild (mal vor, mal nach dieser Prüfung). Deshalb geht die Maus sofort nach dem Klick auf eine freie
+    // Stelle der Szene: Ein Rahmen, der dann noch steht, kommt vom Fokus.
+    const frei = await page.evaluate(() => {
+      const b = document.querySelector(".buehne").getBoundingClientRect();
+      for (let y = b.bottom - 24; y > b.top + 24; y -= 16) {
+        for (let x = b.right - 24; x > b.left + 24; x -= 16) {
+          if (document.elementFromPoint(x, y)?.matches('.szenenbild, .szene-flaeche, [data-ebene="szene"]')) return { x, y };
+        }
+      }
+      return null;
+    });
+    if (!frei) throw new Error("Keine freie Stelle in der Szene gefunden (für die Prüfung „Zurück per Maus“)");
     await hotspot("wand");
-    await zurueck();
+    await ruhe();
+    log("Zurück per Maus, Maus danach auf freier Stelle");
+    await page.locator("[data-zurueck]").last().click();
+    await page.mouse.move(frei.x, frei.y);
+    await ruhe();
+    await pruefePanel();
+    await pruefeFokusfalle();
+    if (await page.evaluate(({ x, y }) => Boolean(document.elementFromPoint(x, y)?.closest("[data-hotspot], .hotspot")), frei)) throw new Error("Die freie Stelle liegt nach „Zurück“ auf einem Hotspot");
     if (!(await fokusAuf('[data-hotspot="wand"]'))) befunde.add("Nach Zurück (Maus) aus der Bilderwand liegt der Fokus nicht auf ihrem Hotspot");
     else if (await ring()) befunde.add("Nach Zurück per Maus zeigt der Hotspot einen Fokusring");
     else log("✓ Zurück per Maus: Fokus auf dem Hotspot, ohne Ring");

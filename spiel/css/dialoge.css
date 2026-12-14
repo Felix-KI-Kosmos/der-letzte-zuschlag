@@ -166,6 +166,10 @@
 .hanne-figur .name { font-size: var(--t-text); margin-top: var(--a1); }
 .hanne-figur .rolle { font-size: var(--t-mini); color: var(--text-gedimmt); line-height: 1.3; text-wrap: balance; }
 .hanne-spalte { display: flex; flex-direction: column; gap: var(--a3); padding: var(--a6) 0 0; }
+/* Gespräch (Blasen, Hinweisstufen) und darunter „Auflegen“. Am Desktop scrollt hier nichts; auf dem Telefon scrollt nur
+   das Gespräch (mobil.css), „Auflegen“ bleibt stehen. */
+.hanne-verlauf { display: flex; flex-direction: column; gap: var(--a3); overflow: visible; }
+.hanne-fuss { display: flex; align-items: center; }
 .hanne-spalte .blase { --spitze-oben: 20px; }
 .hanne-spalte .blase + .blase::before { display: none; }
 .hanne-spalte .blase.hinweis-ziel { font-weight: 900; }

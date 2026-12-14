@@ -37,6 +37,16 @@ export const tastaturEingabe = () => tastatur;
 export const touchEingabe = () => touch;
 /** Wurde schon einmal eine Taste gedrückt (z. B. iPad mit Tastatur)? Erst dann zeigt das Menü die Tastenhilfe. */
 export const tastaturBenutzt = () => tasteBenutzt || !touch;
+/**
+ * Safari bzw. WebKit auf einem Touch-Gerät (iPhone, iPad)? iPadOS meldet sich als „Macintosh“, deshalb zählt nicht der
+ * Gerätename, sondern: Hersteller Apple (alle Browser auf iOS und iPadOS nutzen WebKit) oder die nur dort bekannte
+ * Eigenschaft -webkit-touch-callout, dazu ein Touch-Bildschirm. Safari am Mac (kein Touch) und Chrome auf Android
+ * (anderer Hersteller) zählen nicht. Die Werte lassen sich für Tests übergeben.
+ */
+export function touchWebkit(nav = globalThis.navigator, css = globalThis.CSS) {
+  const apple = /Apple/.test(nav?.vendor ?? "") || Boolean(css?.supports?.("-webkit-touch-callout", "none"));
+  return apple && (nav?.maxTouchPoints ?? 0) > 0;
+}
 /** Fokus nach einem Bildschirmwechsel: nur bei Tastaturbedienung, sonst bleibt der Fokus unsichtbar beim Dokument. */
 export function fokusBeiTastatur(el) {
   if (tastatur) el?.focus({ preventScroll: true });
@@ -122,6 +132,28 @@ export function wiederfindSelektor(el) {
   const [schluessel, wert] = Object.entries(el.dataset)[0] ?? [];
   if (!schluessel) return null;
   return `[data-${schluessel.replace(/[A-Z]/g, (b) => `-${b.toLowerCase()}`)}="${CSS.escape(wert)}"]`;
+}
+
+/**
+ * Holt ein Element in den sichtbaren Teil seiner senkrechten Scrollbereiche, ohne Seite oder Bühne zu verschieben (das
+ * täte scrollIntoView). Eine unten klebende Knopfleiste (.raetsel-leiste, .dokument-leiste) verdeckt, was unter ihr
+ * liegt: Ihre Oberkante gilt als untere Grenze. Gescrollt wird nur, wenn das Element nicht ganz zu sehen ist; danach
+ * bleiben 8 Bühnenpixel Abstand zur Grenze.
+ */
+export function holeInSicht(el) {
+  for (let e = el?.parentElement; e && !e.classList.contains("buehne"); e = e.parentElement) {
+    if (!["auto", "scroll"].includes(getComputedStyle(e).overflowY) || e.scrollHeight <= e.clientHeight) continue;
+    const b = e.getBoundingClientRect();
+    const massstab = b.height / e.offsetHeight || 1;
+    let unten = b.bottom;
+    for (const leiste of e.querySelectorAll(".raetsel-leiste, .dokument-leiste")) {
+      if (!leiste.contains(el) && getComputedStyle(leiste).position === "sticky") unten = Math.min(unten, leiste.getBoundingClientRect().top);
+    }
+    // Oben klebende Teile (Tastenfeld neben den Wertefeldern) liegen neben dem Inhalt, nicht darüber: keine obere Grenze.
+    const r = el.getBoundingClientRect();
+    if (r.top < b.top) e.scrollTop -= (b.top - r.top) / massstab + 8;
+    else if (r.bottom > unten) e.scrollTop += (r.bottom - unten) / massstab + 8;
+  }
 }
 
 /** Fokussiert ohne Scrollen und meldet, ob der Fokus wirklich dort angekommen ist. */

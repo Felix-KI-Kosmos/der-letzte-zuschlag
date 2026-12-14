@@ -8,16 +8,27 @@ import { Spiel } from "../../../spiel/js/spiel.js";
 
 const d = ladeDatenSync();
 
+/** Wartet, bis die Bedingung gilt (höchstens 2 s), statt auf eine feste Zeit: Unter Last kommen Zeitgeber verspätet. */
+async function bis(bedingung) {
+  for (let i = 0; i < 400 && !bedingung(); i++) await pause(5);
+  await pause(20); // auch eine überzählige Wiederholung soll auffallen
+}
+
 function aufbau(raum, vorher = (z) => z) {
   const gesprochen = [];
   const aufrufe = [];
   const klang = { sprich: async (ids) => { gesprochen.push(...ids); }, effekt() {}, atmosphaere() {}, stoppe() {} };
-  const ui = new Proxy({}, { get: (_, name) => (...args) => { aufrufe.push([name, ...args]); } });
+  const wartend = []; // Aufrufe, die auf das Schließen der Rückmeldung warten (rueckmeldung.offen)
+  const rueckmeldung = { offen: false, schliesse() { this.offen = false; wartend.splice(0).forEach((fn) => fn()); } };
+  const ui = new Proxy({}, { get: (_, name) => (...args) => {
+    if (name === "nachRueckmeldung") { if (rueckmeldung.offen) wartend.push(args[0]); else args[0](); return; }
+    aufrufe.push([name, ...args]);
+  } });
   const stand = new Spielstand(new Speicher(new Ablage()));
   const spiel = new Spiel({ stand, klang, testmodus: true });
   spiel.ui = ui;
   stand.starte(vorher(Object.assign(neuerZustand(d.spiel.startinventar), { phase: "raum", raum })));
-  return { spiel, gesprochen, aufrufe };
+  return { spiel, gesprochen, aufrufe, rueckmeldung };
 }
 
 test("richtige Lösung: +100 für Rätsel, +50 für Türen", () => {
@@ -51,11 +62,26 @@ test("Hinweise kosten auch zu Spielbeginn Punkte (keine Untergrenze bei 0)", asy
 test("nach drei Fehlversuchen meldet sich Hanne einmal, ohne Punktabzug", async () => {
   const { spiel, aufrufe } = aufbau("R1");
   for (let i = 0; i < 4; i++) assert.equal(spiel.pruefeEingabe("R1_P3", "1111").richtig, false);
-  await pause(5);
+  await bis(() => aufrufe.some(([name]) => name === "hanneBlase"));
   const blasen = aufrufe.filter(([name]) => name === "hanneBlase");
   assert.deepEqual(blasen, [["hanneBlase", d.spiel.allgemeine_hinweise.fehlversuche]]);
   assert.equal(spiel.z.fehlversuche.R1_P3, 4);
   assert.equal(spiel.z.punkte, 0);
+});
+
+test("Hanne wartet mit ihrer Meldung, bis die Rückmeldung geschlossen ist, und schweigt, wenn das Rätsel gelöst ist", async () => {
+  for (const geloest of [false, true]) {
+    const { spiel, aufrufe, rueckmeldung } = aufbau("R1");
+    rueckmeldung.offen = true;
+    for (let i = 0; i < 3; i++) spiel.pruefeEingabe("R1_P3", "1111");
+    await pause(40);
+    assert.equal(aufrufe.filter(([name]) => name === "hanneBlase").length, 0);
+    if (geloest) spiel.z.geloest.R1_P3 = true;
+    rueckmeldung.schliesse();
+    if (geloest) await pause(60);
+    else await bis(() => aufrufe.some(([name]) => name === "hanneBlase"));
+    assert.equal(aufrufe.filter(([name]) => name === "hanneBlase").length, geloest ? 0 : 1);
+  }
 });
 
 test("falsche Beweiswand kostet 50, falsches Beweismittel 25, falsches Wort nichts", async () => {
